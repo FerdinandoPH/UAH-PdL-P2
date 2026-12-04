@@ -270,6 +270,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitProgram" ):
                 listener.exitProgram(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitProgram" ):
+                return visitor.visitProgram(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -317,6 +323,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitDeclaration_list" ):
                 listener.exitDeclaration_list(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitDeclaration_list" ):
+                return visitor.visitDeclaration_list(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -387,6 +399,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitDeclaration" ):
                 listener.exitDeclaration(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitDeclaration" ):
+                return visitor.visitDeclaration(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -456,6 +474,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitVar_declaration" ):
                 listener.exitVar_declaration(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitVar_declaration" ):
+                return visitor.visitVar_declaration(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -534,6 +558,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitType_specifier" ):
                 listener.exitType_specifier(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitType_specifier" ):
+                return visitor.visitType_specifier(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -599,6 +629,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitFun_declaration" ):
                 listener.exitFun_declaration(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitFun_declaration" ):
+                return visitor.visitFun_declaration(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -653,6 +689,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitParams" ):
                 listener.exitParams(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitParams" ):
+                return visitor.visitParams(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -715,6 +757,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitParam_list" ):
                 listener.exitParam_list(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitParam_list" ):
+                return visitor.visitParam_list(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -792,6 +840,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitParam" ):
                 listener.exitParam(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitParam" ):
+                return visitor.visitParam(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -865,6 +919,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitCompound_stmt" ):
                 listener.exitCompound_stmt(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitCompound_stmt" ):
+                return visitor.visitCompound_stmt(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -916,6 +976,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitLocal_declarations" ):
                 listener.exitLocal_declarations(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitLocal_declarations" ):
+                return visitor.visitLocal_declarations(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -983,6 +1049,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitStatement_list" ):
                 listener.exitStatement_list(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitStatement_list" ):
+                return visitor.visitStatement_list(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -1063,6 +1135,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitStatement" ):
                 listener.exitStatement(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitStatement" ):
+                return visitor.visitStatement(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -1135,6 +1213,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitExpression_stmt" ):
                 listener.exitExpression_stmt(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitExpression_stmt" ):
+                return visitor.visitExpression_stmt(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -1211,6 +1295,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitSelection_stmt" ):
                 listener.exitSelection_stmt(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitSelection_stmt" ):
+                return visitor.visitSelection_stmt(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -1291,6 +1381,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitIteration_stmt" ):
                 listener.exitIteration_stmt(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitIteration_stmt" ):
+                return visitor.visitIteration_stmt(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -1367,6 +1463,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitFor_stmt" ):
                 listener.exitFor_stmt(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitFor_stmt" ):
+                return visitor.visitFor_stmt(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -1458,6 +1560,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitWhile_stmt" ):
                 listener.exitWhile_stmt(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitWhile_stmt" ):
+                return visitor.visitWhile_stmt(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -1513,6 +1621,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitReturn_stmt" ):
                 listener.exitReturn_stmt(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitReturn_stmt" ):
+                return visitor.visitReturn_stmt(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -1586,6 +1700,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitExpression" ):
                 listener.exitExpression(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitExpression" ):
+                return visitor.visitExpression(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -1651,6 +1771,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitLogical_or_expression" ):
                 listener.exitLogical_or_expression(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitLogical_or_expression" ):
+                return visitor.visitLogical_or_expression(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -1725,6 +1851,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitLogical_and_expression" ):
                 listener.exitLogical_and_expression(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitLogical_and_expression" ):
+                return visitor.visitLogical_and_expression(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -1802,6 +1934,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitVar" ):
                 listener.exitVar(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitVar" ):
+                return visitor.visitVar(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -1869,6 +2007,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitSimple_expression" ):
                 listener.exitSimple_expression(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitSimple_expression" ):
+                return visitor.visitSimple_expression(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -1943,6 +2087,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitRelop" ):
                 listener.exitRelop(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitRelop" ):
+                return visitor.visitRelop(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -1998,6 +2148,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitAdditive_expression" ):
                 listener.exitAdditive_expression(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitAdditive_expression" ):
+                return visitor.visitAdditive_expression(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -2068,6 +2224,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitAddop" ):
                 listener.exitAddop(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitAddop" ):
+                return visitor.visitAddop(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -2123,6 +2285,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitTerm" ):
                 listener.exitTerm(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitTerm" ):
+                return visitor.visitTerm(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -2195,6 +2363,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitMulop" ):
                 listener.exitMulop(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitMulop" ):
+                return visitor.visitMulop(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -2277,6 +2451,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitFactor" ):
                 listener.exitFactor(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitFactor" ):
+                return visitor.visitFactor(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -2379,6 +2559,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitBool_literal" ):
                 listener.exitBool_literal(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitBool_literal" ):
+                return visitor.visitBool_literal(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -2436,6 +2622,12 @@ class Cminus_extraParser ( Parser ):
             if hasattr( listener, "exitCall" ):
                 listener.exitCall(self)
 
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitCall" ):
+                return visitor.visitCall(self)
+            else:
+                return visitor.visitChildren(self)
+
 
 
 
@@ -2483,6 +2675,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitArgs" ):
                 listener.exitArgs(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitArgs" ):
+                return visitor.visitArgs(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 
@@ -2544,6 +2742,12 @@ class Cminus_extraParser ( Parser ):
         def exitRule(self, listener:ParseTreeListener):
             if hasattr( listener, "exitArg_list" ):
                 listener.exitArg_list(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitArg_list" ):
+                return visitor.visitArg_list(self)
+            else:
+                return visitor.visitChildren(self)
 
 
 

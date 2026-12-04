@@ -1,0 +1,145 @@
+Setup
+mariofrdzz chose heads for the opening coin flip.
+mariofrdzz won the coin toss.
+mariofrdzz decided to go first.
+mariofrdzz drew 7 cards for the opening hand.
+- 7 drawn cards.
+manuumontes drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Riolu, Tarragon, Fighting Gong, Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy, Riolu
+mariofrdzz played Dreepy to the Active Spot.
+manuumontes played Riolu to the Active Spot.
+manuumontes played Riolu to the Bench.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Jamming Tower to the Stadium spot.
+mariofrdzz played Buddy-Buddy Poffin.
+- mariofrdzz drew 2 cards and played them to the Bench.
+   • Duskull, Duskull
+- mariofrdzz shuffled their deck.
+mariofrdzz attached Basic Fire Energy to Dreepy in the Active Spot.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Premium Power Pro.
+manuumontes played Fighting Gong.
+- manuumontes drew Solrock.
+- manuumontes shuffled their deck.
+manuumontes played Solrock to the Bench.
+manuumontes attached Basic Fighting Energy to Riolu in the Active Spot.
+manuumontes played Premium Power Pro.
+manuumontes's Riolu used Accelerating Stab on mariofrdzz’s Dreepy for 60 damage.
+- Damage breakdown:
+   • Base damage: 30 damage
+   • (Item) Premium Power Pro: 30 damage
+   • Total damage: 60 damage
+
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Dreepy to the Bench.
+mariofrdzz attached Basic Psychic Energy to Dreepy in the Active Spot.
+mariofrdzz evolved Duskull to Dusclops on the Bench.
+mariofrdzz's Dreepy used Bite on manuumontes’s Riolu for 40 damage.
+
+manuumontes's Turn
+manuumontes drew Salvatore.
+manuumontes played Salvatore.
+- manuumontes evolved Riolu to Mega Lucario ex in the Active Spot.
+- manuumontes shuffled their deck.
+manuumontes attached Basic Fighting Energy to Mega Lucario ex in the Active Spot.
+manuumontes's Mega Lucario ex used Mega Brave on mariofrdzz’s Dreepy for 270 damage.
+mariofrdzz's Dreepy was Knocked Out!
+- 2 cards were discarded from mariofrdzz's Dreepy.
+   • Basic Fire Energy, Basic Psychic Energy
+manuumontes took a Prize card.
+Fighting Gong was added to manuumontes's hand.
+mariofrdzz's Dusclops is now in the Active Spot.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Basic Fire Energy to Dreepy on the Bench.
+mariofrdzz's Dusclops used Cursed Blast.
+- mariofrdzz put 5 damage counters on mariofrdzz's Mega Lucario ex.
+mariofrdzz's Dusclops was Knocked Out!
+Duskull was discarded from mariofrdzz's Dusclops.
+manuumontes took a Prize card.
+Basic Fighting Energy was added to manuumontes's hand.
+mariofrdzz's Dreepy is now in the Active Spot.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Gravity Mountain.
+manuumontes played Fighting Gong.
+- manuumontes drew Lunatone.
+- manuumontes shuffled their deck.
+manuumontes played Lunatone to the Bench.
+manuumontes's Lunatone used Lunar Cycle.
+- manuumontes discarded Basic Fighting Energy.
+- manuumontes drew 3 cards.
+   • Riolu, Maximum Belt, Hilda
+manuumontes played Riolu to the Bench.
+manuumontes attached Basic Fighting Energy to Solrock on the Bench.
+manuumontes's Mega Lucario ex used Aura Jab on mariofrdzz’s Dreepy for 130 damage.
+mariofrdzz's Dreepy was Knocked Out!
+Basic Fire Energy was discarded from mariofrdzz's Dreepy.
+manuumontes took a Prize card.
+Ultra Ball was added to manuumontes's hand.
+mariofrdzz's Duskull is now in the Active Spot.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Meowth ex to the Bench.
+mariofrdzz's Meowth ex used Last-Ditch Catch.
+- mariofrdzz drew Team Rocket's Petrel.
+- mariofrdzz shuffled their deck.
+mariofrdzz played Team Rocket's Petrel.
+- mariofrdzz drew Hilda.
+- mariofrdzz shuffled their deck.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Okidogi.
+manuumontes played Hilda.
+- manuumontes drew 2 cards.
+   • Mega Lucario ex, Basic Fighting Energy
+- manuumontes shuffled their deck.
+manuumontes evolved Riolu to Mega Lucario ex on the Bench.
+manuumontes attached Basic Fighting Energy to Mega Lucario ex on the Bench.
+manuumontes's Mega Lucario ex used Aura Jab on mariofrdzz’s Duskull for 100 damage. mariofrdzz's Duskull took -30 less damage because of Fighting Resistance.
+- Damage breakdown:
+   • Base damage: 130 damage
+   • Resistance to Fighting: -30 damage
+   • Total damage: 100 damage
+
+mariofrdzz's Duskull was Knocked Out!
+manuumontes took a Prize card.
+Fighting Gong was added to manuumontes's hand.
+mariofrdzz's Meowth ex is now in the Active Spot.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Neo Upper Energy to Meowth ex in the Active Spot.
+mariofrdzz played Hilda.
+- mariofrdzz drew 2 cards.
+   • Dragapult ex, Basic Psychic Energy
+- mariofrdzz shuffled their deck.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Team Rocket's Petrel.
+manuumontes played Okidogi to the Bench.
+manuumontes's Mega Lucario ex used Mega Brave on mariofrdzz’s Meowth ex for 540 damage. mariofrdzz's Meowth ex took 270 more damage because of Fighting Weakness.
+- Damage breakdown:
+   • Base damage: 270 damage
+   • Weakness to Fighting: 270 damage
+   • Total damage: 540 damage
+
+mariofrdzz's Meowth ex was Knocked Out!
+Neo Upper Energy was discarded from mariofrdzz's Meowth ex.
+manuumontes took 2 Prize cards.
+Makuhita was added to manuumontes's hand.
+Air Balloon was added to manuumontes's hand.
+Knocked Out all your opponent's Pokémon in play and took all your Prize cards. manuumontes wins.
+

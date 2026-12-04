@@ -1,0 +1,500 @@
+Setup
+manuumontes chose heads for the opening coin flip.
+manuumontes won the coin toss.
+manuumontes decided to go first.
+manuumontes drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Switch, Basic Fighting Energy, Basic Fighting Energy, Fighting Gong, Fighting Gong, Switch, Solrock
+mariofrdzz drew 7 cards for the opening hand.
+- 7 drawn cards.
+manuumontes played Solrock to the Active Spot.
+mariofrdzz played Dreepy to the Active Spot.
+
+manuumontes's Turn
+manuumontes drew Riolu.
+manuumontes attached Basic Fighting Energy to Solrock in the Active Spot.
+manuumontes played Riolu to the Bench.
+manuumontes played Fighting Gong.
+- manuumontes drew Makuhita.
+- manuumontes shuffled their deck.
+manuumontes played Makuhita to the Bench.
+manuumontes played Fighting Gong.
+- manuumontes drew Okidogi.
+- manuumontes shuffled their deck.
+manuumontes played Okidogi to the Bench.
+manuumontes played Switch.
+- manuumontes's Okidogi was switched with manuumontes's Solrock to become the Active Pokémon.
+manuumontes's Okidogi is now in the Active Spot.
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Basic Fire Energy to Dreepy in the Active Spot.
+mariofrdzz played Lillie's Determination.
+- mariofrdzz shuffled 5 cards into their deck.
+- mariofrdzz drew 8 cards.
+mariofrdzz played Duskull to the Bench.
+mariofrdzz played Jamming Tower to the Stadium spot.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Ultra Ball.
+manuumontes attached Basic Fighting Energy to Okidogi in the Active Spot.
+manuumontes's Okidogi used Light Punch on mariofrdzz’s Dreepy for 20 damage.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Rare Candy.
+- mariofrdzz evolved Dreepy to Dragapult ex in the Active Spot.
+mariofrdzz attached Basic Fire Energy to Dragapult ex in the Active Spot.
+mariofrdzz played Buddy-Buddy Poffin.
+- mariofrdzz drew 2 cards and played them to the Bench.
+   • Dreepy, Dreepy
+- mariofrdzz shuffled their deck.
+mariofrdzz evolved Duskull to Dusclops on the Bench.
+mariofrdzz played Lillie's Determination.
+- mariofrdzz shuffled a card into their deck.
+- mariofrdzz drew 8 cards.
+mariofrdzz played Fezandipiti ex to the Bench.
+mariofrdzz played Ultra Ball.
+- mariofrdzz discarded 2 cards.
+   • Dragapult ex, Lillie's Determination
+- mariofrdzz drew Dusknoir.
+- mariofrdzz shuffled their deck.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Mega Lucario ex.
+manuumontes played Ultra Ball.
+- manuumontes discarded 2 cards.
+   • Switch, Mega Lucario ex
+- manuumontes drew Lunatone.
+- manuumontes shuffled their deck.
+manuumontes played Lunatone to the Bench.
+manuumontes's Okidogi used Light Punch on mariofrdzz’s Dragapult ex for 20 damage.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Night Stretcher.
+- mariofrdzz moved mariofrdzz's Dragapult ex to their hand.
+mariofrdzz evolved Dusclops to Dusknoir on the Bench.
+mariofrdzz evolved Dreepy to Drakloak on the Bench.
+mariofrdzz played Boss's Orders.
+- manuumontes's Makuhita was switched with manuumontes's Okidogi to become the Active Pokémon.
+manuumontes's Makuhita is now in the Active Spot.
+mariofrdzz's Dragapult ex used Jet Headbutt on manuumontes’s Makuhita for 70 damage.
+
+manuumontes's Turn
+manuumontes drew Fezandipiti ex.
+manuumontes played Fezandipiti ex to the Bench.
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Neo Upper Energy to Dragapult ex in the Active Spot.
+mariofrdzz played Hilda.
+- mariofrdzz drew 2 cards.
+   • Dragapult ex, Basic Psychic Energy
+- mariofrdzz shuffled their deck.
+mariofrdzz's Dragapult ex used Phantom Dive on manuumontes’s Makuhita for 200 damage.
+- mariofrdzz put a damage counter on mariofrdzz's Riolu.
+- mariofrdzz put a damage counter on mariofrdzz's Solrock.
+- mariofrdzz put a damage counter on mariofrdzz's Lunatone.
+- mariofrdzz put a damage counter on mariofrdzz's Okidogi.
+- mariofrdzz put 2 damage counters on mariofrdzz's Fezandipiti ex.
+manuumontes's Makuhita was Knocked Out!
+mariofrdzz took a Prize card.
+A card was added to mariofrdzz's hand.
+manuumontes's Solrock is now in the Active Spot.
+
+manuumontes's Turn
+manuumontes drew Hariyama.
+manuumontes's Fezandipiti ex used Flip the Script.
+- manuumontes drew 3 cards.
+   • Basic Fighting Energy, Judge, Night Stretcher
+manuumontes played Night Stretcher.
+- manuumontes moved manuumontes's Makuhita to their hand.
+manuumontes played Makuhita to the Bench.
+manuumontes attached Basic Fighting Energy to Fezandipiti ex on the Bench.
+manuumontes's Solrock used Cosmic Beam on mariofrdzz’s Dragapult ex for 70 damage.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Crispin.
+- mariofrdzz drew Basic Psychic Energy.
+- mariofrdzz attached Basic Fire Energy to Dusknoir on the Bench.
+- mariofrdzz shuffled their deck.
+mariofrdzz attached Basic Psychic Energy to Dusknoir on the Bench.
+mariofrdzz retreated Dragapult ex to the Bench.
+- Basic Fire Energy was discarded from mariofrdzz's Dragapult ex.
+mariofrdzz's Dusknoir is now in the Active Spot.
+mariofrdzz's Dusknoir used Cursed Blast.
+- mariofrdzz put 13 damage counters on mariofrdzz's Okidogi.
+manuumontes's Okidogi was Knocked Out!
+Basic Fighting Energy was discarded from manuumontes's Okidogi.
+mariofrdzz's Dusknoir was Knocked Out!
+- 4 cards were discarded from mariofrdzz's Dusknoir.
+   • Basic Fire Energy, Basic Psychic Energy, Dusclops, Duskull
+manuumontes took a Prize card.
+Lillie's Determination was added to manuumontes's hand.
+mariofrdzz took a Prize card.
+A card was added to mariofrdzz's hand.
+mariofrdzz's Fezandipiti ex is now in the Active Spot.
+mariofrdzz played Buddy-Buddy Poffin.
+- mariofrdzz drew 2 cards and played them to the Bench.
+   • Dreepy, Duskull
+- mariofrdzz shuffled their deck.
+mariofrdzz evolved Drakloak to Dragapult ex on the Bench.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Boss's Orders.
+manuumontes's Fezandipiti ex used Flip the Script.
+- manuumontes drew 3 cards.
+   • Mega Lucario ex, Tarragon, Basic Fighting Energy
+manuumontes attached Basic Fighting Energy to Makuhita on the Bench.
+manuumontes retreated Solrock to the Bench.
+- Basic Fighting Energy was discarded from manuumontes's Solrock.
+manuumontes's Makuhita is now in the Active Spot.
+manuumontes played Boss's Orders.
+- mariofrdzz's Duskull was switched with mariofrdzz's Fezandipiti ex to become the Active Pokémon.
+mariofrdzz's Duskull is now in the Active Spot.
+manuumontes's Makuhita used Corkscrew Punch on mariofrdzz’s Duskull for 0 damage. mariofrdzz's Duskull took -10 less damage because of Fighting Resistance.
+- Damage breakdown:
+   • Base damage: 10 damage
+   • Resistance to Fighting: -10 damage
+   • Total damage: 0 damage
+
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Basic Psychic Energy to Duskull in the Active Spot.
+mariofrdzz played Energy Search.
+- mariofrdzz drew Basic Psychic Energy.
+- mariofrdzz shuffled their deck.
+
+manuumontes's Turn
+manuumontes drew Team Rocket's Petrel.
+manuumontes played Tarragon.
+- manuumontes moved manuumontes's 4 cards to their hand.
+   • Basic Fighting Energy, Basic Fighting Energy, Mega Lucario ex, Okidogi
+manuumontes attached Basic Fighting Energy to Makuhita in the Active Spot.
+manuumontes's Makuhita used Confront on mariofrdzz’s Duskull for 0 damage. mariofrdzz's Duskull took -30 less damage because of Fighting Resistance.
+- Damage breakdown:
+   • Base damage: 30 damage
+   • Resistance to Fighting: -30 damage
+   • Total damage: 0 damage
+
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Basic Psychic Energy to Duskull in the Active Spot.
+mariofrdzz evolved Duskull to Dusclops in the Active Spot.
+mariofrdzz played Team Rocket's Petrel.
+- mariofrdzz drew Judge.
+- mariofrdzz shuffled their deck.
+mariofrdzz's Dusclops used Will-O-Wisp on manuumontes’s Makuhita for 100 damage. manuumontes's Makuhita took 50 more damage because of Psychic Weakness.
+- Damage breakdown:
+   • Base damage: 50 damage
+   • Weakness to Psychic: 50 damage
+   • Total damage: 100 damage
+
+manuumontes's Makuhita was Knocked Out!
+- 2 cards were discarded from manuumontes's Makuhita.
+   • Basic Fighting Energy, Basic Fighting Energy
+mariofrdzz took a Prize card.
+A card was added to mariofrdzz's hand.
+manuumontes's Lunatone is now in the Active Spot.
+
+manuumontes's Turn
+manuumontes drew Air Balloon.
+manuumontes attached Basic Fighting Energy to Lunatone in the Active Spot.
+manuumontes's Fezandipiti ex used Flip the Script.
+- manuumontes drew 3 cards.
+   • Fighting Gong, Gravity Mountain, Solrock
+manuumontes played Okidogi to the Bench.
+manuumontes played Solrock to the Bench.
+manuumontes played Fighting Gong.
+- manuumontes drew Makuhita.
+- manuumontes shuffled their deck.
+manuumontes evolved Riolu to Mega Lucario ex on the Bench.
+manuumontes played Team Rocket's Petrel.
+- manuumontes drew Fighting Gong.
+- manuumontes shuffled their deck.
+manuumontes played Fighting Gong.
+- manuumontes drew Basic Fighting Energy.
+- manuumontes shuffled their deck.
+manuumontes played Gravity Mountain to the Stadium spot.
+- mariofrdzz discarded Jamming Tower.
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Judge.
+- mariofrdzz shuffled 4 cards into their deck.
+- manuumontes shuffled 7 cards into their deck.
+   • Hariyama, Judge, Lillie's Determination, Mega Lucario ex, Air Balloon, Makuhita, Basic Fighting Energy
+- mariofrdzz drew 4 cards.
+- manuumontes drew 4 cards.
+   • Ultra Ball, Basic Fighting Energy, Makuhita, Lunatone
+mariofrdzz played Switch.
+- mariofrdzz's Dragapult ex was switched with mariofrdzz's Dusclops to become the Active Pokémon.
+mariofrdzz's Dragapult ex is now in the Active Spot.
+mariofrdzz's Dusclops used Cursed Blast.
+- mariofrdzz put 5 damage counters on mariofrdzz's Okidogi.
+mariofrdzz's Dusclops was Knocked Out!
+- 3 cards were discarded from mariofrdzz's Dusclops.
+   • Basic Psychic Energy, Basic Psychic Energy, Duskull
+manuumontes took a Prize card.
+Riolu was added to manuumontes's hand.
+mariofrdzz played Buddy-Buddy Poffin.
+- mariofrdzz shuffled their deck.
+mariofrdzz's Dragapult ex used Phantom Dive on manuumontes’s Lunatone for 200 damage.
+- mariofrdzz put 2 damage counters on mariofrdzz's Fezandipiti ex.
+- mariofrdzz put a damage counter on mariofrdzz's Solrock.
+- mariofrdzz put 3 damage counters on mariofrdzz's Mega Lucario ex.
+manuumontes's Lunatone was Knocked Out!
+Basic Fighting Energy was discarded from manuumontes's Lunatone.
+mariofrdzz took a Prize card.
+A card was added to mariofrdzz's hand.
+manuumontes's Mega Lucario ex is now in the Active Spot.
+
+manuumontes's Turn
+manuumontes drew Judge.
+manuumontes attached Basic Fighting Energy to Mega Lucario ex in the Active Spot.
+manuumontes played Makuhita to the Bench.
+manuumontes's Fezandipiti ex used Flip the Script.
+- manuumontes drew 3 cards.
+   • Mega Lucario ex, Judge, Basic Fighting Energy
+manuumontes's Mega Lucario ex used Aura Jab on mariofrdzz’s Dragapult ex for 130 damage.
+- manuumontes attached Basic Fighting Energy to Okidogi on the Bench.
+- manuumontes attached Basic Fighting Energy to Okidogi on the Bench.
+- manuumontes attached Basic Fighting Energy to Okidogi on the Bench.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz retreated Dragapult ex to the Bench.
+- Basic Fire Energy was discarded from mariofrdzz's Dragapult ex.
+mariofrdzz's Dreepy is now in the Active Spot.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Premium Power Pro.
+manuumontes attached Basic Fighting Energy to Mega Lucario ex in the Active Spot.
+manuumontes's Mega Lucario ex used Mega Brave on mariofrdzz’s Dreepy for 270 damage.
+mariofrdzz's Dreepy was Knocked Out!
+manuumontes took a Prize card.
+Boss's Orders was added to manuumontes's hand.
+mariofrdzz's Dreepy is now in the Active Spot.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Lillie's Determination.
+- mariofrdzz shuffled 4 cards into their deck.
+- mariofrdzz drew 6 cards.
+mariofrdzz played Poké Pad.
+- mariofrdzz drew Drakloak.
+- mariofrdzz shuffled their deck.
+mariofrdzz attached Basic Fire Energy to Dreepy in the Active Spot.
+mariofrdzz played Ultra Ball.
+- mariofrdzz discarded 2 cards.
+   • Meowth ex, Ultra Ball
+- mariofrdzz drew Dragapult ex.
+- mariofrdzz shuffled their deck.
+mariofrdzz evolved Dreepy to Drakloak in the Active Spot.
+mariofrdzz's Drakloak used Recon Directive.
+- mariofrdzz drew a card.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Hilda.
+manuumontes played Hilda.
+- manuumontes drew 2 cards.
+   • Hariyama, Basic Fighting Energy
+- manuumontes shuffled their deck.
+manuumontes retreated Mega Lucario ex to the Bench.
+- 2 cards were discarded from manuumontes's Mega Lucario ex.
+   • Basic Fighting Energy, Basic Fighting Energy
+manuumontes's Okidogi is now in the Active Spot.
+manuumontes attached Basic Fighting Energy to Makuhita on the Bench.
+manuumontes's Okidogi used Settle the Score on mariofrdzz’s Drakloak for 80 damage.
+- Damage breakdown:
+   • Base damage: 80 damage
+   • Damage: 0 damage
+   • Total damage: 80 damage
+
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz evolved Drakloak to Dragapult ex in the Active Spot.
+mariofrdzz's Dragapult ex used Jet Headbutt on manuumontes’s Okidogi for 70 damage.
+
+manuumontes's Turn
+manuumontes drew Basic Fighting Energy.
+manuumontes attached Basic Fighting Energy to Makuhita on the Bench.
+manuumontes played Ultra Ball.
+- manuumontes discarded 2 cards.
+   • Judge, Judge
+- manuumontes drew Meowth ex.
+- manuumontes shuffled their deck.
+manuumontes retreated Okidogi to the Bench.
+- 3 cards were discarded from manuumontes's Okidogi.
+   • Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy
+manuumontes's Fezandipiti ex is now in the Active Spot.
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Team Rocket's Petrel.
+- mariofrdzz drew Dawn.
+- mariofrdzz shuffled their deck.
+mariofrdzz retreated Dragapult ex to the Bench.
+- Basic Fire Energy was discarded from mariofrdzz's Dragapult ex.
+mariofrdzz's Fezandipiti ex is now in the Active Spot.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Lillie's Determination.
+manuumontes retreated Fezandipiti ex to the Bench.
+- Basic Fighting Energy was discarded from manuumontes's Fezandipiti ex.
+manuumontes's Makuhita is now in the Active Spot.
+manuumontes evolved Makuhita to Hariyama in the Active Spot.
+manuumontes's Hariyama used Heave-Ho Catcher.
+- mariofrdzz's Dragapult ex was switched with mariofrdzz's Fezandipiti ex to become the Active Pokémon.
+mariofrdzz's Dragapult ex is now in the Active Spot.
+manuumontes played Boss's Orders.
+- mariofrdzz's Fezandipiti ex was switched with mariofrdzz's Dragapult ex to become the Active Pokémon.
+mariofrdzz's Fezandipiti ex is now in the Active Spot.
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Dawn.
+- mariofrdzz drew Drakloak.
+- mariofrdzz shuffled their deck.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Air Balloon.
+manuumontes played Lillie's Determination.
+- manuumontes shuffled 6 cards into their deck.
+   • Lunatone, Riolu, Mega Lucario ex, Premium Power Pro, Meowth ex, Air Balloon
+- manuumontes drew 6 cards.
+   • Hariyama, Riolu, Mega Lucario ex, Meowth ex, Ultra Ball, Salvatore
+manuumontes played Ultra Ball.
+- manuumontes discarded 2 cards.
+   • Riolu, Hariyama
+- manuumontes drew Lunatone.
+- manuumontes shuffled their deck.
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Poké Pad.
+- mariofrdzz shuffled their deck.
+mariofrdzz played Judge.
+- mariofrdzz shuffled 4 cards into their deck.
+- manuumontes shuffled 4 cards into their deck.
+   • Mega Lucario ex, Meowth ex, Salvatore, Lunatone
+- mariofrdzz drew 4 cards.
+- manuumontes drew 4 cards.
+   • Premium Power Pro, Riolu, Lillie's Determination, Basic Fighting Energy
+mariofrdzz played Buddy-Buddy Poffin.
+- mariofrdzz shuffled their deck.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Mega Lucario ex.
+manuumontes attached Basic Fighting Energy to Hariyama in the Active Spot.
+manuumontes played Lillie's Determination.
+- manuumontes shuffled 3 cards into their deck.
+   • Premium Power Pro, Riolu, Mega Lucario ex
+- manuumontes drew 6 cards.
+   • Meowth ex, Premium Power Pro, Riolu, Riolu, Mega Lucario ex, Mega Lucario ex
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Jamming Tower to the Stadium spot.
+- manuumontes discarded Gravity Mountain.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Air Balloon.
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Gravity Mountain.
+manuumontes attached Air Balloon to Hariyama in the Active Spot.
+manuumontes played Gravity Mountain to the Stadium spot.
+- mariofrdzz discarded Jamming Tower.
+manuumontes played Premium Power Pro.
+manuumontes's Hariyama used Wild Press on mariofrdzz’s Fezandipiti ex for 480 damage. mariofrdzz's Fezandipiti ex took 240 more damage because of Fighting Weakness.
+- Damage breakdown:
+   • Base damage: 210 damage
+   • (Item) Premium Power Pro: 30 damage
+   • Weakness to Fighting: 240 damage
+   • Total damage: 480 damage
+
+- manuumontes's Hariyama took 70 damage.
+mariofrdzz's Fezandipiti ex was Knocked Out!
+manuumontes took 2 Prize cards.
+Basic Fighting Energy was added to manuumontes's hand.
+Maximum Belt was added to manuumontes's hand.
+mariofrdzz's Dragapult ex is now in the Active Spot.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Lillie's Determination.
+manuumontes attached Basic Fighting Energy to Fezandipiti ex on the Bench.
+manuumontes played Lillie's Determination.
+- manuumontes shuffled 6 cards into their deck.
+   • Meowth ex, Riolu, Riolu, Mega Lucario ex, Mega Lucario ex, Maximum Belt
+- manuumontes drew 6 cards.
+   • Riolu, Lillie's Determination, Lunatone, Salvatore, Mega Lucario ex, Premium Power Pro
+manuumontes played Premium Power Pro.
+manuumontes's Hariyama used Wild Press on mariofrdzz’s Dragapult ex for 240 damage.
+- Damage breakdown:
+   • Base damage: 210 damage
+   • (Item) Premium Power Pro: 30 damage
+   • Total damage: 240 damage
+
+- manuumontes's Hariyama took 70 damage.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Premium Power Pro.
+manuumontes played Lillie's Determination.
+- manuumontes shuffled 5 cards into their deck.
+   • Riolu, Lunatone, Salvatore, Mega Lucario ex, Premium Power Pro
+- manuumontes drew 6 cards.
+   • Riolu, Premium Power Pro, Poké Pad, Salvatore, Maximum Belt, Air Balloon
+manuumontes played Poké Pad.
+- manuumontes drew Lunatone.
+- manuumontes shuffled their deck.
+manuumontes attached Maximum Belt to Fezandipiti ex on the Bench.
+manuumontes attached Air Balloon to Mega Lucario ex on the Bench.
+manuumontes's Hariyama used Wild Press on mariofrdzz’s Dragapult ex for 210 damage.
+- manuumontes's Hariyama took 70 damage.
+mariofrdzz's Dragapult ex was Knocked Out!
+- 2 cards were discarded from mariofrdzz's Dragapult ex.
+   • Drakloak, Dreepy
+manuumontes's Hariyama was Knocked Out!
+- 5 cards were discarded from manuumontes's Hariyama.
+   • Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy, Makuhita, Air Balloon
+mariofrdzz took a Prize card.
+A card was added to mariofrdzz's hand.
+manuumontes took a Prize card.
+Premium Power Pro was added to manuumontes's hand.
+All Prize cards taken. manuumontes wins.
+

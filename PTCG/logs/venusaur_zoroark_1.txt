@@ -1,0 +1,430 @@
+Setup
+mariofrdzz chose tails for the opening coin flip.
+manuumontes won the coin toss.
+manuumontes decided to go first.
+mariofrdzz drew 7 cards for the opening hand.
+- 7 drawn cards.
+manuumontes drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Meowth ex, Boss's Orders, Basic Darkness Energy, Lillie's Determination, Buddy-Buddy Poffin, N's Zekrom, Pecharunt ex
+mariofrdzz played Bulbasaur to the Active Spot.
+manuumontes played Meowth ex to the Active Spot.
+manuumontes played N's Zekrom to the Bench.
+manuumontes played Pecharunt ex to the Bench.
+
+manuumontes's Turn
+manuumontes drew N's Zoroark ex.
+manuumontes played Buddy-Buddy Poffin.
+- manuumontes drew 2 cards and played them to the Bench.
+   • N's Zorua, N's Zorua
+- manuumontes shuffled their deck.
+manuumontes attached Basic Darkness Energy to N's Zorua on the Bench.
+manuumontes's Pecharunt ex used Subjugating Chains.
+- manuumontes's N's Zorua was switched with manuumontes's Meowth ex to become the Active Pokémon.
+- manuumontes's N's Zorua is now Poisoned.
+manuumontes's N's Zorua is now in the Active Spot.
+manuumontes ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on manuumontes's N's Zorua for the Special Condition Poisoned.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Basic Grass Energy to Bulbasaur in the Active Spot.
+mariofrdzz played Colress's Tenacity.
+- mariofrdzz drew 2 cards.
+   • Grand Tree, Basic Grass Energy
+- mariofrdzz shuffled their deck.
+mariofrdzz played Grand Tree to the Stadium spot.
+mariofrdzz's Bulbasaur used Bind Down on manuumontes’s N's Zorua for 20 damage. manuumontes's N's Zorua took 10 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 10 damage
+   • Weakness to Grass: 10 damage
+   • Total damage: 20 damage
+
+
+Pokémon Checkup
+1 damage counter was placed on manuumontes's N's Zorua for the Special Condition Poisoned.
+
+manuumontes's Turn
+manuumontes drew Basic Darkness Energy.
+manuumontes evolved N's Zorua to N's Zoroark ex in the Active Spot.
+- manuumontes's N's Zoroark ex is no longer Poisoned.
+manuumontes attached Basic Darkness Energy to N's Zoroark ex in the Active Spot.
+manuumontes played Lillie's Determination.
+- manuumontes shuffled Boss's Orders into their deck.
+- manuumontes drew 8 cards.
+   • N's PP Up, Night Stretcher, Air Balloon, N's Castle, Judge, Boss's Orders, N's Castle, Energy Recycler
+manuumontes played N's Castle to the Stadium spot.
+- mariofrdzz discarded Grand Tree.
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded Judge.
+- manuumontes drew 2 cards.
+   • Basic Darkness Energy, N's Zorua
+manuumontes's N's Zoroark ex used Night Joker on mariofrdzz’s Bulbasaur for 20 damage.
+- manuumontes chose Scratch
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Dawn.
+- mariofrdzz drew 3 cards.
+   • Chikorita, Bayleef, Meganium
+- mariofrdzz shuffled their deck.
+mariofrdzz attached Basic Grass Energy to Bulbasaur in the Active Spot.
+mariofrdzz played Chikorita to the Bench.
+mariofrdzz retreated Bulbasaur to the Bench.
+- 2 cards were discarded from mariofrdzz's Bulbasaur.
+   • Basic Grass Energy, Basic Grass Energy
+mariofrdzz's Chikorita is now in the Active Spot.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Night Stretcher.
+manuumontes attached Air Balloon to N's Zekrom on the Bench.
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded N's PP Up.
+- manuumontes drew 2 cards.
+   • N's Zoroark ex, N's Darmanitan
+manuumontes's N's Zoroark ex used Night Joker on mariofrdzz’s Chikorita for 20 damage.
+- manuumontes chose Scratch
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Ultra Ball.
+- mariofrdzz discarded 2 cards.
+   • Forest of Vitality, Ivysaur
+- mariofrdzz drew Meowth ex.
+- mariofrdzz shuffled their deck.
+mariofrdzz played Lillie's Determination.
+- mariofrdzz shuffled 5 cards into their deck.
+- mariofrdzz drew 8 cards.
+mariofrdzz attached Basic Grass Energy to Chikorita in the Active Spot.
+mariofrdzz's Chikorita used Razor Leaf on manuumontes’s N's Zoroark ex for 40 damage. manuumontes's N's Zoroark ex took 20 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 20 damage
+   • Weakness to Grass: 20 damage
+   • Total damage: 40 damage
+
+
+manuumontes's Turn
+manuumontes drew Basic Darkness Energy.
+manuumontes attached Basic Darkness Energy to Meowth ex on the Bench.
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded Night Stretcher.
+- manuumontes drew 2 cards.
+   • Basic Darkness Energy, Judge
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz evolved Chikorita to Bayleef in the Active Spot.
+mariofrdzz attached Basic Grass Energy to Bayleef in the Active Spot.
+mariofrdzz played Bug Catching Set.
+- mariofrdzz drew 2 cards.
+   • Basic Grass Energy, Teal Mask Ogerpon ex
+- mariofrdzz shuffled their deck.
+mariofrdzz played Poké Pad.
+- mariofrdzz drew Meganium.
+- mariofrdzz shuffled their deck.
+mariofrdzz's Bayleef used Push Down on manuumontes’s N's Zoroark ex for 100 damage. manuumontes's N's Zoroark ex took 50 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 50 damage
+   • Weakness to Grass: 50 damage
+   • Total damage: 100 damage
+
+- manuumontes's Pecharunt ex was switched with manuumontes's N's Zoroark ex to become the Active Pokémon.
+manuumontes's Pecharunt ex is now in the Active Spot.
+
+manuumontes's Turn
+manuumontes drew N's Zorua.
+manuumontes attached Basic Darkness Energy to N's Zorua on the Bench.
+manuumontes evolved N's Zorua to N's Zoroark ex on the Bench.
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded N's Castle.
+- manuumontes drew 2 cards.
+   • N's PP Up, Powerglass
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz evolved Bayleef to Meganium in the Active Spot.
+mariofrdzz attached Basic Grass Energy to Meganium in the Active Spot.
+mariofrdzz played Lillie's Determination.
+- mariofrdzz shuffled 5 cards into their deck.
+- mariofrdzz drew 8 cards.
+mariofrdzz played Night Stretcher.
+- mariofrdzz moved mariofrdzz's Basic Grass Energy to their hand.
+mariofrdzz played Teal Mask Ogerpon ex to the Bench.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew N's Darumaka.
+manuumontes attached Basic Darkness Energy to N's Zoroark ex on the Bench.
+manuumontes played N's Darumaka to the Bench.
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Basic Grass Energy to Meganium in the Active Spot.
+mariofrdzz's Meganium used Solar Beam on manuumontes’s Pecharunt ex for 140 damage.
+
+manuumontes's Turn
+manuumontes drew Janine's Secret Art.
+manuumontes evolved N's Darumaka to N's Darmanitan on the Bench.
+manuumontes played Janine's Secret Art.
+- manuumontes attached Basic Darkness Energy to Pecharunt ex in the Active Spot.
+- manuumontes attached Basic Darkness Energy to N's Zoroark ex on the Bench.
+- manuumontes shuffled their deck.
+- manuumontes's Pecharunt ex is now Poisoned.
+manuumontes ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on manuumontes's Pecharunt ex for the Special Condition Poisoned.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Ultra Ball.
+- mariofrdzz discarded 2 cards.
+   • Teal Mask Ogerpon ex, Mega Venusaur ex
+- mariofrdzz drew Meowth ex.
+- mariofrdzz shuffled their deck.
+mariofrdzz's Meganium used Solar Beam on manuumontes’s Pecharunt ex for 140 damage.
+manuumontes's Pecharunt ex was Knocked Out!
+Basic Darkness Energy was discarded from manuumontes's Pecharunt ex.
+mariofrdzz took 2 Prize cards.
+A card was added to mariofrdzz's hand.
+A card was added to mariofrdzz's hand.
+manuumontes's N's Zoroark ex is now in the Active Spot.
+
+manuumontes's Turn
+manuumontes drew Cyrano.
+manuumontes's N's Zoroark ex used Night Joker on mariofrdzz’s Meganium for 250 damage.
+- manuumontes chose Rampaging Thunder
+mariofrdzz's Meganium was Knocked Out!
+- 6 cards were discarded from mariofrdzz's Meganium.
+   • Basic Grass Energy, Basic Grass Energy, Basic Grass Energy, Basic Grass Energy, Bayleef, Chikorita
+manuumontes took a Prize card.
+Basic Darkness Energy was added to manuumontes's hand.
+mariofrdzz's Bulbasaur is now in the Active Spot.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz evolved Bulbasaur to Ivysaur in the Active Spot.
+mariofrdzz played Teal Mask Ogerpon ex to the Bench.
+mariofrdzz played Boss's Orders.
+- manuumontes's N's Darmanitan was switched with manuumontes's N's Zoroark ex to become the Active Pokémon.
+manuumontes's N's Darmanitan is now in the Active Spot.
+mariofrdzz attached Basic Grass Energy to Ivysaur in the Active Spot.
+mariofrdzz played Meowth ex to the Bench.
+mariofrdzz's Meowth ex used Last-Ditch Catch.
+- mariofrdzz drew Judge.
+- mariofrdzz shuffled their deck.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew N's PP Up.
+manuumontes attached Basic Darkness Energy to Meowth ex on the Bench.
+manuumontes played Energy Recycler.
+- manuumontes shuffled Basic Darkness Energy into their deck.
+manuumontes played Night Stretcher.
+- manuumontes moved manuumontes's Pecharunt ex to their hand.
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded Boss's Orders.
+- manuumontes drew 2 cards.
+   • Fezandipiti ex, Cyrano
+manuumontes played Fezandipiti ex to the Bench.
+manuumontes retreated N's Darmanitan to the Bench.
+manuumontes's N's Zoroark ex is now in the Active Spot.
+manuumontes's N's Zoroark ex used Night Joker on mariofrdzz’s Ivysaur for 70 damage.
+- manuumontes chose Shred
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Poké Pad.
+- mariofrdzz drew Ivysaur.
+- mariofrdzz shuffled their deck.
+mariofrdzz played Bug Catching Set.
+- mariofrdzz drew 2 cards.
+   • Mega Venusaur ex, Basic Grass Energy
+- mariofrdzz shuffled their deck.
+mariofrdzz attached Basic Grass Energy to Ivysaur in the Active Spot.
+mariofrdzz evolved Ivysaur to Mega Venusaur ex in the Active Spot.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Buddy-Buddy Poffin.
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded Cyrano.
+- manuumontes drew 2 cards.
+   • N's Zoroark ex, Lillie's Determination
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded Cyrano.
+- manuumontes drew 2 cards.
+   • N's Darumaka, Binding Mochi
+manuumontes's N's Zoroark ex used Night Joker on mariofrdzz’s Mega Venusaur ex for 150 damage.
+- Damage breakdown:
+   • 5 attached Energy: 150 damage
+
+- manuumontes chose Back Draft
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Basic Grass Energy to Mega Venusaur ex in the Active Spot.
+mariofrdzz played Judge.
+- mariofrdzz shuffled 4 cards into their deck.
+- manuumontes shuffled 12 cards into their deck.
+   • N's Zorua, Judge, N's Zorua, N's PP Up, Powerglass, N's PP Up, Pecharunt ex, Buddy-Buddy Poffin, N's Zoroark ex, Lillie's Determination, N's Darumaka, Binding Mochi
+- mariofrdzz drew 4 cards.
+- manuumontes drew 4 cards.
+   • Buddy-Buddy Poffin, Powerglass, Cyrano, N's PP Up
+mariofrdzz's Mega Venusaur ex used Solar Transfer.
+- mariofrdzz attached Basic Grass Energy to Meowth ex on the Bench.
+- mariofrdzz attached Basic Grass Energy to Meowth ex on the Bench.
+- mariofrdzz attached Basic Grass Energy to Meowth ex on the Bench.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Pecharunt ex.
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded N's PP Up.
+- manuumontes drew 2 cards.
+   • N's PP Up, Judge
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded Judge.
+- manuumontes drew 2 cards.
+   • N's PP Up, Binding Mochi
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Ultra Ball.
+- mariofrdzz discarded 2 cards.
+   • Meganium, Lana's Aid
+- mariofrdzz drew Mega Venusaur ex.
+- mariofrdzz shuffled their deck.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Hero's Cape.
+manuumontes attached Hero's Cape to N's Zoroark ex in the Active Spot.
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded Cyrano.
+- manuumontes drew 2 cards.
+   • Ultra Ball, Team Rocket's Petrel
+manuumontes played Ultra Ball.
+- manuumontes discarded 2 cards.
+   • Binding Mochi, N's PP Up
+- manuumontes drew N's Reshiram.
+- manuumontes shuffled their deck.
+manuumontes played Team Rocket's Petrel.
+- manuumontes drew Redeemable Ticket.
+- manuumontes shuffled their deck.
+manuumontes played Redeemable Ticket.
+- manuumontes shuffled their Prize cards.
+- manuumontes put 5 cards on the bottom of their deck.
+- manuumontes moved manuumontes's 5 cards to the Prize cards.
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded Buddy-Buddy Poffin.
+- manuumontes drew 2 cards.
+   • N's Zoroark ex, Basic Darkness Energy
+manuumontes attached Basic Darkness Energy to Meowth ex on the Bench.
+manuumontes retreated N's Zoroark ex to the Bench.
+manuumontes's Meowth ex is now in the Active Spot.
+manuumontes's Meowth ex used Tuck Tail on mariofrdzz’s Mega Venusaur ex for 60 damage.
+- manuumontes moved manuumontes's 4 cards to their hand.
+   • Meowth ex, Basic Darkness Energy, Basic Darkness Energy, Basic Darkness Energy
+manuumontes's N's Zoroark ex is now in the Active Spot.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz played Dawn.
+- mariofrdzz drew Fezandipiti ex.
+- mariofrdzz shuffled their deck.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Buddy-Buddy Poffin.
+manuumontes played N's Reshiram to the Bench.
+manuumontes's N's Zoroark ex used Night Joker on mariofrdzz’s Mega Venusaur ex for 360 damage.
+- Damage breakdown:
+   • 18 damage counters: 360 damage
+
+- manuumontes chose Powerful Rage
+mariofrdzz's Mega Venusaur ex was Knocked Out!
+- 2 cards were discarded from mariofrdzz's Mega Venusaur ex.
+   • Ivysaur, Bulbasaur
+manuumontes took 3 Prize cards.
+N's Zorua was added to manuumontes's hand.
+N's Zoroark ex was added to manuumontes's hand.
+N's Darumaka was added to manuumontes's hand.
+mariofrdzz's Meowth ex is now in the Active Spot.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Basic Grass Energy to Meowth ex in the Active Spot.
+mariofrdzz's Meowth ex used Tuck Tail on manuumontes’s N's Zoroark ex for 60 damage.
+- mariofrdzz moved mariofrdzz's 5 cards to their hand.
+   • Meowth ex, Basic Grass Energy, Basic Grass Energy, Basic Grass Energy, Basic Grass Energy
+mariofrdzz's Teal Mask Ogerpon ex is now in the Active Spot.
+
+manuumontes's Turn
+manuumontes drew Poké Pad.
+manuumontes attached Basic Darkness Energy to Fezandipiti ex on the Bench.
+manuumontes played Poké Pad.
+- manuumontes drew N's Zorua.
+- manuumontes shuffled their deck.
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Basic Grass Energy to Teal Mask Ogerpon ex in the Active Spot.
+mariofrdzz played Fezandipiti ex to the Bench.
+mariofrdzz played Boss's Orders.
+- manuumontes's N's Reshiram was switched with manuumontes's N's Zoroark ex to become the Active Pokémon.
+manuumontes's N's Reshiram is now in the Active Spot.
+mariofrdzz played Meowth ex to the Bench.
+mariofrdzz's Meowth ex used Last-Ditch Catch.
+- mariofrdzz drew Wally's Compassion.
+- mariofrdzz shuffled their deck.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Poké Pad.
+manuumontes attached Basic Darkness Energy to Fezandipiti ex on the Bench.
+manuumontes played Poké Pad.
+- manuumontes shuffled their deck.
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Basic Grass Energy to Teal Mask Ogerpon ex in the Active Spot.
+mariofrdzz played Forest of Vitality to the Stadium spot.
+- manuumontes discarded N's Castle.
+mariofrdzz ended their turn.
+
+manuumontes's Turn
+manuumontes drew Boss's Orders.
+manuumontes attached Basic Darkness Energy to Fezandipiti ex on the Bench.
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded Buddy-Buddy Poffin.
+- manuumontes drew 2 cards.
+   • Lillie's Determination, Ultra Ball
+manuumontes's N's Zoroark ex used Trade.
+- manuumontes discarded Lillie's Determination.
+- manuumontes drew 2 cards.
+   • Buddy-Buddy Poffin, Lillie's Determination
+manuumontes ended their turn.
+
+mariofrdzz's Turn
+mariofrdzz drew a card.
+mariofrdzz attached Basic Grass Energy to Teal Mask Ogerpon ex in the Active Spot.
+mariofrdzz's Teal Mask Ogerpon ex used Myriad Leaf Shower on manuumontes’s N's Reshiram for 120 damage.
+- Damage breakdown:
+   • Base damage: 30 damage
+   • 3 attached Energy: 90 damage
+   • Total damage: 120 damage
+
+
+manuumontes's Turn
+Your deck ran out of cards. mariofrdzz wins.
+

@@ -158,19 +158,19 @@ class RiscVBackend:
                            lw  reg, 0(reg)     (y lo que hay en ella)
             Var local      lw  reg, -12(s0)
             Temp           lw  reg, -24(s0)
-            Array entero   su dirección (load_address): un array solo aparece así al pasarlo a una función,
+            Array entero   su dirección (load_array_base): un array solo aparece así al pasarlo a una función,
                            y lo que se pasa es dónde está, no lo que contiene"""
         if isinstance(op, Const):
             self.emit(f"li {reg}, {op.value}")
         elif isinstance(op, Var) and op.symbol.kind.is_array:
-            self.load_address(op.symbol, reg)
+            self.load_array_base(op.symbol, reg)
         elif isinstance(op, Var) and is_global(op.symbol):
             self.emit(f"la {reg}, {asm_name(op.symbol)}")
             self.emit(f"lw {reg}, 0({reg})")
         else:                                      # local, parámetro o temporal: en el marco
             self.emit(f"lw {reg}, {self.offsets[op]}(s0)")
 
-    def load_address(self, array: Symbol, reg: str) -> None:
+    def load_array_base(self, array: Symbol, reg: str) -> None:
         """Deja en reg la dirección de array[0]:
             global         la   reg, v_datos       la etiqueta es la dirección
             local          addi reg, s0, -32       vive en el marco: es s0 + su offset
@@ -193,7 +193,7 @@ class RiscVBackend:
         self.load_operand(index, "t1")
         self.emit("blt t1, zero, _index_error")
         self.emit("slli t1, t1, 2")
-        self.load_address(array.symbol, "t2")
+        self.load_array_base(array.symbol, "t2")
         self.emit("add t1, t1, t2")
 
     def store_result(self, reg: str, dest: Union[Var, Temp]) -> None:

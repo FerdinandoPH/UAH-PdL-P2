@@ -1,12 +1,35 @@
 from dataclasses import dataclass, field
+from enum import StrEnum
 from typing import Dict, List, Optional
+
+
+class SymType(StrEnum):
+    """Tipo de un símbolo o de una expresión. Su valor es el texto de C- (SymType("int") is SymType.INT)."""
+    INT = "int"
+    CHAR = "char"
+    BOOL = "bool"
+    VOID = "void"
+    ERROR = "error"   # solo en expresiones: ya se informó de un fallo y no hay que dar más errores
+
+
+class SymKind(StrEnum):
+    """Qué clase de cosa nombra un símbolo."""
+    VAR = "var"
+    ARRAY = "array"
+    PARAM = "param"
+    PARAM_ARRAY = "param_array"   # array recibido como parámetro: guarda una dirección
+    FUNC = "func"
+
+    @property
+    def is_array(self) -> bool:
+        return self in (SymKind.ARRAY, SymKind.PARAM_ARRAY)
 
 
 @dataclass
 class Symbol:
     name: str
-    sym_type: str          # 'int', 'char', 'bool', 'void'
-    kind: str              # 'var', 'array', 'param', 'param_array', 'func'
+    sym_type: SymType      # en una función, el tipo que devuelve
+    kind: SymKind
     line: int
     size_bytes: int = 4             # 4 bytes (int) o 1 byte (char/bool)
     lower_bound: int = 0            # Límite inferior del array (siempre 0 en C-)
@@ -53,22 +76,22 @@ class SymbolTable:
         # int input(void)
         input_sym = Symbol(
             name="input",
-            sym_type="int",
-            kind="func",
+            sym_type=SymType.INT,
+            kind=SymKind.FUNC,
             line=0,
             params=[]
         )
         # void output(int x)
         output_param = Symbol(
             name="x",
-            sym_type="int",
-            kind="param",
+            sym_type=SymType.INT,
+            kind=SymKind.PARAM,
             line=0
         )
         output_sym = Symbol(
             name="output",
-            sym_type="void",
-            kind="func",
+            sym_type=SymType.VOID,
+            kind=SymKind.FUNC,
             line=0,
             params=[output_param]
         )

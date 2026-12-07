@@ -1,7 +1,12 @@
+# El runtime de ANTLR declara que todo hijo del árbol puede ser None y que visit() no devuelve nada.
+# En un árbol ya parseado sin errores no es así, de modo que se desactivan esos avisos en este fichero.
+# pyright: reportOptionalMemberAccess=false, reportOptionalSubscript=false, reportOptionalIterable=false
+# pyright: reportAttributeAccessIssue=false, reportArgumentType=false, reportReturnType=false
+# pyright: reportGeneralTypeIssues=false
 from typing import Any, Dict, List, Optional, Tuple
-from Cminus_extraParser import Cminus_extraParser
-from Cminus_extraVisitor import Cminus_extraVisitor
-from symbol_table import Symbol, SymbolTable
+from antlr_output.Cminus_extraParser import Cminus_extraParser
+from antlr_output.Cminus_extraVisitor import Cminus_extraVisitor
+from symbol_table import Symbol, SymbolTable, SymKind, SymType
 
 
 class SemanticVisitor(Cminus_extraVisitor):
@@ -32,20 +37,21 @@ class SemanticVisitor(Cminus_extraVisitor):
             self.annotations[ctx] = {}
         self.annotations[ctx].update(kwargs)
 
-    def _is_numeric(self, t: Optional[str]) -> bool:
-        return t in ("int", "char")
+    def _is_numeric(self, t: Optional[SymType]) -> bool:
+        # Como en C, char y bool son enteros (bool vale 0 o 1): en C- una comparación es un int (Louden, A.2)
+        return t in (SymType.INT, SymType.CHAR, SymType.BOOL)
 
-    def _is_condition_valid(self, t: Optional[str]) -> bool:
+    def _is_condition_valid(self, t: Optional[SymType]) -> bool:
         # En C- las condiciones pueden ser int (0/no-0) o bool (ampliación)
-        return t in ("int", "char", "bool")
+        return t in (SymType.INT, SymType.CHAR, SymType.BOOL)
 
-    def _are_types_compatible(self, target: Optional[str], source: Optional[str]) -> bool:
-        if target is None or source is None or target == "error" or source == "error":
+    def _are_types_compatible(self, target: Optional[SymType], source: Optional[SymType]) -> bool:
+        if target is None or source is None or target == SymType.ERROR or source == SymType.ERROR:
             return True  # Evitar cascada de errores
         if target == source:
             return True
-        # Permitimos promoción/compatibilidad entre int y char (ambos enteros)
-        if {target, source} <= {"int", "char"}:
+        # int, char y bool son compatibles entre sí (todos son enteros, como en C)
+        if self._is_numeric(target) and self._is_numeric(source):
             return True
         return False
 
@@ -69,10 +75,10 @@ class SemanticVisitor(Cminus_extraVisitor):
                 self.error(line, "la última declaración del programa debe ser 'void main(void)'.")
             else:
                 fn_name = fun_decl.ID().getText()
-                fn_type = fun_decl.type_specifier().getText()
+                fn_type = SymType(fun_decl.type_specifier().getText())
                 has_void_params = fun_decl.params().VOID() is not None
                 line = fun_decl.start.line
-                if fn_name != "main" or fn_type != "void" or not has_void_params:
+                if fn_name != "main" or fn_type != SymType.VOID or not has_void_params:
                     self.error(
                         line,
                         f"la última declaración del programa debe ser 'void main(void)', "
@@ -97,20 +103,20 @@ class SemanticVisitor(Cminus_extraVisitor):
         return None
 
     def visitVar_declaration(self, ctx: Cminus_extraParser.Var_declarationContext):
-        var_type = ctx.type_specifier().getText()
+        var_type = SymType(ctx.type_specifier().getText())
         var_name = ctx.ID().getText()
         line = ctx.ID().getSymbol().line
         is_array = ctx.LBRACKET() is not None
         array_size = int(ctx.NUM().getText()) if is_array else None
 
-        if var_type == "void":
+        if var_type == SymType.VOID:
             self.error(line, f"la variable '{var_name}' no puede declararse de tipo 'void'.")
             return None
 
         if is_array and array_size is not None and array_size <= 0:
             self.error(line, f"el tamaño del array '{var_name}' debe ser mayor que 0.")
 
-        kind = "array" if is_array else "var"
+        kind = SymKind.ARRAY if is_array else SymKind.VAR
         sym = Symbol(
             name=var_name,
             sym_type=var_type,
@@ -121,7 +127,10 @@ class SemanticVisitor(Cminus_extraVisitor):
 
         # Cálculo de offset local en pila (4 bytes por palabra en RV32)
         if not self.symtab.is_global:
-            words = array_size if is_array else 1
+            words = 1
+            if is_array:
+                assert array_size is not None  # un array siempre se declara con su NUM
+                words = array_size
             self._local_offset_counter -= 4 * words
             sym.offset = self._local_offset_counter
 
@@ -133,7 +142,7 @@ class SemanticVisitor(Cminus_extraVisitor):
         return sym
 
     def visitFun_declaration(self, ctx: Cminus_extraParser.Fun_declarationContext):
-        ret_type = ctx.type_specifier().getText()
+        ret_type = SymType(ctx.type_specifier().getText())
         fn_name = ctx.ID().getText()
         line = ctx.ID().getSymbol().line
 
@@ -143,12 +152,12 @@ class SemanticVisitor(Cminus_extraVisitor):
         if ctx.params().param_list() is not None:
             param_nodes = self._flatten_param_list(ctx.params().param_list())
             for idx, p_ctx in enumerate(param_nodes):
-                p_type = p_ctx.type_specifier().getText()
+                p_type = SymType(p_ctx.type_specifier().getText())
                 p_name = p_ctx.ID().getText()
                 p_line = p_ctx.ID().getSymbol().line
                 p_is_array = p_ctx.LBRACKET() is not None
 
-                if p_type == "void":
+                if p_type == SymType.VOID:
                     self.error(p_line, f"el parámetro '{p_name}' no puede ser de tipo 'void'.")
                 if p_name in seen_param_names:
                     self.error(p_line, f"parámetro duplicado '{p_name}' en la función '{fn_name}'.")
@@ -157,7 +166,7 @@ class SemanticVisitor(Cminus_extraVisitor):
                 p_sym = Symbol(
                     name=p_name,
                     sym_type=p_type,
-                    kind="param_array" if p_is_array else "param",
+                    kind=SymKind.PARAM_ARRAY if p_is_array else SymKind.PARAM,
                     line=p_line,
                     offset=idx  # Índice de argumento (a0..a7 o pila)
                 )
@@ -167,7 +176,7 @@ class SemanticVisitor(Cminus_extraVisitor):
         fn_sym = Symbol(
             name=fn_name,
             sym_type=ret_type,
-            kind="func",
+            kind=SymKind.FUNC,
             line=line,
             params=params
         )
@@ -205,11 +214,11 @@ class SemanticVisitor(Cminus_extraVisitor):
     # BLOQUES Y SENTENCIAS
     # -------------------------------------------------------------------------
     def visitCompound_stmt(self, ctx: Cminus_extraParser.Compound_stmtContext):
-        scope_name = (
-            f"func:{self.current_function.name}"
-            if self._pending_func_params is not None and self.symtab.is_global
-            else "block"
-        )
+        if self.symtab.is_global:  # bloque principal de una función: lo abre visitFun_declaration
+            assert self.current_function is not None
+            scope_name = f"func:{self.current_function.name}"
+        else:
+            scope_name = "block"
         self.symtab.enter_scope(scope_name)
 
         # Si es el bloque principal de una función, insertar sus parámetros en este mismo ámbito
@@ -269,7 +278,7 @@ class SemanticVisitor(Cminus_extraVisitor):
         cond_type, cond_is_arr = self.visit(ctx.expression())
         line = ctx.IF().getSymbol().line
         if cond_is_arr or not self._is_condition_valid(cond_type):
-            if cond_type != "error":
+            if cond_type != SymType.ERROR:
                 self.error(line, "la condición del 'if' debe ser una expresión escalar válida.")
 
         for stmt in ctx.statement():
@@ -287,7 +296,7 @@ class SemanticVisitor(Cminus_extraVisitor):
         cond_type, cond_is_arr = self.visit(ctx.expression())
         line = ctx.WHILE().getSymbol().line
         if cond_is_arr or not self._is_condition_valid(cond_type):
-            if cond_type != "error":
+            if cond_type != SymType.ERROR:
                 self.error(line, "la condición del 'while' debe ser una expresión escalar válida.")
         self.visit(ctx.statement())
         return None
@@ -317,7 +326,7 @@ class SemanticVisitor(Cminus_extraVisitor):
         if cond_expr is not None:
             cond_type, cond_is_arr = self.visit(cond_expr)
             if cond_is_arr or not self._is_condition_valid(cond_type):
-                if cond_type != "error":
+                if cond_type != SymType.ERROR:
                     self.error(line, "la condición del bucle 'for' debe ser una expresión escalar válida.")
         if step_expr is not None:
             self.visit(step_expr)
@@ -334,13 +343,13 @@ class SemanticVisitor(Cminus_extraVisitor):
         expected_ret = self.current_function.sym_type
         has_expr = ctx.expression() is not None
 
-        if expected_ret == "void" and has_expr:
+        if expected_ret == SymType.VOID and has_expr:
             self.error(
                 line,
                 f"la función '{self.current_function.name}' es de tipo 'void' y no puede devolver un valor."
             )
             self.visit(ctx.expression())
-        elif expected_ret != "void" and not has_expr:
+        elif expected_ret != SymType.VOID and not has_expr:
             self.error(
                 line,
                 f"la función '{self.current_function.name}' debe devolver un valor de tipo '{expected_ret}'."
@@ -360,38 +369,38 @@ class SemanticVisitor(Cminus_extraVisitor):
     # -------------------------------------------------------------------------
     # EXPRESIONES (devuelven tupla: (tipo: str, es_array: bool))
     # -------------------------------------------------------------------------
-    def visitExpression(self, ctx: Cminus_extraParser.ExpressionContext) -> Tuple[str, bool]:
+    def visitExpression(self, ctx: Cminus_extraParser.ExpressionContext) -> Tuple[SymType, bool]:
         if ctx.ASSIGN() is not None:
             line = ctx.ASSIGN().getSymbol().line
             lhs_type, lhs_is_arr = self.visit(ctx.var())
             rhs_type, rhs_is_arr = self.visit(ctx.expression())
 
-            if lhs_type == "error" or rhs_type == "error":
-                self.annotate(ctx, type="error", is_array=False)
-                return ("error", False)
+            if lhs_type == SymType.ERROR or rhs_type == SymType.ERROR:
+                self.annotate(ctx, type=SymType.ERROR, is_array=False)
+                return (SymType.ERROR, False)
 
             if lhs_is_arr:
                 self.error(line, "no se puede asignar un valor directamente a un array sin indexar.")
-                self.annotate(ctx, type="error", is_array=False)
-                return ("error", False)
+                self.annotate(ctx, type=SymType.ERROR, is_array=False)
+                return (SymType.ERROR, False)
 
             if rhs_is_arr:
                 self.error(line, "no se puede asignar un array a una variable escalar.")
-                self.annotate(ctx, type="error", is_array=False)
-                return ("error", False)
+                self.annotate(ctx, type=SymType.ERROR, is_array=False)
+                return (SymType.ERROR, False)
 
-            if rhs_type == "void":
+            if rhs_type == SymType.VOID:
                 self.error(line, "no se puede asignar el resultado de una función 'void'.")
-                self.annotate(ctx, type="error", is_array=False)
-                return ("error", False)
+                self.annotate(ctx, type=SymType.ERROR, is_array=False)
+                return (SymType.ERROR, False)
 
             if not self._are_types_compatible(lhs_type, rhs_type):
                 self.error(
                     line,
                     f"asignación incompatible: no se puede asignar '{rhs_type}' a '{lhs_type}'."
                 )
-                self.annotate(ctx, type="error", is_array=False)
-                return ("error", False)
+                self.annotate(ctx, type=SymType.ERROR, is_array=False)
+                return (SymType.ERROR, False)
 
             self.annotate(ctx, type=lhs_type, is_array=False)
             return (lhs_type, False)
@@ -400,94 +409,94 @@ class SemanticVisitor(Cminus_extraVisitor):
         self.annotate(ctx, type=res[0], is_array=res[1])
         return res
 
-    def visitLogical_or_expression(self, ctx: Cminus_extraParser.Logical_or_expressionContext) -> Tuple[str, bool]:
+    def visitLogical_or_expression(self, ctx: Cminus_extraParser.Logical_or_expressionContext) -> Tuple[SymType, bool]:
         if ctx.LOGICAL_OR() is not None:
             line = ctx.LOGICAL_OR().getSymbol().line
             t1, arr1 = self.visit(ctx.logical_or_expression())
             t2, arr2 = self.visit(ctx.logical_and_expression())
-            if t1 == "error" or t2 == "error":
-                return ("error", False)
+            if t1 == SymType.ERROR or t2 == SymType.ERROR:
+                return (SymType.ERROR, False)
             if arr1 or arr2 or not self._is_condition_valid(t1) or not self._is_condition_valid(t2):
                 self.error(line, "los operandos de '||' deben ser expresiones escalares válidas.")
-                return ("error", False)
-            self.annotate(ctx, type="bool", is_array=False)
-            return ("bool", False)
+                return (SymType.ERROR, False)
+            self.annotate(ctx, type=SymType.BOOL, is_array=False)
+            return (SymType.BOOL, False)
 
         return self.visit(ctx.logical_and_expression())
 
-    def visitLogical_and_expression(self, ctx: Cminus_extraParser.Logical_and_expressionContext) -> Tuple[str, bool]:
+    def visitLogical_and_expression(self, ctx: Cminus_extraParser.Logical_and_expressionContext) -> Tuple[SymType, bool]:
         if ctx.LOGICAL_AND() is not None:
             line = ctx.LOGICAL_AND().getSymbol().line
             t1, arr1 = self.visit(ctx.logical_and_expression())
             t2, arr2 = self.visit(ctx.simple_expression())
-            if t1 == "error" or t2 == "error":
-                return ("error", False)
+            if t1 == SymType.ERROR or t2 == SymType.ERROR:
+                return (SymType.ERROR, False)
             if arr1 or arr2 or not self._is_condition_valid(t1) or not self._is_condition_valid(t2):
                 self.error(line, "los operandos de '&&' deben ser expresiones escalares válidas.")
-                return ("error", False)
-            self.annotate(ctx, type="bool", is_array=False)
-            return ("bool", False)
+                return (SymType.ERROR, False)
+            self.annotate(ctx, type=SymType.BOOL, is_array=False)
+            return (SymType.BOOL, False)
 
         return self.visit(ctx.simple_expression())
 
-    def visitSimple_expression(self, ctx: Cminus_extraParser.Simple_expressionContext) -> Tuple[str, bool]:
+    def visitSimple_expression(self, ctx: Cminus_extraParser.Simple_expressionContext) -> Tuple[SymType, bool]:
         if ctx.relop() is not None:
             line = ctx.relop().start.line
             t1, arr1 = self.visit(ctx.additive_expression(0))
             t2, arr2 = self.visit(ctx.additive_expression(1))
-            if t1 == "error" or t2 == "error":
-                return ("error", False)
+            if t1 == SymType.ERROR or t2 == SymType.ERROR:
+                return (SymType.ERROR, False)
             if arr1 or arr2:
                 self.error(line, "no se pueden comparar arrays directamente sin indexar.")
-                return ("error", False)
-            if t1 == "void" or t2 == "void":
+                return (SymType.ERROR, False)
+            if t1 == SymType.VOID or t2 == SymType.VOID:
                 self.error(line, "no se puede usar una expresión 'void' en una comparación.")
-                return ("error", False)
+                return (SymType.ERROR, False)
             if not self._are_types_compatible(t1, t2):
                 self.error(line, f"comparación incompatible entre '{t1}' y '{t2}'.")
-                return ("error", False)
-            self.annotate(ctx, type="bool", is_array=False)
-            return ("bool", False)
+                return (SymType.ERROR, False)
+            self.annotate(ctx, type=SymType.BOOL, is_array=False)
+            return (SymType.BOOL, False)
 
         return self.visit(ctx.additive_expression(0))
 
-    def visitAdditive_expression(self, ctx: Cminus_extraParser.Additive_expressionContext) -> Tuple[str, bool]:
+    def visitAdditive_expression(self, ctx: Cminus_extraParser.Additive_expressionContext) -> Tuple[SymType, bool]:
         if ctx.addop() is not None:
             line = ctx.addop().start.line
             t1, arr1 = self.visit(ctx.additive_expression())
             t2, arr2 = self.visit(ctx.term())
-            if t1 == "error" or t2 == "error":
-                return ("error", False)
+            if t1 == SymType.ERROR or t2 == SymType.ERROR:
+                return (SymType.ERROR, False)
             if arr1 or arr2:
                 self.error(line, "no se puede operar aritméticamente con un array sin indexar.")
-                return ("error", False)
+                return (SymType.ERROR, False)
             if not self._is_numeric(t1) or not self._is_numeric(t2):
                 self.error(line, f"operación aritmética inválida entre '{t1}' y '{t2}'.")
-                return ("error", False)
-            self.annotate(ctx, type="int", is_array=False)
-            return ("int", False)
+                return (SymType.ERROR, False)
+            self.annotate(ctx, type=SymType.INT, is_array=False)
+            return (SymType.INT, False)
 
         return self.visit(ctx.term())
 
-    def visitTerm(self, ctx: Cminus_extraParser.TermContext) -> Tuple[str, bool]:
+    def visitTerm(self, ctx: Cminus_extraParser.TermContext) -> Tuple[SymType, bool]:
         if ctx.mulop() is not None:
             line = ctx.mulop().start.line
             t1, arr1 = self.visit(ctx.term())
             t2, arr2 = self.visit(ctx.factor())
-            if t1 == "error" or t2 == "error":
-                return ("error", False)
+            if t1 == SymType.ERROR or t2 == SymType.ERROR:
+                return (SymType.ERROR, False)
             if arr1 or arr2:
                 self.error(line, "no se puede operar aritméticamente con un array sin indexar.")
-                return ("error", False)
+                return (SymType.ERROR, False)
             if not self._is_numeric(t1) or not self._is_numeric(t2):
                 self.error(line, f"operación aritmética inválida entre '{t1}' y '{t2}'.")
-                return ("error", False)
-            self.annotate(ctx, type="int", is_array=False)
-            return ("int", False)
+                return (SymType.ERROR, False)
+            self.annotate(ctx, type=SymType.INT, is_array=False)
+            return (SymType.INT, False)
 
         return self.visit(ctx.factor())
 
-    def visitFactor(self, ctx: Cminus_extraParser.FactorContext) -> Tuple[str, bool]:
+    def visitFactor(self, ctx: Cminus_extraParser.FactorContext) -> Tuple[SymType, bool]:
         if ctx.expression() is not None:
             res = self.visit(ctx.expression())
             self.annotate(ctx, type=res[0], is_array=res[1])
@@ -496,24 +505,24 @@ class SemanticVisitor(Cminus_extraVisitor):
         if ctx.MINUS() is not None:
             line = ctx.MINUS().getSymbol().line
             t, is_arr = self.visit(ctx.factor())
-            if t == "error":
-                return ("error", False)
+            if t == SymType.ERROR:
+                return (SymType.ERROR, False)
             if is_arr or not self._is_numeric(t):
                 self.error(line, f"el operador menos unario '-' requiere un operando numérico, no '{t}'.")
-                return ("error", False)
-            self.annotate(ctx, type="int", is_array=False)
-            return ("int", False)
+                return (SymType.ERROR, False)
+            self.annotate(ctx, type=SymType.INT, is_array=False)
+            return (SymType.INT, False)
 
         if ctx.NOT() is not None:
             line = ctx.NOT().getSymbol().line
             t, is_arr = self.visit(ctx.factor())
-            if t == "error":
-                return ("error", False)
+            if t == SymType.ERROR:
+                return (SymType.ERROR, False)
             if is_arr or not self._is_condition_valid(t):
                 self.error(line, f"el operador '!' requiere un operando escalar válido, no '{t}'.")
-                return ("error", False)
-            self.annotate(ctx, type="bool", is_array=False)
-            return ("bool", False)
+                return (SymType.ERROR, False)
+            self.annotate(ctx, type=SymType.BOOL, is_array=False)
+            return (SymType.BOOL, False)
 
         if ctx.var() is not None:
             return self.visit(ctx.var())
@@ -522,20 +531,20 @@ class SemanticVisitor(Cminus_extraVisitor):
             return self.visit(ctx.call())
 
         if ctx.NUM() is not None:
-            self.annotate(ctx, type="int", is_array=False)
-            return ("int", False)
+            self.annotate(ctx, type=SymType.INT, is_array=False)
+            return (SymType.INT, False)
 
         if ctx.CHARACTER() is not None:
-            self.annotate(ctx, type="char", is_array=False)
-            return ("char", False)
+            self.annotate(ctx, type=SymType.CHAR, is_array=False)
+            return (SymType.CHAR, False)
 
         if ctx.bool_literal() is not None:
-            self.annotate(ctx, type="bool", is_array=False)
-            return ("bool", False)
+            self.annotate(ctx, type=SymType.BOOL, is_array=False)
+            return (SymType.BOOL, False)
 
-        return ("error", False)
+        return (SymType.ERROR, False)
 
-    def visitVar(self, ctx: Cminus_extraParser.VarContext) -> Tuple[str, bool]:
+    def visitVar(self, ctx: Cminus_extraParser.VarContext) -> Tuple[SymType, bool]:
         var_name = ctx.ID().getText()
         line = ctx.ID().getSymbol().line
         is_indexed = ctx.LBRACKET() is not None
@@ -543,23 +552,23 @@ class SemanticVisitor(Cminus_extraVisitor):
         sym = self.symtab.resolve(var_name)
         if sym is None:
             self.error(line, f"la variable '{var_name}' no está declarada.")
-            self.annotate(ctx, type="error", is_array=False)
-            return ("error", False)
+            self.annotate(ctx, type=SymType.ERROR, is_array=False)
+            return (SymType.ERROR, False)
 
-        if sym.kind == "func":
+        if sym.kind == SymKind.FUNC:
             self.error(line, f"'{var_name}' es una función y no puede usarse como variable.")
-            self.annotate(ctx, symbol=sym, type="error", is_array=False)
-            return ("error", False)
+            self.annotate(ctx, symbol=sym, type=SymType.ERROR, is_array=False)
+            return (SymType.ERROR, False)
 
-        sym_is_array = sym.kind in ("array", "param_array")
+        sym_is_array = sym.kind.is_array
 
         if is_indexed:
             idx_type, idx_is_arr = self.visit(ctx.expression())
             if not sym_is_array:
                 self.error(line, f"la variable '{var_name}' no es un array y no puede indexarse.")
-                self.annotate(ctx, symbol=sym, type="error", is_array=False)
-                return ("error", False)
-            if idx_type != "error" and (idx_is_arr or not self._is_numeric(idx_type)):
+                self.annotate(ctx, symbol=sym, type=SymType.ERROR, is_array=False)
+                return (SymType.ERROR, False)
+            if idx_type != SymType.ERROR and (idx_is_arr or not self._is_numeric(idx_type)):
                 self.error(line, f"el índice del array '{var_name}' debe ser entero, no '{idx_type}'.")
             self.annotate(ctx, symbol=sym, type=sym.sym_type, is_array=False, is_indexed=True)
             return (sym.sym_type, False)
@@ -569,7 +578,7 @@ class SemanticVisitor(Cminus_extraVisitor):
             self.annotate(ctx, symbol=sym, type=sym.sym_type, is_array=sym_is_array, is_indexed=False)
             return (sym.sym_type, sym_is_array)
 
-    def visitCall(self, ctx: Cminus_extraParser.CallContext) -> Tuple[str, bool]:
+    def visitCall(self, ctx: Cminus_extraParser.CallContext) -> Tuple[SymType, bool]:
         fn_name = ctx.ID().getText()
         line = ctx.ID().getSymbol().line
 
@@ -579,15 +588,15 @@ class SemanticVisitor(Cminus_extraVisitor):
             # Visitar argumentos igualmente para detectar errores dentro de ellos
             for arg_ctx in self._extract_args(ctx.args()):
                 self.visit(arg_ctx)
-            self.annotate(ctx, type="error", is_array=False)
-            return ("error", False)
+            self.annotate(ctx, type=SymType.ERROR, is_array=False)
+            return (SymType.ERROR, False)
 
-        if sym.kind != "func":
+        if sym.kind != SymKind.FUNC:
             self.error(line, f"'{fn_name}' no es una función y no puede ser llamada.")
             for arg_ctx in self._extract_args(ctx.args()):
                 self.visit(arg_ctx)
-            self.annotate(ctx, symbol=sym, type="error", is_array=False)
-            return ("error", False)
+            self.annotate(ctx, symbol=sym, type=SymType.ERROR, is_array=False)
+            return (SymType.ERROR, False)
 
         arg_exprs = self._extract_args(ctx.args())
         expected_params = sym.params
@@ -601,11 +610,11 @@ class SemanticVisitor(Cminus_extraVisitor):
 
         for idx, arg_ctx in enumerate(arg_exprs):
             arg_type, arg_is_arr = self.visit(arg_ctx)
-            if idx >= len(expected_params) or arg_type == "error":
+            if idx >= len(expected_params) or arg_type == SymType.ERROR:
                 continue
 
             param_sym = expected_params[idx]
-            param_expects_array = (param_sym.kind == "param_array")
+            param_expects_array = (param_sym.kind == SymKind.PARAM_ARRAY)
 
             if param_expects_array and not arg_is_arr:
                 self.error(

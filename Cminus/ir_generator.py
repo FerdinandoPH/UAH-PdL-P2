@@ -181,6 +181,47 @@ class IRGenerator(Cminus_extraVisitor):
         self.emit("copy", value, result=v)
         return v                                     # a = b = 3: el valor de (b = 3) es b ya asignada
 
+    def gen_short_circuit(self, left, op: str, right) -> Temp:
+        """left && right  y  left || right, en cortocircuito: el derecho solo se evalúa si hace falta.
+            a && b                              a || b
+                <a> -> x                            <a> -> x
+                ifFalse x goto _false               ifTrue x goto _true
+                <b> -> y                            <b> -> y
+                ifFalse y goto _false               ifTrue y goto _true
+                t = 1                               t = 0
+                goto _endand                        goto _endor
+            _false:                             _true:
+                t = 0                               t = 1
+            _endand:                            _endor:
+        Es la única construcción en la que un temporal se asigna dos veces (una por camino)."""
+        if op == "&&":   # en cuanto uno es falso, el resultado es 0
+            jump, decided, undecided = "iffalse", 0, 1
+            short, end = self.new_labels("false", "endand")
+        else:            # en cuanto uno es cierto, el resultado es 1
+            jump, decided, undecided = "iftrue", 1, 0
+            short, end = self.new_labels("true", "endor")
+        a = self.visit(left)
+        self.emit(jump, a, result=short)
+        b = self.visit(right)
+        self.emit(jump, b, result=short)
+        t = self.new_temp()
+        self.emit("copy", Const(undecided), result=t)   # ninguno decidió: el resultado es el otro valor
+        self.emit("goto", result=end)
+        self.emit("label", result=short)
+        self.emit("copy", Const(decided), result=t)
+        self.emit("label", result=end)
+        return t
+
+    def visitLogical_or_expression(self, ctx: Cminus_extraParser.Logical_or_expressionContext) -> Operand:
+        if ctx.LOGICAL_OR() is None:                 # sin ||: solo el && de dentro
+            return self.visit(ctx.logical_and_expression())
+        return self.gen_short_circuit(ctx.logical_or_expression(), "||", ctx.logical_and_expression())
+
+    def visitLogical_and_expression(self, ctx: Cminus_extraParser.Logical_and_expressionContext) -> Operand:
+        if ctx.LOGICAL_AND() is None:                # sin &&: solo la comparación de dentro
+            return self.visit(ctx.simple_expression())
+        return self.gen_short_circuit(ctx.logical_and_expression(), "&&", ctx.simple_expression())
+
     def visitSimple_expression(self, ctx: Cminus_extraParser.Simple_expressionContext) -> Operand:
         if ctx.relop() is None:                      # sin comparación: solo la suma de dentro
             return self.visit(ctx.additive_expression(0))
@@ -210,7 +251,7 @@ class IRGenerator(Cminus_extraVisitor):
             return self.visit(ctx.var())
         if ctx.call() is not None:
             return self.visit(ctx.call())
-        # Solo quedan  - factor  y  ! factor:  <factor> -> a,  t = -a  (neg)  o  t = !a  (not)
+        # Solo quedan  - factor  o  ! factor
         operand = self.visit(ctx.factor())
         result = self.new_temp()
         self.emit("neg" if ctx.MINUS() is not None else "not", operand, result=result)

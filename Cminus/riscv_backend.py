@@ -182,6 +182,20 @@ class RiscVBackend:
         else:                                      # PARAM_ARRAY
             self.emit(f"lw {reg}, {self.offsets[Var(array)]}(s0)")
 
+    def element_address(self, array: Var, index: Operand) -> None:
+        """Deja en t1 la dirección de array[index], parando el programa si el índice es negativo:
+            (index a t1)
+            blt  t1, zero, _index_error    índice < 0: terminar con código 1 (el límite superior no se mira)
+            slli t1, t1, 2                 en bytes: cada elemento ocupa 4 (desplazar 2 bits = multiplicar por 4)
+            (dirección de array[0] a t2)
+            add  t1, t1, t2                array[0] + 4·index
+        No toca t0, que en un store ya tiene el valor que se va a guardar."""
+        self.load_operand(index, "t1")
+        self.emit("blt t1, zero, _index_error")
+        self.emit("slli t1, t1, 2")
+        self.load_address(array.symbol, "t2")
+        self.emit("add t1, t1, t2")
+
     def store_result(self, reg: str, dest: Union[Var, Temp]) -> None:
         """Guarda el registro reg en el resultado de una cuádrupla (una variable o un temporal):
             Var global     la  t2, v_x         (t2: solo para esta dirección; reg tiene el valor)

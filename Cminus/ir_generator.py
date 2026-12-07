@@ -210,7 +210,11 @@ class IRGenerator(Cminus_extraVisitor):
             return self.visit(ctx.var())
         if ctx.call() is not None:
             return self.visit(ctx.call())
-        raise NotImplementedError(f"factor aún sin generar: {ctx.getText()}")   # falta: - y ! (12.3)
+        # Solo quedan  - factor  y  ! factor:  <factor> -> a,  t = -a  (neg)  o  t = !a  (not)
+        operand = self.visit(ctx.factor())
+        result = self.new_temp()
+        self.emit("neg" if ctx.MINUS() is not None else "not", operand, result=result)
+        return result
 
     def visitVar(self, ctx: Cminus_extraParser.VarContext) -> Operand:
         """Uso de una variable como valor. El semántico ya resolvió a qué declaración se refiere.

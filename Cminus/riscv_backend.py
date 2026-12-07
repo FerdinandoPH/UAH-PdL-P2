@@ -158,14 +158,29 @@ class RiscVBackend:
                            lw  reg, 0(reg)     (y lo que hay en ella)
             Var local      lw  reg, -12(s0)
             Temp           lw  reg, -24(s0)
-        Los arrays como operando (pasar v a una función) se tratan en el paso 11."""
+            Array entero   su dirección (load_address): un array solo aparece así al pasarlo a una función,
+                           y lo que se pasa es dónde está, no lo que contiene"""
         if isinstance(op, Const):
             self.emit(f"li {reg}, {op.value}")
+        elif isinstance(op, Var) and op.symbol.kind.is_array:
+            self.load_address(op.symbol, reg)
         elif isinstance(op, Var) and is_global(op.symbol):
             self.emit(f"la {reg}, {asm_name(op.symbol)}")
             self.emit(f"lw {reg}, 0({reg})")
         else:                                      # local, parámetro o temporal: en el marco
             self.emit(f"lw {reg}, {self.offsets[op]}(s0)")
+
+    def load_address(self, array: Symbol, reg: str) -> None:
+        """Deja en reg la dirección de array[0]:
+            global         la   reg, v_datos       la etiqueta es la dirección
+            local          addi reg, s0, -32       vive en el marco: es s0 + su offset
+            parámetro      lw   reg, -12(s0)       su hueco guarda la dirección que pasó quien llamó"""
+        if is_global(array):
+            self.emit(f"la {reg}, {asm_name(array)}")
+        elif array.kind == SymKind.ARRAY:
+            self.emit(f"addi {reg}, s0, {self.offsets[Var(array)]}")
+        else:                                      # PARAM_ARRAY
+            self.emit(f"lw {reg}, {self.offsets[Var(array)]}(s0)")
 
     def store_result(self, reg: str, dest: Union[Var, Temp]) -> None:
         """Guarda el registro reg en el resultado de una cuádrupla (una variable o un temporal):

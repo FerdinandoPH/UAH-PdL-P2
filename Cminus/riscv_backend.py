@@ -290,6 +290,18 @@ class RiscVBackend:
             self.load_operand(q.arg1, "a0")
         self.emit(f"j {self.end_label}")
 
+    def gen_load(self, q: Quad) -> None:
+        """r = v[i]:  dirección de v[i] a t1, el elemento a t0, y t0 a r."""
+        self.element_address(q.arg1, q.arg2)
+        self.emit("lw t0, 0(t1)")
+        self.store_result("t0", q.result)
+
+    def gen_store(self, q: Quad) -> None:
+        """v[i] = a:  a a t0 (primero: element_address no toca t0), dirección de v[i] a t1, y t0 a memoria."""
+        self.load_operand(q.arg1, "t0")
+        self.element_address(q.result, q.arg2)
+        self.emit("sw t0, 0(t1)")
+
     # ---------- reparto y funciones ----------
 
     def gen_quad(self, q: Quad) -> None:
@@ -306,8 +318,12 @@ class RiscVBackend:
             self.gen_call(q)
         elif q.op == "return":
             self.gen_return(q)
-        else:                                       # load y store (paso 11)
-            raise NotImplementedError(f"cuádrupla '{q.op}' aún sin traducir")
+        elif q.op == "load":
+            self.gen_load(q)
+        elif q.op == "store":
+            self.gen_store(q)
+        else:
+            raise NotImplementedError(f"cuádrupla '{q.op}' desconocida")
 
     def gen_function(self, func: IRFunction) -> None:
         """Una función entera: repartir su marco, prólogo, sus cuádruplas una a una y epílogo."""

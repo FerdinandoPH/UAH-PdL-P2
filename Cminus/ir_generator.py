@@ -126,26 +126,26 @@ class IRGenerator(Cminus_extraVisitor):
         self.emit("label", result=end)
 
     def visitFor_stmt(self, ctx: Cminus_extraParser.For_stmtContext) -> None:
-        """for (ini; cond; paso) cuerpo  es un while con la inicialización delante y el paso al final del cuerpo:
-               <ini>                         (una sola vez, antes de entrar)
+        """for (init; cond; step) cuerpo  es un while con la inicialización delante y el paso al final del cuerpo:
+               <init>                        (una sola vez, antes de entrar)
            _for:
                <cond> -> c                   (sin cond: bucle infinito, no se emite el ifFalse)
                ifFalse c goto _endfor
                <cuerpo>
-               <paso>
+               <step>
                goto _for
            _endfor:
-        Las tres partes son opcionales; ini, cond y paso son etiquetas de la gramática (None si faltan)."""
+        Las tres partes son opcionales; init, cond y step son etiquetas de la gramática (None si faltan)."""
         start, end = self.new_labels("for", "endfor")
-        if ctx.ini is not None:
-            self.visit(ctx.ini)
+        if ctx.init is not None:
+            self.visit(ctx.init)
         self.emit("label", result=start)
         if ctx.cond is not None:
             cond = self.visit(ctx.cond)
             self.emit("iffalse", cond, result=end)
         self.visit(ctx.statement())
-        if ctx.paso is not None:
-            self.visit(ctx.paso)
+        if ctx.step is not None:
+            self.visit(ctx.step)
         self.emit("goto", result=start)
         self.emit("label", result=end)
 

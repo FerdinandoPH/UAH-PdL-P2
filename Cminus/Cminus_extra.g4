@@ -16,7 +16,7 @@ statement: expression_stmt | compound_stmt | selection_stmt | iteration_stmt | r
 expression_stmt: expression SEMI | SEMI;
 selection_stmt: IF LPAREN expression RPAREN statement | IF LPAREN expression RPAREN statement ELSE statement;
 iteration_stmt: while_stmt | for_stmt;
-for_stmt: FOR LPAREN expression? SEMI expression? SEMI expression? RPAREN statement;
+for_stmt: FOR LPAREN ini=expression? SEMI cond=expression? SEMI paso=expression? RPAREN statement;
 while_stmt: WHILE LPAREN expression RPAREN statement;
 return_stmt: RETURN SEMI | RETURN expression SEMI;
 expression: var ASSIGN expression | logical_or_expression;

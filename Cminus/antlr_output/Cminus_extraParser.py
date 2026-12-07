@@ -1426,6 +1426,9 @@ class Cminus_extraParser ( Parser ):
         def __init__(self, parser, parent:ParserRuleContext=None, invokingState:int=-1):
             super().__init__(parent, invokingState)
             self.parser = parser
+            self.ini = None # ExpressionContext
+            self.cond = None # ExpressionContext
+            self.paso = None # ExpressionContext
 
         def FOR(self):
             return self.getToken(Cminus_extraParser.FOR, 0)
@@ -1489,7 +1492,7 @@ class Cminus_extraParser ( Parser ):
             _la = self._input.LA(1)
             if (((_la) & ~0x3f) == 0 and ((1 << _la) & 962609687552) != 0):
                 self.state = 188
-                self.expression()
+                localctx.ini = self.expression()
 
 
             self.state = 191
@@ -1499,7 +1502,7 @@ class Cminus_extraParser ( Parser ):
             _la = self._input.LA(1)
             if (((_la) & ~0x3f) == 0 and ((1 << _la) & 962609687552) != 0):
                 self.state = 192
-                self.expression()
+                localctx.cond = self.expression()
 
 
             self.state = 195
@@ -1509,7 +1512,7 @@ class Cminus_extraParser ( Parser ):
             _la = self._input.LA(1)
             if (((_la) & ~0x3f) == 0 and ((1 << _la) & 962609687552) != 0):
                 self.state = 196
-                self.expression()
+                localctx.paso = self.expression()
 
 
             self.state = 199

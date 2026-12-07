@@ -290,13 +290,13 @@ class RiscVBackend:
             self.load_operand(q.arg1, "a0")
         self.emit(f"j {self.end_label}")
 
-    def gen_load(self, q: Quad) -> None:
+    def gen_array_load(self, q: Quad) -> None:
         """r = v[i]:  dirección de v[i] a t1, el elemento a t0, y t0 a r."""
         self.element_address(q.arg1, q.arg2)
         self.emit("lw t0, 0(t1)")
         self.store_result("t0", q.result)
 
-    def gen_store(self, q: Quad) -> None:
+    def gen_array_store(self, q: Quad) -> None:
         """v[i] = a:  a a t0 (primero: element_address no toca t0), dirección de v[i] a t1, y t0 a memoria."""
         self.load_operand(q.arg1, "t0")
         self.element_address(q.result, q.arg2)
@@ -319,9 +319,9 @@ class RiscVBackend:
         elif q.op == "return":
             self.gen_return(q)
         elif q.op == "load":
-            self.gen_load(q)
+            self.gen_array_load(q)
         elif q.op == "store":
-            self.gen_store(q)
+            self.gen_array_store(q)
         else:
             raise NotImplementedError(f"cuádrupla '{q.op}' desconocida")
 

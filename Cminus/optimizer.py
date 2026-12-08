@@ -87,7 +87,7 @@ def is_const(op: object, value: int) -> bool:
     return isinstance(op, Const) and op.value == value
 
 
-def simplified(q: Quad) -> Optional[Operand]:
+def equivalent_operand(q: Quad) -> Optional[Operand]:
     """El operando que da lo mismo que la operación, o None si no hay simplificación:
         x + 0, 0 + x, x - 0, x * 1, 1 * x, x / 1    ->  x
         x * 0, 0 * x, x % 1                         ->  0
@@ -116,7 +116,7 @@ def simplify_algebra(func: IRFunction) -> bool:
     for i, q in enumerate(func.quads):
         if q.op not in BINARY_OPS:
             continue
-        value = simplified(q)
+        value = equivalent_operand(q)
         if value is not None:
             func.quads[i] = Quad("copy", value, None, q.result)
             changed = True

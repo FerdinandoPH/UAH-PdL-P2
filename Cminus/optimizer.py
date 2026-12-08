@@ -83,26 +83,24 @@ def fold_constants(func: IRFunction) -> bool:
 
 # ---------- simplificación algebraica ----------
 
-def is_const(op: object, value: int) -> bool:
-    return isinstance(op, Const) and op.value == value
-
-
 def equivalent_operand(q: Quad) -> Optional[Operand]:
     """El operando que da lo mismo que la operación, o None si no hay simplificación:
         x + 0, 0 + x, x - 0, x * 1, 1 * x, x / 1    ->  x
         x * 0, 0 * x, x % 1                         ->  0
     Quitar el otro operando no pierde nada: es una constante, una variable o un temporal ya calculado, no
-    una llamada (las llamadas se hacen antes, en su propia cuádrupla)."""
+    una llamada (las llamadas se hacen antes, en su propia cuádrupla).
+    b == Const(0) solo es cierto si b es la constante 0: Const es un dataclass, y su __eq__ compara la clase
+    y el valor (un Temp o un Var nunca son iguales a un Const)."""
     a, b = q.arg1, q.arg2
-    if q.op == "+" and is_const(b, 0) or q.op == "-" and is_const(b, 0):
+    if q.op in ("+", "-") and b == Const(0):
         return a
-    if q.op == "+" and is_const(a, 0):
+    if q.op == "+" and a == Const(0):
         return b
-    if q.op in ("*", "/") and is_const(b, 1):
+    if q.op in ("*", "/") and b == Const(1):
         return a
-    if q.op == "*" and is_const(a, 1):
+    if q.op == "*" and a == Const(1):
         return b
-    if q.op == "*" and (is_const(a, 0) or is_const(b, 0)) or q.op == "%" and is_const(b, 1):
+    if q.op == "*" and (a == Const(0) or b == Const(0)) or q.op == "%" and b == Const(1):
         return Const(0)
     return None
 

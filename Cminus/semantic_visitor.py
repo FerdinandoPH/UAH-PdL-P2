@@ -303,33 +303,18 @@ class SemanticVisitor(Cminus_extraVisitor):
 
     def visitFor_stmt(self, ctx: Cminus_extraParser.For_stmtContext):
         # for ( init? ; cond? ; step? ) statement
-        # En ANTLR, cada expression() opcional se consulta mediante los hijos entre ';'
+        # init, cond y step son etiquetas de la gramática: None si esa parte falta
         line = ctx.FOR().getSymbol().line
-        children = list(ctx.getChildren())
-        semi_indices = [i for i, ch in enumerate(children) if ch.getText() == ";"]
 
-        init_expr = None
-        cond_expr = None
-        step_expr = None
-
-        for i, ch in enumerate(children):
-            if isinstance(ch, Cminus_extraParser.ExpressionContext):
-                if i < semi_indices[0]:
-                    init_expr = ch
-                elif i < semi_indices[1]:
-                    cond_expr = ch
-                else:
-                    step_expr = ch
-
-        if init_expr is not None:
-            self.visit(init_expr)
-        if cond_expr is not None:
-            cond_type, cond_is_arr = self.visit(cond_expr)
+        if ctx.init is not None:
+            self.visit(ctx.init)
+        if ctx.cond is not None:
+            cond_type, cond_is_arr = self.visit(ctx.cond)
             if cond_is_arr or not self._is_condition_valid(cond_type):
                 if cond_type != SymType.ERROR:
                     self.error(line, "la condición del bucle 'for' debe ser una expresión escalar válida.")
-        if step_expr is not None:
-            self.visit(step_expr)
+        if ctx.step is not None:
+            self.visit(ctx.step)
 
         self.visit(ctx.statement())
         return None

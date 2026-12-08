@@ -195,15 +195,15 @@ class IRGenerator(Cminus_extraVisitor):
             _endand:                            _endor:
         Es la única construcción en la que un temporal se asigna dos veces (una por camino)."""
         if op == "&&":   # en cuanto uno es falso, el resultado es 0
-            jump, decided, undecided = "iffalse", 0, 1
+            branch_op, decided, undecided = "iffalse", 0, 1
             short, end = self.new_labels("false", "endand")
         else:            # en cuanto uno es cierto, el resultado es 1
-            jump, decided, undecided = "iftrue", 1, 0
+            branch_op, decided, undecided = "iftrue", 1, 0
             short, end = self.new_labels("true", "endor")
         a = self.visit(left)
-        self.emit(jump, a, result=short)
+        self.emit(branch_op, a, result=short)
         b = self.visit(right)
-        self.emit(jump, b, result=short)
+        self.emit(branch_op, b, result=short)
         t = self.new_temp()
         self.emit("copy", Const(undecided), result=t)   # ninguno decidió: el resultado es el otro valor
         self.emit("goto", result=end)

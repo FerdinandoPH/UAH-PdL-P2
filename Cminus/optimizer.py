@@ -1,6 +1,6 @@
 # pyright: reportReturnType=false, reportArgumentType=false
-"""Optimizaciones sobre el código intermedio: plegado de constantes, simplificación algebraica,
-propagación de copias y eliminación de temporales muertos. Se desactivan con --sin-opt."""
+"""Optimizaciones sobre el código intermedio (plegado de constantes, simplificación algebraica,
+propagación de copias y eliminación de temporales muertos). Se desactivan con --sin-opt."""
 from collections import Counter
 from typing import Callable, Dict, List, Optional, Tuple, Union
 
@@ -19,7 +19,7 @@ def wrap32(n: int) -> int:
 
 
 def div_riscv(a: int, b: int) -> int:
-    """div de RISC-V: trunca hacia 0 y x / 0 = -1."""
+    """División como la hace div en RISC-V, truncando hacia 0 y con x / 0 = -1."""
     if b == 0:
         return -1
     q = abs(a) // abs(b)
@@ -27,7 +27,7 @@ def div_riscv(a: int, b: int) -> int:
 
 
 def rem_riscv(a: int, b: int) -> int:
-    """rem de RISC-V: el resto lleva el signo del dividendo y x % 0 = x."""
+    """Resto como lo hace rem en RISC-V, con el signo del dividendo y con x % 0 = x."""
     if b == 0:
         return a
     return a - div_riscv(a, b) * b

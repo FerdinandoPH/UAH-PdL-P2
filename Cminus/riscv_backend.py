@@ -28,7 +28,8 @@ UNARY_ASM: Dict[str, List[str]] = {
     "not":  ["seqz t0, t0"],
 }
 
-# input(): lee una línea (ecall 63) y la convierte a entero; admite signo '-'. Resultado en a0.
+# Rutina de input(), que lee una línea (ecall 63) y la convierte a entero, admitiendo un '-' delante.
+# El resultado queda en a0.
 INPUT_ROUTINE ="""_input:
     li a0, 0
     la a1, _input_buf
@@ -94,7 +95,8 @@ class RiscVBackend:
                    | (relleno)       |   hasta múltiplo de 16
             sp ->  +-----------------+
 
-        Todo ocupa 4 bytes; un array local ocupa 4n y un parámetro array, 4 (es una dirección)."""
+        Cada variable ocupa 4 bytes, salvo un array local de n elementos, que ocupa 4n. Un parámetro array
+        ocupa 4 porque solo guarda una dirección."""
         self.offsets = {}
         used = 8                                   # ra y s0
         for s in func.params + func.locals:
@@ -158,7 +160,7 @@ class RiscVBackend:
         if isinstance(op, Const):
             self.emit(f"li {reg}, {op.value}")
         elif isinstance(op, Var) and op.symbol.kind.is_array:
-            self.load_array_base(op.symbol, reg)  # array como argumento: se pasa su dirección
+            self.load_array_base(op.symbol, reg)  # un array como argumento se pasa por su dirección
         elif isinstance(op, Var) and is_global(op.symbol):
             self.emit(f"la {reg}, {asm_name(op.symbol)}")
             self.emit(f"lw {reg}, 0({reg})")
@@ -171,11 +173,11 @@ class RiscVBackend:
             self.emit(f"la {reg}, {asm_name(array)}")
         elif array.kind == SymKind.ARRAY:
             self.add_imm(reg, "s0", self.offsets[Var(array)])
-        else:                                      # parámetro: su hueco guarda la dirección
+        else:                                      # parámetro, cuyo hueco guarda la dirección del array
             self.emit(f"lw {reg}, {self.frame_ref(self.offsets[Var(array)])}")
 
     def element_address(self, array: Var, index: Operand) -> None:
-        """Dirección de array[index] en t1. Sale con código 1 si el índice es negativo. No toca t0."""
+        """Deja en t1 la dirección de array[index], sin tocar t0, y sale con código 1 si el índice es negativo."""
         self.load_operand(index, "t1")
         self.emit("blt t1, zero, _index_error")
         self.emit("slli t1, t1, 2")

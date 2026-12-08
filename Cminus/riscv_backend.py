@@ -122,21 +122,34 @@ class RiscVBackend:
 
     def prologue(self, func: IRFunction) -> None:
         assert len(func.params) <= 8, "más de 8 parámetros: no caben en a0..a7"
+        size = self.frame_size
         self.emit_label(asm_name(func.symbol))
-        self.emit("mv t4, sp")                     # t4 y no t3, que lo puede usar add_imm
-        self.add_imm("sp", "sp", -self.frame_size)
-        self.emit("sw ra, -4(t4)")
-        self.emit("sw s0, -8(t4)")
-        self.emit("mv s0, t4")
+        if size <= 2047:
+            self.emit(f"addi sp, sp, -{size}")
+            self.emit(f"sw ra, {size - 4}(sp)")
+            self.emit(f"sw s0, {size - 8}(sp)")
+            self.emit(f"addi s0, sp, {size}")
+        else:                                      # ra y s0 se guardan respecto al techo, en t4
+            self.emit("mv t4, sp")                 # t4 y no t3, que lo usa add_imm
+            self.add_imm("sp", "sp", -size)
+            self.emit("sw ra, -4(t4)")
+            self.emit("sw s0, -8(t4)")
+            self.emit("mv s0, t4")
         for i, p in enumerate(func.params):
             self.emit(f"sw a{i}, {self.frame_ref(self.offsets[Var(p)])}")
 
     def epilogue(self) -> None:
+        size = self.frame_size
         self.emit_label(self.end_label)
-        self.emit("lw ra, -4(s0)")
-        self.emit("mv t4, s0")
-        self.emit("lw s0, -8(t4)")
-        self.emit("mv sp, t4")
+        if size <= 2047:
+            self.emit(f"lw ra, {size - 4}(sp)")
+            self.emit(f"lw s0, {size - 8}(sp)")
+            self.emit(f"addi sp, sp, {size}")
+        else:
+            self.emit("lw ra, -4(s0)")
+            self.emit("mv t4, s0")
+            self.emit("lw s0, -8(t4)")
+            self.emit("mv sp, t4")
         self.emit("ret")
 
     # ---------- operandos ----------

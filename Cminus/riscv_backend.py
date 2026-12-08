@@ -113,7 +113,9 @@ class RiscVBackend:
             sp ->  +-----------------+
 
         Todo ocupa 4 bytes, también char y bool: así siempre se usa lw/sw. Un parámetro array también
-        ocupa 4, porque lo que se pasa es la dirección del array, no sus elementos."""
+        ocupa 4, porque lo que se pasa es la dirección del array, no sus elementos.
+        El marco puede pasar de 2047 bytes (un array local grande), lo que no cabe en el inmediato de 12 bits
+        de addi, lw y sw: para eso están add_imm y frame_ref."""
         self.offsets = {}
         used = 8                                   # ra y s0
         for s in func.params + func.locals:
@@ -125,28 +127,45 @@ class RiscVBackend:
             self.offsets[Temp(n)] = -used
         self.frame_size = math.ceil(used / 16) * 16   # la pila de RISC-V va alineada a 16
 
+    def add_imm(self, dest: str, src: str, value: int) -> None:
+        """dest = src + value. Si value no cabe en 12 bits (-2048..2047), pasa antes por t3."""
+        if -2048 <= value <= 2047:
+            self.emit(f"addi {dest}, {src}, {value}")
+        else:
+            self.emit(f"li t3, {value}")
+            self.emit(f"add {dest}, {src}, t3")
+
+    def frame_ref(self, offset: int) -> str:
+        """La dirección de un hueco del marco, para un lw o sw: offset(s0), o 0(t3) si no cabe en 12 bits."""
+        if -2048 <= offset <= 2047:
+            return f"{offset}(s0)"
+        self.add_imm("t3", "s0", offset)
+        return "0(t3)"
+
     def prologue(self, func: IRFunction) -> None:
         """Al entrar: reservar el marco, guardar ra y el s0 de quien llama, apuntar s0 al techo del marco
         nuevo y copiar los parámetros desde a0, a1... a sus huecos (en los registros no durarían:
-        la siguiente llamada los machacaría)."""
+        la siguiente llamada los machacaría). t4 guarda el sp de entrada, que será el techo: así ra y s0
+        siempre están a -4 y -8 de él, sea cual sea el tamaño del marco (t3 no: add_imm puede usarlo)."""
         assert len(func.params) <= 8, "más de 8 parámetros: no caben en a0..a7"
-        size = self.frame_size
         self.emit_label(asm_name(func.symbol))
-        self.emit(f"addi sp, sp, -{size}")
-        self.emit(f"sw ra, {size - 4}(sp)")        # -4 respecto al techo
-        self.emit(f"sw s0, {size - 8}(sp)")        # -8 respecto al techo
-        self.emit(f"addi s0, sp, {size}")          # s0 = techo del marco
+        self.emit("mv t4, sp")                     # t4 = techo del marco
+        self.add_imm("sp", "sp", -self.frame_size)
+        self.emit("sw ra, -4(t4)")
+        self.emit("sw s0, -8(t4)")
+        self.emit("mv s0, t4")
         for i, p in enumerate(func.params):
-            self.emit(f"sw a{i}, {self.offsets[Var(p)]}(s0)")
+            self.emit(f"sw a{i}, {self.frame_ref(self.offsets[Var(p)])}")
 
     def epilogue(self) -> None:
         """Al salir: deshacer el prólogo y volver. Lleva la etiqueta _end_<f>, a la que saltan los return
-        (paso 10), así que solo hay una salida por función."""
-        size = self.frame_size
+        (paso 10), así que solo hay una salida por función. sp vuelve a ser el techo, que es s0; se pasa
+        por t4 para no leer ra y s0 cuando ya han quedado por debajo de sp."""
         self.emit_label(self.end_label)
-        self.emit(f"lw ra, {size - 4}(sp)")
-        self.emit(f"lw s0, {size - 8}(sp)")
-        self.emit(f"addi sp, sp, {size}")
+        self.emit("lw ra, -4(s0)")
+        self.emit("mv t4, s0")
+        self.emit("lw s0, -8(t4)")
+        self.emit("mv sp, t4")
         self.emit("ret")
 
     # ---------- operandos ----------
@@ -168,7 +187,7 @@ class RiscVBackend:
             self.emit(f"la {reg}, {asm_name(op.symbol)}")
             self.emit(f"lw {reg}, 0({reg})")
         else:                                      # local, parámetro o temporal: en el marco
-            self.emit(f"lw {reg}, {self.offsets[op]}(s0)")
+            self.emit(f"lw {reg}, {self.frame_ref(self.offsets[op])}")
 
     def load_array_base(self, array: Symbol, reg: str) -> None:
         """Deja en reg la dirección de array[0]:
@@ -178,9 +197,9 @@ class RiscVBackend:
         if is_global(array):
             self.emit(f"la {reg}, {asm_name(array)}")
         elif array.kind == SymKind.ARRAY:
-            self.emit(f"addi {reg}, s0, {self.offsets[Var(array)]}")
+            self.add_imm(reg, "s0", self.offsets[Var(array)])
         else:                                      # PARAM_ARRAY
-            self.emit(f"lw {reg}, {self.offsets[Var(array)]}(s0)")
+            self.emit(f"lw {reg}, {self.frame_ref(self.offsets[Var(array)])}")
 
     def element_address(self, array: Var, index: Operand) -> None:
         """Deja en t1 la dirección de array[index], parando el programa si el índice es negativo:
@@ -206,7 +225,7 @@ class RiscVBackend:
             self.emit(f"la t2, {asm_name(dest.symbol)}")
             self.emit(f"sw {reg}, 0(t2)")
         else:
-            self.emit(f"sw {reg}, {self.offsets[dest]}(s0)")
+            self.emit(f"sw {reg}, {self.frame_ref(self.offsets[dest])}")
 
     # ---------- cuádruplas ----------
 

@@ -19,7 +19,7 @@ def wrap32(n: int) -> int:
 
 
 def div_riscv(a: int, b: int) -> int:
-    """División como la hace div en RISC-V, truncando hacia 0 y con x / 0 = -1."""
+    """División como div de RISC-V (trunca hacia 0, x / 0 = -1)."""
     if b == 0:
         return -1
     q = abs(a) // abs(b)
@@ -27,7 +27,7 @@ def div_riscv(a: int, b: int) -> int:
 
 
 def rem_riscv(a: int, b: int) -> int:
-    """Resto como lo hace rem en RISC-V, con el signo del dividendo y con x % 0 = x."""
+    """Resto como rem de RISC-V (signo del dividendo, x % 0 = x)."""
     if b == 0:
         return a
     return a - div_riscv(a, b) * b

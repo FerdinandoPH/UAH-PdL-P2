@@ -1,7 +1,7 @@
 # pyright: reportOptionalMemberAccess=false, reportOptionalSubscript=false, reportOptionalIterable=false
 # pyright: reportAttributeAccessIssue=false, reportArgumentType=false, reportReturnType=false
 # pyright: reportGeneralTypeIssues=false
-"""Generador de código intermedio, que recorre el árbol ya validado por el semántico y produce cuádruplas."""
+"""Genera las cuádruplas a partir del árbol ya validado por el semántico."""
 from typing import Any, Dict, Optional, Tuple, Union
 
 from antlr_output.Cminus_extraParser import Cminus_extraParser
@@ -39,7 +39,7 @@ class IRGenerator(Cminus_extraVisitor):
         return Temp(self.func.temp_count)
 
     def new_labels(self, *names: str) -> Tuple[str, ...]:
-        """Etiquetas de una misma sentencia con el mismo número, como _else3 y _endif3."""
+        """Etiquetas de una misma sentencia, con el mismo número (_else3, _endif3)."""
         self.label_count += 1
         return tuple(f"_{name}{self.label_count}" for name in names)
 
@@ -94,7 +94,7 @@ class IRGenerator(Cminus_extraVisitor):
         self.emit("label", result=end)
 
     def visitFor_stmt(self, ctx: Cminus_extraParser.For_stmtContext) -> None:
-        # Las tres partes son opcionales, y sin condición el bucle es infinito
+        # Las tres partes son opcionales (sin condición, bucle infinito)
         start, end = self.new_labels("for", "endfor")
         if ctx.init is not None:
             self.visit(ctx.init)
@@ -132,7 +132,7 @@ class IRGenerator(Cminus_extraVisitor):
             return value
         v = Var(self.sym(target))
         self.emit("copy", value, result=v)
-        return v                                     # así se puede encadenar (a = b = 3)
+        return v                                     # para encadenar a = b = 3
 
     def gen_short_circuit(self, left, op: str, right) -> Temp:
         """&& y || en cortocircuito:

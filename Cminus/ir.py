@@ -50,7 +50,7 @@ class Temp:
 
 @dataclass(frozen=True)
 class Const:
-    """Constante, con los char como su código ASCII y los bool como 0 o 1."""
+    """Constante (los char como código ASCII, los bool como 0 o 1)."""
     value: int
 
     def __str__(self) -> str:
@@ -58,8 +58,8 @@ class Const:
 
 
 class Var:
-    """Variable o parámetro. Envuelve el Symbol para poder usarlo como clave de dict y comparar por
-    identidad, ya que dos variables distintas con el mismo nombre no deben ser iguales."""
+    """Variable o parámetro. Envuelve el Symbol para usarlo como clave de dict y comparar por identidad
+    (dos variables distintas con el mismo nombre no son iguales)."""
     __slots__ = ("symbol",)
 
     def __init__(self, symbol: Symbol) -> None:

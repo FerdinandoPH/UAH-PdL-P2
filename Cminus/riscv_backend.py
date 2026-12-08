@@ -28,8 +28,7 @@ UNARY_ASM: Dict[str, List[str]] = {
     "not":  ["seqz t0, t0"],
 }
 
-# Rutina de input(), que lee una línea (ecall 63) y la convierte a entero, admitiendo un '-' delante.
-# El resultado queda en a0.
+# Lee una línea con ecall 63 y deja en a0 el entero que contiene (admite signo)
 INPUT_ROUTINE ="""_input:
     li a0, 0
     la a1, _input_buf
@@ -95,8 +94,7 @@ class RiscVBackend:
                    | (relleno)       |   hasta múltiplo de 16
             sp ->  +-----------------+
 
-        Cada variable ocupa 4 bytes, salvo un array local de n elementos, que ocupa 4n. Un parámetro array
-        ocupa 4 porque solo guarda una dirección."""
+        Cada variable ocupa 4 bytes, un array local 4n y un parámetro array 4 (solo guarda la dirección)."""
         self.offsets = {}
         used = 8                                   # ra y s0
         for s in func.params + func.locals:
@@ -173,11 +171,11 @@ class RiscVBackend:
             self.emit(f"la {reg}, {asm_name(array)}")
         elif array.kind == SymKind.ARRAY:
             self.add_imm(reg, "s0", self.offsets[Var(array)])
-        else:                                      # parámetro, cuyo hueco guarda la dirección del array
+        else:                                      # parámetro (su hueco guarda la dirección del array)
             self.emit(f"lw {reg}, {self.frame_ref(self.offsets[Var(array)])}")
 
     def element_address(self, array: Var, index: Operand) -> None:
-        """Deja en t1 la dirección de array[index], sin tocar t0, y sale con código 1 si el índice es negativo."""
+        """Dirección de array[index] en t1, sin tocar t0 (sale con código 1 si el índice es negativo)."""
         self.load_operand(index, "t1")
         self.emit("blt t1, zero, _index_error")
         self.emit("slli t1, t1, 2")

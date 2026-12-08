@@ -187,12 +187,13 @@ def remove_dead_temps(func: IRFunction) -> bool:
     """Borra lo que se guarda en un temporal que nadie lee (lo que suele dejar la propagación):
         t1 = 12            (t1 ya no aparece en ningún otro sitio)    ->  (se borra)
         t3 = call f, 0     (t3 no se usa)                              ->  call f, 0
-    La llamada se queda, sin resultado: hay que hacerla igual, porque puede tener efectos."""
+    La llamada se queda, sin resultado: hay que hacerla igual, porque puede tener efectos.
+    Un load tampoco se borra: lleva la comprobación de índice negativo, y sin él  v[-1];  ya no pararía el programa."""
     reads, _ = count_temps(func)
     changed = False
     kept: List[Quad] = []
     for q in func.quads:
-        if q.op in WRITES and isinstance(q.result, Temp) and reads[q.result] == 0:
+        if q.op in WRITES and q.op != "load" and isinstance(q.result, Temp) and reads[q.result] == 0:
             changed = True
             if q.op != "call":
                 continue                              # no se copia a kept: se borra

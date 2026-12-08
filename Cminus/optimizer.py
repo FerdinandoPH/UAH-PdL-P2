@@ -8,6 +8,7 @@ Pasadas que reciben el programa en cuádruplas y lo devuelven mejorado sin cambi
 constantes, simplificaciones algebraicas, propagación de copias y eliminación de temporales que no se usan.
 compilar.py las salta con --sin-opt, para medir el antes y el después en Ripes.
 """
+from collections import Counter
 from typing import Callable, Dict, List, Optional, Tuple, Union
 
 from ir import BINARY_OPS, Const, IRFunction, IRProgram, Operand, Quad, Temp, Var, is_global
@@ -167,7 +168,62 @@ def propagate_copies(func: IRFunction) -> bool:
     return changed
 
 
-PASSES: List[Pass] = [fold_constants, simplify_algebra, propagate_copies]
+# ---------- temporales muertos ----------
+
+def count_temps(func: IRFunction) -> Tuple[Counter, Counter]:
+    """Cuántas veces se lee y cuántas se escribe cada temporal en toda la función."""
+    reads: Counter = Counter()
+    writes: Counter = Counter()
+    for q in func.quads:
+        for field in USES.get(q.op, ()):
+            if isinstance(getattr(q, field), Temp):
+                reads[getattr(q, field)] += 1
+        if q.op in WRITES and isinstance(q.result, Temp):
+            writes[q.result] += 1
+    return reads, writes
+
+
+def remove_dead_temps(func: IRFunction) -> bool:
+    """Borra lo que se guarda en un temporal que nadie lee (lo que suele dejar la propagación):
+        t1 = 12            (t1 ya no aparece en ningún otro sitio)    ->  (se borra)
+        t3 = call f, 0     (t3 no se usa)                              ->  call f, 0
+    La llamada se queda, sin resultado: hay que hacerla igual, porque puede tener efectos."""
+    reads, _ = count_temps(func)
+    changed = False
+    kept: List[Quad] = []
+    for q in func.quads:
+        if q.op in WRITES and isinstance(q.result, Temp) and reads[q.result] == 0:
+            changed = True
+            if q.op != "call":
+                continue                              # no se copia a kept: se borra
+            q.result = None
+        kept.append(q)
+    func.quads[:] = kept
+    return changed
+
+
+def merge_temp_into_copy(func: IRFunction) -> bool:
+    """Un temporal que solo sirve para llevar un valor a una variable se quita:
+        t2 = x + i                  x = x + i
+        x = t2           ->
+    Solo si el copy va justo detrás (así nadie lee x entre medias) y el temporal se escribe y se lee una
+    sola vez: en el && y el || un temporal se escribe dos veces, y ahí no se puede."""
+    reads, writes = count_temps(func)
+    changed = False
+    i = 0
+    while i + 1 < len(func.quads):
+        q, nxt = func.quads[i], func.quads[i + 1]
+        t = q.result
+        if (q.op in WRITES and isinstance(t, Temp) and reads[t] == 1 and writes[t] == 1
+                and nxt.op == "copy" and nxt.arg1 == t and isinstance(nxt.result, Var)):
+            q.result = nxt.result
+            del func.quads[i + 1]
+            changed = True
+        i += 1
+    return changed
+
+
+PASSES: List[Pass] = [fold_constants, simplify_algebra, propagate_copies, remove_dead_temps, merge_temp_into_copy]
 
 
 def optimize(program: IRProgram) -> None:

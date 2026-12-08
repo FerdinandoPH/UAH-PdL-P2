@@ -1,16 +1,16 @@
 # Los campos de Quad tienen tipos amplios (sirven para todas las op), pero cada op usa unos concretos
 # (tabla del principio de ir.py): en una binaria, arg1 y arg2 son operandos, nunca un Symbol.
 # Pylance no puede saberlo, así que se desactiva ese aviso en este fichero.
-# pyright: reportReturnType=false
+# pyright: reportReturnType=false, reportArgumentType=false
 """Optimizaciones sobre el código intermedio (nivel avanzado).
 
 Pasadas que reciben el programa en cuádruplas y lo devuelven mejorado sin cambiar lo que hace: plegado de
 constantes, simplificaciones algebraicas, propagación de copias y eliminación de temporales que no se usan.
 compilar.py las salta con --sin-opt, para medir el antes y el después en Ripes.
 """
-from typing import Callable, List, Optional
+from typing import Callable, Dict, List, Optional, Tuple, Union
 
-from ir import BINARY_OPS, Const, IRFunction, IRProgram, Operand, Quad
+from ir import BINARY_OPS, Const, IRFunction, IRProgram, Operand, Quad, Temp, Var, is_global
 
 # Una pasada recorre las cuádruplas de una función, las cambia en el sitio y dice si ha cambiado algo
 Pass = Callable[[IRFunction], bool]
@@ -121,7 +121,53 @@ def simplify_algebra(func: IRFunction) -> bool:
     return changed
 
 
-PASSES: List[Pass] = [fold_constants, simplify_algebra]
+# ---------- propagación de copias ----------
+
+# Qué campos de cada cuádrupla se leen como valores (y por tanto se pueden sustituir). Los arrays no: en
+# load y store, el array es dónde está el dato, no un valor; y en call, arg1 es la función.
+USES: Dict[str, Tuple[str, ...]] = {op: ("arg1", "arg2") for op in BINARY_OPS}
+USES.update({"copy": ("arg1",), "neg": ("arg1",), "not": ("arg1",), "iffalse": ("arg1",), "iftrue": ("arg1",),
+             "param": ("arg1",), "return": ("arg1",), "load": ("arg2",), "store": ("arg1", "arg2")})
+WRITES = BINARY_OPS | {"copy", "neg", "not", "load", "call"}      # las que guardan algo en result
+
+
+def propagate_copies(func: IRFunction) -> bool:
+    """Tras  x = y  (y una constante, una variable o un temporal), los usos siguientes de x se cambian por y:
+        t1 = 12                 t1 = 12
+        t2 = 2 + t1      ->     t2 = 2 + 12       (y el plegado lo deja en t2 = 14)
+    Va guardando en copies lo que sabe ("x vale lo mismo que y") y lo olvida cuando deja de ser cierto:
+      - en cada etiqueta, todo: se puede llegar ahí desde otro sitio, con otros valores (fin de bloque básico)
+      - al escribir en x o en y, lo que dependa de ellos: x = y ya no se cumple
+      - en una llamada, lo que dependa de una global: la función llamada puede cambiarla
+    Un store no hace olvidar nada: copies solo habla de variables simples y temporales, nunca de arrays."""
+    changed = False
+    copies: Dict[Union[Var, Temp], Operand] = {}
+
+    def forget(target: object) -> None:
+        for k in [k for k, v in copies.items() if k == target or v == target]:
+            del copies[k]
+
+    for q in func.quads:
+        if q.op == "label":
+            copies.clear()
+            continue
+        for field in USES.get(q.op, ()):              # 1. sustituir los usos
+            value = getattr(q, field)
+            if value in copies:
+                setattr(q, field, copies[value])
+                changed = True
+        if q.op == "call":                            # 2. olvidar lo que ya no vale
+            for k in [k for k, v in copies.items()
+                      if isinstance(k, Var) and is_global(k.symbol) or isinstance(v, Var) and is_global(v.symbol)]:
+                del copies[k]
+        if q.op in WRITES and q.result is not None:
+            forget(q.result)
+        if q.op == "copy" and q.arg1 != q.result:     # 3. apuntar la copia nueva
+            copies[q.result] = q.arg1
+    return changed
+
+
+PASSES: List[Pass] = [fold_constants, simplify_algebra, propagate_copies]
 
 
 def optimize(program: IRProgram) -> None:

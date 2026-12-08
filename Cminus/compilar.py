@@ -1,18 +1,17 @@
 """Compilador de C- a RISC-V (Ripes).
 
-Uso (con el venv activado):
+Uso:
     python Cminus/compilar.py programa.c [salida.s] [--ir] [--sin-opt]
-Sin salida, escribe programa.s junto al .c. Si hay errores, los muestra todos y no genera código.
-Con --ir, muestra además el código intermedio (cuádruplas), ya optimizado.
-Con --sin-opt, no optimiza: para comparar el código y medir en Ripes el efecto de las optimizaciones.
+
+    --ir        muestra el código intermedio
+    --sin-opt   no optimiza
 """
 import sys
 from pathlib import Path
 from antlr4 import FileStream, CommonTokenStream
 from antlr4.error.ErrorListener import ErrorListener
 
-# Todos los módulos importan lo generado por ANTLR con el prefijo antlr_output., para que exista una sola
-# copia de cada clase (con dos copias, los isinstance del semántico fallarían sin avisar).
+# Siempre con el prefijo antlr_output., para no cargar dos copias de las clases del parser
 from antlr_output.Cminus_extraLexer import Cminus_extraLexer as CminusLexer
 from antlr_output.Cminus_extraParser import Cminus_extraParser as CminusParser
 from semantic_visitor import SemanticVisitor
@@ -43,14 +42,13 @@ def compilar(ruta_c: str, ruta_s: str, mostrar_ir: bool = False, optimizar: bool
     arbol = parser.program()
 
     errores = err_lex.errores + err_sin.errores
-    if not errores:                  # el semántico solo tiene sentido sobre un árbol correcto
+    if not errores:
         sem = SemanticVisitor()
         sem.visit(arbol)
         errores = sem.errors
     if errores:
         print("\n".join(errores))
         return False
-    # visit() de ANTLR está declarado como si no devolviera nada, pero visitProgram devuelve el IRProgram
     programa_ir = IRGenerator(sem.annotations).visit(arbol)
     if optimizar:
         optimize(programa_ir)  # pyright: ignore[reportArgumentType]

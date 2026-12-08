@@ -6,12 +6,78 @@ compilar.py las salta con --sin-opt, para medir el antes y el después en Ripes.
 """
 from typing import Callable, List
 
-from ir import IRFunction, IRProgram
+from ir import BINARY_OPS, Const, IRFunction, IRProgram, Quad
 
 # Una pasada recorre las cuádruplas de una función, las cambia en el sitio y dice si ha cambiado algo
 Pass = Callable[[IRFunction], bool]
 
-PASSES: List[Pass] = []
+
+# ---------- plegado de constantes ----------
+
+def wrap32(n: int) -> int:
+    """Recorta a 32 bits con signo, como un registro de RISC-V (en Python los enteros no tienen límite)."""
+    n &= 0xFFFFFFFF
+    return n - (1 << 32) if n >= 1 << 31 else n
+
+
+def div_riscv(a: int, b: int) -> int:
+    """a / b como div de RISC-V: redondea hacia 0 (Python, con //, redondea hacia abajo: -7 // 2 = -4,
+    pero div da -3). Entre 0 no hay excepción: da -1."""
+    if b == 0:
+        return -1
+    q = abs(a) // abs(b)
+    return q if (a < 0) == (b < 0) else -q
+
+
+def rem_riscv(a: int, b: int) -> int:
+    """a % b como rem de RISC-V: el resto lleva el signo del dividendo (-7 % 2 = -1; en Python, 1).
+    Entre 0 da el propio dividendo."""
+    if b == 0:
+        return a
+    return a - div_riscv(a, b) * b
+
+
+# Lo que calcula cada operación sobre dos constantes, exactamente como lo haría la máquina
+FOLD_BINARY: dict[str, Callable[[int, int], int]] = {
+    "+": lambda a, b: a + b,
+    "-": lambda a, b: a - b,
+    "*": lambda a, b: a * b,
+    "/": div_riscv,
+    "%": rem_riscv,
+    "<": lambda a, b: int(a < b),
+    "<=": lambda a, b: int(a <= b),
+    ">": lambda a, b: int(a > b),
+    ">=": lambda a, b: int(a >= b),
+    "==": lambda a, b: int(a == b),
+    "!=": lambda a, b: int(a != b),
+}
+FOLD_UNARY: dict[str, Callable[[int], int]] = {
+    "neg": lambda a: -a,
+    "not": lambda a: int(a == 0),             # como seqz
+}
+
+
+def fold_constants(func: IRFunction) -> bool:
+    """Una operación con todos sus operandos constantes se calcula ya, al compilar:
+        t1 = 3 * 4    ->  t1 = 12
+        t2 = -5       ->  t2 = -5        (neg de la constante 5 pasa a ser la constante -5)
+    La cuádrupla pasa a ser un copy de la constante. Solo mira cada cuádrupla por separado, así que no le
+    afectan las etiquetas ni los saltos."""
+    changed = False
+    for i, q in enumerate(func.quads):
+        a, b = q.arg1, q.arg2
+        if q.op in BINARY_OPS and isinstance(a, Const) and isinstance(b, Const):
+            value = FOLD_BINARY[q.op](a.value, b.value)
+        elif q.op in FOLD_UNARY and isinstance(a, Const):
+            value = FOLD_UNARY[q.op](a.value)
+        else:
+            continue
+        func.quads[i] = Quad("copy", Const(wrap32(value)), None, q.result)
+        changed = True
+    return changed
+
+
+PASSES: List[Pass] = [fold_constants]
 
 
 def optimize(program: IRProgram) -> None:

@@ -1,9 +1,10 @@
 """Compilador de C- a RISC-V (Ripes).
 
 Uso (con el venv activado):
-    python Cminus/compilar.py programa.c [salida.s] [--ir]
+    python Cminus/compilar.py programa.c [salida.s] [--ir] [--sin-opt]
 Sin salida, escribe programa.s junto al .c. Si hay errores, los muestra todos y no genera código.
-Con --ir, muestra además el código intermedio (cuádruplas).
+Con --ir, muestra además el código intermedio (cuádruplas), ya optimizado.
+Con --sin-opt, no optimiza: para comparar el código y medir en Ripes el efecto de las optimizaciones.
 """
 import sys
 from pathlib import Path
@@ -16,6 +17,7 @@ from antlr_output.Cminus_extraLexer import Cminus_extraLexer as CminusLexer
 from antlr_output.Cminus_extraParser import Cminus_extraParser as CminusParser
 from semantic_visitor import SemanticVisitor
 from ir_generator import IRGenerator
+from optimizer import optimize
 from riscv_backend import RiscVBackend
 
 
@@ -29,7 +31,7 @@ class ColectorErrores(ErrorListener):
         self.errores.append(f"Error {self.tipo} (línea {line}): {msg}")
 
 
-def compilar(ruta_c: str, ruta_s: str, mostrar_ir: bool = False) -> bool:
+def compilar(ruta_c: str, ruta_s: str, mostrar_ir: bool = False, optimizar: bool = True) -> bool:
     lexer = CminusLexer(FileStream(ruta_c, encoding="utf-8"))
     err_lex = ColectorErrores("léxico")
     lexer.removeErrorListeners()
@@ -50,9 +52,10 @@ def compilar(ruta_c: str, ruta_s: str, mostrar_ir: bool = False) -> bool:
         return False
     # visit() de ANTLR está declarado como si no devolviera nada, pero visitProgram devuelve el IRProgram
     programa_ir = IRGenerator(sem.annotations).visit(arbol)
+    if optimizar:
+        optimize(programa_ir)  # pyright: ignore[reportArgumentType]
     if mostrar_ir:
         print(programa_ir)
-    # TODO (paso 13): optimizar programa_ir antes del backend
     Path(ruta_s).write_text(RiscVBackend(programa_ir).generate(), encoding="utf-8")  # pyright: ignore[reportArgumentType]
     print(f"OK: {ruta_s}")
     return True
@@ -65,4 +68,4 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     c = rutas[0]
     s = rutas[1] if len(rutas) > 1 else str(Path(c).with_suffix(".s"))
-    sys.exit(0 if compilar(c, s, mostrar_ir="--ir" in opciones) else 1)
+    sys.exit(0 if compilar(c, s, mostrar_ir="--ir" in opciones, optimizar="--sin-opt" not in opciones) else 1)

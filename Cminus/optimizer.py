@@ -1,12 +1,16 @@
+# Los campos de Quad tienen tipos amplios (sirven para todas las op), pero cada op usa unos concretos
+# (tabla del principio de ir.py): en una binaria, arg1 y arg2 son operandos, nunca un Symbol.
+# Pylance no puede saberlo, así que se desactiva ese aviso en este fichero.
+# pyright: reportReturnType=false
 """Optimizaciones sobre el código intermedio (nivel avanzado).
 
 Pasadas que reciben el programa en cuádruplas y lo devuelven mejorado sin cambiar lo que hace: plegado de
 constantes, simplificaciones algebraicas, propagación de copias y eliminación de temporales que no se usan.
 compilar.py las salta con --sin-opt, para medir el antes y el después en Ripes.
 """
-from typing import Callable, List
+from typing import Callable, List, Optional
 
-from ir import BINARY_OPS, Const, IRFunction, IRProgram, Quad
+from ir import BINARY_OPS, Const, IRFunction, IRProgram, Operand, Quad
 
 # Una pasada recorre las cuádruplas de una función, las cambia en el sitio y dice si ha cambiado algo
 Pass = Callable[[IRFunction], bool]
@@ -77,7 +81,49 @@ def fold_constants(func: IRFunction) -> bool:
     return changed
 
 
-PASSES: List[Pass] = [fold_constants]
+# ---------- simplificación algebraica ----------
+
+def is_const(op: object, value: int) -> bool:
+    return isinstance(op, Const) and op.value == value
+
+
+def simplified(q: Quad) -> Optional[Operand]:
+    """El operando que da lo mismo que la operación, o None si no hay simplificación:
+        x + 0, 0 + x, x - 0, x * 1, 1 * x, x / 1    ->  x
+        x * 0, 0 * x, x % 1                         ->  0
+    Quitar el otro operando no pierde nada: es una constante, una variable o un temporal ya calculado, no
+    una llamada (las llamadas se hacen antes, en su propia cuádrupla)."""
+    a, b = q.arg1, q.arg2
+    if q.op == "+" and is_const(b, 0) or q.op == "-" and is_const(b, 0):
+        return a
+    if q.op == "+" and is_const(a, 0):
+        return b
+    if q.op in ("*", "/") and is_const(b, 1):
+        return a
+    if q.op == "*" and is_const(a, 1):
+        return b
+    if q.op == "*" and (is_const(a, 0) or is_const(b, 0)) or q.op == "%" and is_const(b, 1):
+        return Const(0)
+    return None
+
+
+def simplify_algebra(func: IRFunction) -> bool:
+    """Operaciones que no hace falta calcular aunque no todo sea constante:
+        t2 = x + 0    ->  t2 = x
+        t3 = y * 0    ->  t3 = 0
+    Como en el plegado, la cuádrupla pasa a ser un copy al mismo destino."""
+    changed = False
+    for i, q in enumerate(func.quads):
+        if q.op not in BINARY_OPS:
+            continue
+        value = simplified(q)
+        if value is not None:
+            func.quads[i] = Quad("copy", value, None, q.result)
+            changed = True
+    return changed
+
+
+PASSES: List[Pass] = [fold_constants, simplify_algebra]
 
 
 def optimize(program: IRProgram) -> None:

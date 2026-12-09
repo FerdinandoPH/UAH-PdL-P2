@@ -449,6 +449,15 @@ class ptcgListener(ParseTreeListener):
         pass
 
 
+    # Enter a parse tree produced by ptcgParser#shuffleCards.
+    def enterShuffleCards(self, ctx:ptcgParser.ShuffleCardsContext):
+        pass
+
+    # Exit a parse tree produced by ptcgParser#shuffleCards.
+    def exitShuffleCards(self, ctx:ptcgParser.ShuffleCardsContext):
+        pass
+
+
     # Enter a parse tree produced by ptcgParser#discardManyFromHand.
     def enterDiscardManyFromHand(self, ctx:ptcgParser.DiscardManyFromHandContext):
         pass
@@ -1076,6 +1085,24 @@ class ptcgListener(ParseTreeListener):
 
     # Exit a parse tree produced by ptcgParser#noBenchPokemon.
     def exitNoBenchPokemon(self, ctx:ptcgParser.NoBenchPokemonContext):
+        pass
+
+
+    # Enter a parse tree produced by ptcgParser#noBenchedPokemonBackup.
+    def enterNoBenchedPokemonBackup(self, ctx:ptcgParser.NoBenchedPokemonBackupContext):
+        pass
+
+    # Exit a parse tree produced by ptcgParser#noBenchedPokemonBackup.
+    def exitNoBenchedPokemonBackup(self, ctx:ptcgParser.NoBenchedPokemonBackupContext):
+        pass
+
+
+    # Enter a parse tree produced by ptcgParser#inactiveTooLong.
+    def enterInactiveTooLong(self, ctx:ptcgParser.InactiveTooLongContext):
+        pass
+
+    # Exit a parse tree produced by ptcgParser#inactiveTooLong.
+    def exitInactiveTooLong(self, ctx:ptcgParser.InactiveTooLongContext):
         pass
 
 

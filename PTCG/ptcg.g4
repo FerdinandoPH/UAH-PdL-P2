@@ -71,6 +71,7 @@ shuffle: player 'shuffled their deck.'                           #shuffleDeck
        | player 'shuffled a card into their deck.'               #shuffleHiddenIn
        | player 'shuffled' card_name 'into their deck.'          #shuffleNamedIn
        | player 'shuffled their Prize cards.'                    #shufflePrizes
+       | player 'shuffled their cards.'                          #shuffleCards
        ;
 discard: player 'discarded' INT 'cards.'                                        #discardManyFromHand
        | player 'discarded' card_name '.'                                       #discardNamedFromHand
@@ -157,6 +158,8 @@ end: end_reason player 'wins.' NL*;
 end_reason: 'All Prize cards taken.'                                                  #allPrizesTaken
           | 'Opponent conceded.'                                                      #opponentConceded
           | 'No Bench Pokémon.'                                                       #noBenchPokemon
+          | 'No Benched Pokémon for backup.'                                          #noBenchedPokemonBackup
+          | 'You were inactive too long.'                                             #inactiveTooLong
           | 'Opponent Knocked Out all your Pokémon in play and took all their Prize cards.' #opponentKnockedOutAll
           | 'Opponent\'s deck ran out of cards.'                                      #opponentDeckOut
           | 'Opponent took all of their Prize cards.'                                 #opponentTookPrizes
@@ -248,5 +251,5 @@ NEG_INT: '-' [0-9]+;                                       // Modificadores nega
 NL: '\r'? '\n';
 INDENT_BULLET: '•';
 DASH: '-';
-PLAYER: [a-zA-Z0-9] ([a-zA-Z0-9_-]* [a-zA-Z0-9])?;         // Las guías de Pokémon dicen que el nombre admite - y _ en medio, pero no en los extremos. La longitud (3-15) no se comprueba
+PLAYER: [\p{L}\p{M}\p{N}] ([\p{L}\p{M}\p{N}_-]* [\p{L}\p{M}\p{N}])?;  // Letras y números de cualquier alfabeto (no solo ASCII). Las guías de Pokémon dicen que el nombre admite - y _ en medio, pero no en los extremos. La longitud (3-15) no se comprueba
 WS: [ \t]+ -> skip;

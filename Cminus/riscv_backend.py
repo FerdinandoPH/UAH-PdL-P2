@@ -81,6 +81,7 @@ class RiscVBackend:
         self.frame_size = 0
         self.end_label = ""
         self.pending_params: List[Operand] = []
+        self.errors: List[str] = []
 
     def emit(self, instr: str) -> None:
         self.lines.append("    " + instr)
@@ -286,6 +287,13 @@ class RiscVBackend:
             raise NotImplementedError(f"cuádrupla '{q.op}' desconocida")
 
     def gen_function(self, func: IRFunction) -> None:
+        # Los argumentos solo se pasan en a0..a7, no por la pila
+        if len(func.params) > 8:
+            self.errors.append(
+                f"Error de generación de código (línea {func.symbol.line}): la función "
+                f"'{func.symbol.name}' tiene {len(func.params)} parámetros, pero solo caben 8 (a0..a7)."
+            )
+            return
         self.layout_frame(func)
         self.end_label = f"_end_{func.symbol.name}"
         self.prologue(func)
@@ -296,17 +304,10 @@ class RiscVBackend:
         self.epilogue()
 
     def generate(self) -> str:
-        # Los argumentos solo se pasan en a0..a7, no por la pila
-        errors = [
-            f"Error de generación de código (línea {f.symbol.line}): la función "
-            f"'{f.symbol.name}' tiene {len(f.params)} parámetros, pero solo caben 8 (a0..a7)."
-            for f in self.program.functions if len(f.params) > 8
-        ]
-        if errors:
-            raise BackendError(errors)
         uses_input = any(q.op == "call" and isinstance(q.arg1, Symbol) and q.arg1.name == "input"
                          for func in self.program.functions for q in func.quads)
         self.lines = []
+        self.errors = []
         if self.program.globals or uses_input:
             self.lines.append(".data")
             for g in self.program.globals:
@@ -323,6 +324,8 @@ class RiscVBackend:
         for func in self.program.functions:
             self.lines.append("")
             self.gen_function(func)
+        if self.errors:
+            raise BackendError(self.errors)
         self.lines.append("")
         self.emit_label("_index_error")
         self.emit("li a0, 1")

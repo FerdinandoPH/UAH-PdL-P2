@@ -58,7 +58,8 @@ RBRACKET: ']';
 LBRACE: '{';
 RBRACE: '}';
 
-COMMENT: '/*' .*? ('*/' | EOF) -> skip;
+COMMENT: '/*' .*? '*/' -> skip;
+UNCLOSED_COMMENT: '/*' (~'*' | '*'+ ~[*/])* '*'* EOF;
 SPACE: [ \t\r\n]+ -> skip;
 
 ID: LETRA LETRA*;

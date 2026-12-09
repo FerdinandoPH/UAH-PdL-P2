@@ -78,7 +78,8 @@ LBRACE: '{';
 RBRACE: '}';
 fragment QUOTE: '\'';
 
-COMMENT: '/*' .*? ('*/' | EOF) -> skip;
+COMMENT: '/*' .*? '*/' -> skip;
+UNCLOSED_COMMENT: '/*' (~'*' | '*'+ ~[*/])* '*'* EOF;
 SPACE: [ \t\r\n]+ -> skip;
 
 

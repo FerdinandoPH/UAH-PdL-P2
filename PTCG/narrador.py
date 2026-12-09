@@ -6,8 +6,8 @@ from typing import List, Optional, override
 
 from antlr4 import ParseTreeWalker
 
-RUTA_POKEMON = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(RUTA_POKEMON))
+RUTA_PTCG = Path(__file__).resolve().parent  # PTCG/, donde están el parser y el estado de la partida de la PL1
+sys.path.insert(0, str(RUTA_PTCG))
 from generar_ASTs_ptcg import parsear  # noqa: E402
 from partida_ptcg import Partida_PTCG  # noqa: E402
 from ptcgParser import ptcgParser  # noqa: E402

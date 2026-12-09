@@ -1,0 +1,390 @@
+Setup
+DrCompiler chose tails for the opening coin flip.
+ÈricTwo won the coin toss.
+ÈricTwo decided to go first.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Meowth ex, Forest of Vitality, Basic Grass Energy, Bug Catching Set, Ivysaur, Wally's Compassion, Dawn
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler played Meowth ex to the Active Spot.
+ÈricTwo played Meowth ex to the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Forest of Vitality.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Fezandipiti ex.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Meganium.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Grass Energy.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Lana's Aid.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Ivysaur.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Grass Energy.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Lillie's Determination.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Meganium.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Team Rocket's Petrel.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Forest of Vitality.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Teal Mask Ogerpon ex.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Chikorita.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Teal Mask Ogerpon ex.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Poké Pad.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Boss's Orders.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Ultra Ball.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Lillie's Determination.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Forest of Vitality.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Bulbasaur.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Grass Energy.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Poké Pad.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Bulbasaur.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Mega Venusaur ex.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Grass Energy.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Lillie's Determination.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Colress's Tenacity.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Ultra Ball.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Grass Energy.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Grass Energy.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Night Stretcher.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Teal Mask Ogerpon ex.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Bug Catching Set.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Bug Catching Set.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Teal Mask Ogerpon ex.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Mega Venusaur ex.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Grand Tree.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Bayleef.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Judge.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Boss's Orders.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Grass Energy.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Ultra Ball.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Bug Catching Set.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Chikorita.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Bayleef.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Grass Energy.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Lillie's Determination.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+Opponent's deck ran out of cards. DrCompiler wins.

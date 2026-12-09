@@ -1,0 +1,105 @@
+Setup
+DrCompiler chose tails for the opening coin flip.
+ÈricTwo won the coin toss.
+ÈricTwo decided to go first.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Judge, Dusknoir, Dusclops, Duskull, Team Rocket's Petrel, Buddy-Buddy Poffin, Dusknoir
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler played Duskull to the Active Spot.
+ÈricTwo played Solrock to the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Gravity Mountain to the Stadium spot.
+ÈricTwo attached Basic Fighting Energy to Solrock in the Active Spot.
+ÈricTwo attached Maximum Belt to Solrock in the Active Spot.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Buddy-Buddy Poffin.
+DrCompiler played Buddy-Buddy Poffin.
+- DrCompiler drew 2 cards and played them to the Bench.
+   • Dreepy, Dreepy
+- DrCompiler shuffled their deck.
+DrCompiler played Buddy-Buddy Poffin.
+- DrCompiler drew 2 cards and played them to the Bench.
+   • Dreepy, Duskull
+- DrCompiler shuffled their deck.
+DrCompiler played Team Rocket's Petrel.
+- DrCompiler drew Lillie's Determination.
+- DrCompiler shuffled their deck.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Hilda.
+- ÈricTwo drew 2 cards.
+   • Mega Lucario ex, Basic Fighting Energy
+- ÈricTwo shuffled their deck.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Dragapult ex.
+DrCompiler evolved Duskull to Dusclops on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 4 cards into their deck.
+   • Judge, Dusknoir, Dusknoir, Dragapult ex
+- DrCompiler drew 8 cards.
+   • Ultra Ball, Buddy-Buddy Poffin, Poké Pad, Rare Candy, Night Stretcher, Basic Psychic Energy, Boss's Orders, Dawn
+DrCompiler played Buddy-Buddy Poffin.
+- DrCompiler shuffled their deck.
+DrCompiler played Poké Pad.
+- DrCompiler drew Drakloak.
+- DrCompiler shuffled their deck.
+DrCompiler evolved Dreepy to Drakloak on the Bench.
+DrCompiler played Ultra Ball.
+- DrCompiler discarded 2 cards.
+   • Dawn, Night Stretcher
+- DrCompiler drew Dragapult ex.
+- DrCompiler shuffled their deck.
+DrCompiler played Rare Candy.
+- DrCompiler evolved Dreepy to Dragapult ex on the Bench.
+DrCompiler attached Basic Psychic Energy to Dragapult ex on the Bench.
+DrCompiler's Drakloak used Recon Directive.
+- DrCompiler drew Boss's Orders.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Basic Fighting Energy, Team Rocket's Petrel
+- ÈricTwo drew Riolu.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Riolu to the Bench.
+ÈricTwo attached Air Balloon to Riolu on the Bench.
+ÈricTwo played Tarragon.
+- ÈricTwo moved ÈricTwo's Basic Fighting Energy to their hand.
+ÈricTwo attached Basic Fighting Energy to Riolu on the Bench.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Dragapult ex.
+DrCompiler's Drakloak used Recon Directive.
+- DrCompiler drew Basic Fire Energy.
+DrCompiler evolved Drakloak to Dragapult ex on the Bench.
+DrCompiler attached Basic Fire Energy to Dragapult ex on the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo evolved Riolu to Mega Lucario ex on the Bench.
+ÈricTwo played Premium Power Pro.
+ÈricTwo retreated Solrock to the Bench.
+- Basic Fighting Energy was discarded from ÈricTwo's Solrock.
+ÈricTwo's Mega Lucario ex is now in the Active Spot.
+ÈricTwo's Mega Lucario ex used Aura Jab on DrCompiler’s Duskull for 130 damage. DrCompiler's Duskull took -30 less damage because of Fighting Resistance.
+- Damage breakdown:
+   • Base damage: 130 damage
+   • (Item) Premium Power Pro: 30 damage
+   • Resistance to Fighting: -30 damage
+   • Total damage: 130 damage
+
+You were inactive too long. ÈricTwo wins.

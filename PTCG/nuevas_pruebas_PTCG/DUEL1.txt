@@ -1,0 +1,150 @@
+Setup
+ÈricTwo chose heads for the opening coin flip.
+ÈricTwo won the coin toss.
+ÈricTwo decided to go second.
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Dusknoir, Dragapult ex, Basic Fire Energy, Judge, Dreepy, Ultra Ball, Rare Candy
+ÈricTwo played Mew ex to the Active Spot.
+ÈricTwo played Mega Latias ex to the Bench.
+ÈricTwo played Latios to the Bench.
+DrCompiler played Dreepy to the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Jamming Tower.
+DrCompiler played Jamming Tower to the Stadium spot.
+DrCompiler attached Basic Fire Energy to Dreepy in the Active Spot.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Psychic Energy to Mew ex in the Active Spot.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Prism Energy, Basic Metal Energy
+- ÈricTwo drew Hydreigon ex.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Mew ex used Teleportation Burst on DrCompiler’s Dreepy for 30 damage.
+- ÈricTwo's Mega Latias ex was switched with ÈricTwo's Mew ex to become the Active Pokémon.
+ÈricTwo's Mega Latias ex is now in the Active Spot.
+ÈricTwo's Latios used Lustrous Assist.
+- ÈricTwo attached Basic Psychic Energy to Mega Latias ex in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Duskull.
+DrCompiler played Duskull to the Bench.
+DrCompiler played Rare Candy.
+- DrCompiler evolved Dreepy to Dragapult ex in the Active Spot.
+DrCompiler played Judge.
+- DrCompiler shuffled 2 cards into their deck.
+   • Dusknoir, Ultra Ball
+- ÈricTwo shuffled 2 cards into their deck.
+- DrCompiler drew 4 cards.
+   • Rare Candy, Neo Upper Energy, Dreepy, Dragapult ex
+- ÈricTwo drew 4 cards.
+DrCompiler attached Neo Upper Energy to Dragapult ex in the Active Spot.
+DrCompiler played Dreepy to the Bench.
+DrCompiler's Dragapult ex used Phantom Dive on ÈricTwo’s Mega Latias ex for 200 damage.
+- DrCompiler put 6 damage counters on DrCompiler's Latios.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Metal Energy to Mega Latias ex in the Active Spot.
+ÈricTwo played Boss's Orders.
+- DrCompiler's Duskull was switched with DrCompiler's Dragapult ex to become the Active Pokémon.
+DrCompiler's Duskull is now in the Active Spot.
+ÈricTwo played Night Stretcher.
+- ÈricTwo moved ÈricTwo's Basic Metal Energy to their hand.
+ÈricTwo played Scramble Switch.
+- ÈricTwo's Latios was switched with ÈricTwo's Mega Latias ex to become the Active Pokémon.
+ÈricTwo's Latios is now in the Active Spot.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Jamming Tower.
+DrCompiler played Rare Candy.
+- DrCompiler evolved Dreepy to Dragapult ex on the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Metal Energy to Mega Latias ex on the Bench.
+ÈricTwo played Genesect ex to the Bench.
+ÈricTwo played Team Rocket's Petrel.
+- ÈricTwo drew Energy Recycler.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Genesect ex used Metallic Signal.
+- ÈricTwo drew 2 cards.
+   • Steven's Metagross ex, Steven's Metang
+- ÈricTwo shuffled their deck.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Fire Energy.
+DrCompiler attached Basic Fire Energy to Duskull in the Active Spot.
+DrCompiler retreated Duskull to the Bench.
+- Basic Fire Energy was discarded from DrCompiler's Duskull.
+DrCompiler's Dragapult ex is now in the Active Spot.
+DrCompiler's Dragapult ex used Phantom Dive on ÈricTwo’s Latios for 200 damage.
+- DrCompiler put 6 damage counters on DrCompiler's Mega Latias ex.
+ÈricTwo's Latios was Knocked Out!
+DrCompiler took a Prize card.
+Poké Pad was added to DrCompiler's hand.
+ÈricTwo's Mega Latias ex is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Metal Energy to Mew ex on the Bench.
+ÈricTwo's Genesect ex used Metallic Signal.
+- ÈricTwo drew 2 cards.
+   • Steven's Metagross ex, Steven's Metagross ex
+- ÈricTwo shuffled their deck.
+ÈricTwo's Mega Latias ex used Strafe on DrCompiler’s Dragapult ex for 40 damage.
+- ÈricTwo's Genesect ex was switched with ÈricTwo's Mega Latias ex to become the Active Pokémon.
+ÈricTwo's Genesect ex is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Lillie's Determination.
+DrCompiler played Poké Pad.
+- DrCompiler drew Dusclops.
+- DrCompiler shuffled their deck.
+DrCompiler evolved Duskull to Dusclops on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled Jamming Tower into their deck.
+- DrCompiler drew 6 cards.
+   • Dusclops, Switch, Poké Pad, Lillie's Determination, Lillie's Determination, Basic Psychic Energy
+DrCompiler's Dragapult ex used Phantom Dive on ÈricTwo’s Genesect ex for 200 damage.
+- DrCompiler put 4 damage counters on DrCompiler's Mew ex.
+- DrCompiler put 2 damage counters on DrCompiler's Mega Latias ex.
+ÈricTwo's Mega Latias ex was Knocked Out!
+- 3 cards were discarded from ÈricTwo's Mega Latias ex.
+   • Basic Psychic Energy, Basic Metal Energy, Basic Metal Energy
+DrCompiler took 3 Prize cards.
+Ultra Ball was added to DrCompiler's hand.
+Energy Search was added to DrCompiler's hand.
+Buddy-Buddy Poffin was added to DrCompiler's hand.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Buddy-Buddy Poffin.
+- ÈricTwo drew 2 cards and played them to the Bench.
+   • Steven's Beldum, Deino
+- ÈricTwo shuffled their deck.
+ÈricTwo played Energy Recycler.
+- ÈricTwo shuffled 3 cards into their deck.
+   • Basic Metal Energy, Basic Metal Energy, Basic Psychic Energy
+ÈricTwo's Genesect ex used Metallic Signal.
+- ÈricTwo shuffled their deck.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Rare Candy.
+DrCompiler's Dragapult ex used Phantom Dive on ÈricTwo’s Genesect ex for 200 damage.
+- DrCompiler put 6 damage counters on DrCompiler's Mew ex.
+ÈricTwo's Genesect ex was Knocked Out!
+DrCompiler took 2 Prize cards.
+Team Rocket's Petrel was added to DrCompiler's hand.
+Basic Psychic Energy was added to DrCompiler's hand.
+All Prize cards taken. DrCompiler wins.

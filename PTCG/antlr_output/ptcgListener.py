@@ -1115,12 +1115,30 @@ class ptcgListener(ParseTreeListener):
         pass
 
 
+    # Enter a parse tree produced by ptcgParser#knockedOutAllOpponent.
+    def enterKnockedOutAllOpponent(self, ctx:ptcgParser.KnockedOutAllOpponentContext):
+        pass
+
+    # Exit a parse tree produced by ptcgParser#knockedOutAllOpponent.
+    def exitKnockedOutAllOpponent(self, ctx:ptcgParser.KnockedOutAllOpponentContext):
+        pass
+
+
     # Enter a parse tree produced by ptcgParser#opponentDeckOut.
     def enterOpponentDeckOut(self, ctx:ptcgParser.OpponentDeckOutContext):
         pass
 
     # Exit a parse tree produced by ptcgParser#opponentDeckOut.
     def exitOpponentDeckOut(self, ctx:ptcgParser.OpponentDeckOutContext):
+        pass
+
+
+    # Enter a parse tree produced by ptcgParser#yourDeckOut.
+    def enterYourDeckOut(self, ctx:ptcgParser.YourDeckOutContext):
+        pass
+
+    # Exit a parse tree produced by ptcgParser#yourDeckOut.
+    def exitYourDeckOut(self, ctx:ptcgParser.YourDeckOutContext):
         pass
 
 

@@ -9,6 +9,6 @@ from pathlib import Path
 
 RUTA_ARCHIVO = Path(__file__).resolve().parent  # carpeta PTCG/
 antlr4 = Path(sys.executable).parent / "antlr4"  # el antlr4 instalado en el venv
-comando = [str(antlr4), "-v", "4.13.2", "-Dlanguage=Python3", "-o", "antlr_output", "ptcg.g4"]
+comando = [str(antlr4), "-v", "4.13.2", "-Dlanguage=Python3", "-encoding", "utf-8", "-o", "antlr_output", "ptcg.g4"]
 if subprocess.run(comando, cwd=RUTA_ARCHIVO).returncode != 0:
     sys.exit("Error generando ptcg.g4")

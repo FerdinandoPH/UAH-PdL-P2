@@ -1,0 +1,125 @@
+Setup
+DrCompiler chose tails for the opening coin flip.
+ÈricTwo won the coin toss.
+ÈricTwo decided to go first.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Lillie's Determination, Electrike, Poké Pad, Mega Manectric ex, Ultra Ball, Eelektrik, Zekrom ex
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler played Electrike to the Active Spot.
+DrCompiler played Zekrom ex to the Bench.
+ÈricTwo played Bulbasaur to the Active Spot.
+ÈricTwo played Meowth ex to the Bench.
+ÈricTwo played Teal Mask Ogerpon ex to the Bench.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Grass Energy to Bulbasaur in the Active Spot.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Judge, Basic Grass Energy
+- ÈricTwo drew Ivysaur.
+- ÈricTwo shuffled their deck.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Boss's Orders.
+DrCompiler played Poké Pad.
+- DrCompiler drew Tynamo.
+- DrCompiler shuffled their deck.
+DrCompiler played Tynamo to the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo evolved Bulbasaur to Ivysaur in the Active Spot.
+ÈricTwo played Bug Catching Set.
+- ÈricTwo drew 2 cards.
+   • Basic Grass Energy, Teal Mask Ogerpon ex
+- ÈricTwo shuffled their deck.
+ÈricTwo played Teal Mask Ogerpon ex to the Bench.
+ÈricTwo attached Basic Grass Energy to Ivysaur in the Active Spot.
+ÈricTwo's Ivysaur used Razor Leaf on DrCompiler’s Electrike for 60 damage.
+
+DrCompiler's Turn
+DrCompiler drew Basic Lightning Energy.
+DrCompiler evolved Electrike to Mega Manectric ex in the Active Spot.
+DrCompiler evolved Tynamo to Eelektrik on the Bench.
+DrCompiler attached Basic Lightning Energy to Mega Manectric ex in the Active Spot.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 2 cards into their deck.
+   • Ultra Ball, Boss's Orders
+- DrCompiler drew 8 cards.
+   • Eelektrik, Buddy-Buddy Poffin, Tynamo, Ultra Ball, Boss's Orders, Carmine, Tynamo, Electrike
+DrCompiler played Electrike to the Bench.
+DrCompiler played Tynamo to the Bench.
+DrCompiler played Ultra Ball.
+- DrCompiler discarded 2 cards.
+   • Buddy-Buddy Poffin, Tynamo
+- DrCompiler drew Fezandipiti ex.
+- DrCompiler shuffled their deck.
+DrCompiler played Fezandipiti ex to the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo evolved Ivysaur to Mega Venusaur ex in the Active Spot.
+ÈricTwo's Mega Venusaur ex used Solar Transfer.
+- ÈricTwo attached Basic Grass Energy to Mega Venusaur ex in the Active Spot.
+- ÈricTwo attached Basic Grass Energy to Mega Venusaur ex in the Active Spot.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Lightning Energy.
+DrCompiler evolved Tynamo to Eelektrik on the Bench.
+DrCompiler attached Basic Lightning Energy to Mega Manectric ex in the Active Spot.
+DrCompiler played Carmine.
+- DrCompiler discarded Boss's Orders.
+- DrCompiler drew 5 cards.
+   • Ultra Ball, Buddy-Buddy Poffin, Switch, Air Balloon, Carmine
+DrCompiler played Ultra Ball.
+- DrCompiler discarded 2 cards.
+   • Buddy-Buddy Poffin, Air Balloon
+- DrCompiler drew Mega Manectric ex.
+- DrCompiler shuffled their deck.
+DrCompiler evolved Electrike to Mega Manectric ex on the Bench.
+DrCompiler's Mega Manectric ex used Flash Ray on ÈricTwo’s Mega Venusaur ex for 120 damage.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Grass Energy to Teal Mask Ogerpon ex on the Bench.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Ultra Ball.
+DrCompiler played Carmine.
+- DrCompiler discarded 2 cards.
+   • Switch, Ultra Ball
+- DrCompiler drew 5 cards.
+   • Canari, Tynamo, Lillie's Determination, Ultra Ball, Lillie's Determination
+DrCompiler's Mega Manectric ex used Flash Ray on ÈricTwo’s Mega Venusaur ex for 120 damage.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Gravity Mountain.
+DrCompiler played Gravity Mountain to the Stadium spot.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 4 cards into their deck.
+   • Canari, Tynamo, Lillie's Determination, Ultra Ball
+- DrCompiler drew 8 cards.
+   • Zeraora, Mega Eelektross ex, Boss's Orders, Tynamo, Canari, Gravity Mountain, Iris's Fighting Spirit, Basic Lightning Energy
+DrCompiler attached Basic Lightning Energy to Mega Manectric ex on the Bench.
+DrCompiler evolved Eelektrik to Mega Eelektross ex on the Bench.
+DrCompiler's Mega Manectric ex used Flash Ray on ÈricTwo’s Mega Venusaur ex for 120 damage.
+ÈricTwo's Mega Venusaur ex was Knocked Out!
+- 4 cards were discarded from ÈricTwo's Mega Venusaur ex.
+   • Basic Grass Energy, Basic Grass Energy, Ivysaur, Bulbasaur
+DrCompiler took 3 Prize cards.
+Mega Manectric ex was added to DrCompiler's hand.
+Eelektrik was added to DrCompiler's hand.
+Energy Search was added to DrCompiler's hand.
+Opponent conceded. DrCompiler wins.

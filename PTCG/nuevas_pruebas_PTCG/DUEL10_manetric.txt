@@ -1,0 +1,264 @@
+Setup
+DrCompiler chose heads for the opening coin flip.
+DrCompiler won the coin toss.
+DrCompiler decided to go first.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Basic Metal Energy, Prism Energy, Steven's Beldum, Dawn, Scramble Switch, Mew ex, Basic Psychic Energy
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler played Mew ex to the Active Spot.
+DrCompiler played Steven's Beldum to the Bench.
+ÈricTwo played Tynamo to the Active Spot.
+ÈricTwo played Fezandipiti ex to the Bench.
+
+DrCompiler's Turn
+DrCompiler drew Basic Psychic Energy.
+DrCompiler attached Prism Energy to Mew ex in the Active Spot.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Energy Search.
+- ÈricTwo drew Basic Lightning Energy.
+- ÈricTwo shuffled their deck.
+ÈricTwo attached Basic Lightning Energy to Tynamo in the Active Spot.
+ÈricTwo played Buddy-Buddy Poffin.
+- ÈricTwo drew 2 cards and played them to the Bench.
+   • Electrike, Tynamo
+- ÈricTwo shuffled their deck.
+ÈricTwo played Secret Box.
+- ÈricTwo discarded 3 cards.
+   • Iris's Fighting Spirit, Mega Manectric ex, Boss's Orders
+- ÈricTwo drew 4 cards.
+   • Night Stretcher, Air Balloon, Lillie's Determination, Gravity Mountain
+- ÈricTwo shuffled their deck.
+ÈricTwo played Gravity Mountain to the Stadium spot.
+ÈricTwo attached Air Balloon to Electrike on the Bench.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled a card into their deck.
+- ÈricTwo drew 8 cards.
+ÈricTwo played Electrike to the Bench.
+ÈricTwo played Zeraora to the Bench.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Steven's Beldum.
+DrCompiler played Steven's Beldum to the Bench.
+DrCompiler played Dawn.
+- DrCompiler drew 3 cards.
+   • Fezandipiti ex, Steven's Metang, Steven's Metagross ex
+- DrCompiler shuffled their deck.
+DrCompiler played Fezandipiti ex to the Bench.
+DrCompiler evolved Steven's Beldum to Steven's Metang on the Bench.
+DrCompiler attached Basic Metal Energy to Mew ex in the Active Spot.
+DrCompiler's Mew ex used Metal Slash on ÈricTwo’s Tynamo for 70 damage.
+ÈricTwo's Tynamo was Knocked Out!
+Basic Lightning Energy was discarded from ÈricTwo's Tynamo.
+DrCompiler took a Prize card.
+Genesect ex was added to DrCompiler's hand.
+ÈricTwo's Electrike is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Lightning Energy to Electrike in the Active Spot.
+ÈricTwo evolved Tynamo to Eelektrik on the Bench.
+ÈricTwo evolved Electrike to Mega Manectric ex in the Active Spot.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Basic Lightning Energy, Basic Lightning Energy
+- ÈricTwo drew Mega Eelektross ex.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Fezandipiti ex used Flip the Script.
+- ÈricTwo drew 3 cards.
+ÈricTwo played Poké Pad.
+- ÈricTwo drew Electrike.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Electrike to the Bench.
+ÈricTwo's Eelektrik used Dynamotor.
+- ÈricTwo attached Basic Lightning Energy to Electrike on the Bench.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Meowth ex.
+DrCompiler played Genesect ex to the Bench.
+DrCompiler evolved Steven's Metang to Steven's Metagross ex on the Bench.
+DrCompiler played Meowth ex to the Bench.
+DrCompiler's Meowth ex used Last-Ditch Catch.
+- DrCompiler drew Lillie's Determination.
+- DrCompiler shuffled their deck.
+DrCompiler's Steven's Metagross ex used X-Boot.
+- DrCompiler attached Basic Psychic Energy to Steven's Metagross ex on the Bench.
+- DrCompiler attached Basic Metal Energy to Mew ex in the Active Spot.
+- DrCompiler shuffled their deck.
+DrCompiler attached Basic Psychic Energy to Steven's Metagross ex on the Bench.
+DrCompiler's Genesect ex used Metallic Signal.
+- DrCompiler drew Steven's Metang.
+- DrCompiler shuffled their deck.
+DrCompiler evolved Steven's Beldum to Steven's Metang on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 2 cards into their deck.
+   • Scramble Switch, Basic Psychic Energy
+- DrCompiler drew 6 cards.
+   • Hilda, Hydreigon ex, Hydreigon ex, Lillie's Determination, Poké Pad, Mew ex
+DrCompiler played Poké Pad.
+- DrCompiler drew Latios.
+- DrCompiler shuffled their deck.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo evolved Eelektrik to Mega Eelektross ex on the Bench.
+ÈricTwo attached Basic Lightning Energy to Mega Manectric ex in the Active Spot.
+ÈricTwo's Mega Manectric ex used Flash Ray on DrCompiler’s Mew ex for 120 damage.
+
+DrCompiler's Turn
+DrCompiler drew Ultra Ball.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 6 cards into their deck.
+   • Hilda, Hydreigon ex, Hydreigon ex, Mew ex, Latios, Ultra Ball
+- DrCompiler drew 6 cards.
+   • Buddy-Buddy Poffin, Dawn, Buddy-Buddy Poffin, Ultra Ball, Rare Candy, Lillie's Determination
+DrCompiler's Genesect ex used Metallic Signal.
+- DrCompiler shuffled their deck.
+DrCompiler's Steven's Metagross ex used X-Boot.
+- DrCompiler attached Basic Psychic Energy to Genesect ex on the Bench.
+- DrCompiler attached Basic Metal Energy to Steven's Metagross ex on the Bench.
+- DrCompiler shuffled their deck.
+DrCompiler played Ultra Ball.
+- DrCompiler discarded 2 cards.
+   • Buddy-Buddy Poffin, Buddy-Buddy Poffin
+- DrCompiler drew Lillie's Clefairy ex.
+- DrCompiler shuffled their deck.
+DrCompiler's Mew ex used Teleportation Burst on ÈricTwo’s Mega Manectric ex for 0 damage.
+- Damage breakdown:
+   • Base damage: 30 damage
+   • Total damage: 0 damage
+
+- DrCompiler's Genesect ex was switched with DrCompiler's Mew ex to become the Active Pokémon.
+ÈricTwo's Mega Manectric ex used Flash Ray.
+- Damage to Mega Manectric ex was prevented.
+DrCompiler's Genesect ex is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Team Rocket's Petrel.
+- ÈricTwo drew Boss's Orders.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Mega Manectric ex used Flash Ray on DrCompiler’s Genesect ex for 120 damage.
+
+DrCompiler's Turn
+DrCompiler drew Latios.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 4 cards into their deck.
+   • Dawn, Rare Candy, Lillie's Clefairy ex, Latios
+- DrCompiler drew 6 cards.
+   • Steven's Beldum, Deino, Hydreigon ex, Hilda, Prism Energy, Dawn
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Boss's Orders.
+- DrCompiler's Mew ex was switched with DrCompiler's Genesect ex to become the Active Pokémon.
+DrCompiler's Mew ex is now in the Active Spot.
+ÈricTwo's Mega Manectric ex used Flash Ray on DrCompiler’s Mew ex for 120 damage.
+DrCompiler's Mew ex was Knocked Out!
+- 3 cards were discarded from DrCompiler's Mew ex.
+   • Prism Energy, Basic Metal Energy, Basic Metal Energy
+ÈricTwo took 2 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+DrCompiler's Steven's Metagross ex is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Lillie's Determination.
+DrCompiler played Deino to the Bench.
+DrCompiler attached Prism Energy to Deino on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 4 cards into their deck.
+   • Steven's Beldum, Hydreigon ex, Hilda, Dawn
+- DrCompiler drew 6 cards.
+   • Ultra Ball, Lillie's Clefairy ex, Ultra Ball, Mew ex, Basic Psychic Energy, Rare Candy
+DrCompiler's Fezandipiti ex used Flip the Script.
+- DrCompiler drew 3 cards.
+   • Boss's Orders, Team Rocket's Petrel, Steven's Beldum
+DrCompiler's Steven's Metagross ex used X-Boot.
+- DrCompiler shuffled their deck.
+DrCompiler's Steven's Metagross ex used Metal Stomp on ÈricTwo’s Mega Manectric ex for 200 damage.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 6 cards into their deck.
+- ÈricTwo drew 6 cards.
+ÈricTwo attached Basic Lightning Energy to Mega Manectric ex in the Active Spot.
+ÈricTwo played Night Stretcher.
+- ÈricTwo moved ÈricTwo's Mega Manectric ex to their hand.
+ÈricTwo evolved Electrike to Mega Manectric ex on the Bench.
+ÈricTwo's Mega Manectric ex used Riotous Blasting on DrCompiler’s Steven's Metagross ex for 330 damage.
+- Damage breakdown:
+   • Base damage: 200 damage
+   • Total damage: 330 damage
+
+- 3 cards were discarded from ÈricTwo's Mega Manectric ex.
+   • Basic Lightning Energy, Basic Lightning Energy, Basic Lightning Energy
+DrCompiler's Steven's Metagross ex was Knocked Out!
+- 5 cards were discarded from DrCompiler's Steven's Metagross ex.
+   • Basic Psychic Energy, Basic Psychic Energy, Basic Metal Energy, Steven's Metang, Steven's Beldum
+ÈricTwo took 2 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+DrCompiler's Deino is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Rare Candy.
+DrCompiler played Ultra Ball.
+- DrCompiler discarded 2 cards.
+   • Ultra Ball, Team Rocket's Petrel
+- DrCompiler drew Hydreigon ex.
+- DrCompiler shuffled their deck.
+DrCompiler played Rare Candy.
+- DrCompiler evolved Deino to Hydreigon ex in the Active Spot.
+DrCompiler attached Basic Psychic Energy to Hydreigon ex in the Active Spot.
+DrCompiler played Mew ex to the Bench.
+DrCompiler's Fezandipiti ex used Flip the Script.
+- DrCompiler drew 3 cards.
+   • Buddy-Buddy Poffin, Hilda, Dawn
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Lightning Energy to Mega Manectric ex on the Bench.
+ÈricTwo retreated Mega Manectric ex to the Bench.
+ÈricTwo's Mega Manectric ex is now in the Active Spot.
+ÈricTwo played Carmine.
+- ÈricTwo discarded 5 cards.
+   • Meowth ex, Eelektrik, Ultra Ball, Buddy-Buddy Poffin, Tynamo
+- ÈricTwo drew 5 cards.
+ÈricTwo attached Air Balloon to Mega Eelektross ex on the Bench.
+ÈricTwo played Poké Pad.
+- ÈricTwo drew Eelektrik.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Mega Manectric ex used Flash Ray on DrCompiler’s Hydreigon ex for 120 damage.
+
+DrCompiler's Turn
+DrCompiler drew Black Belt's Training.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Lightning Energy to Mega Manectric ex in the Active Spot.
+ÈricTwo's Mega Manectric ex used Riotous Blasting on DrCompiler’s Hydreigon ex for 330 damage.
+- Damage breakdown:
+   • Base damage: 200 damage
+   • Total damage: 330 damage
+
+- 3 cards were discarded from ÈricTwo's Mega Manectric ex.
+   • Basic Lightning Energy, Basic Lightning Energy, Basic Lightning Energy
+DrCompiler's Hydreigon ex was Knocked Out!
+- 3 cards were discarded from DrCompiler's Hydreigon ex.
+   • Prism Energy, Basic Psychic Energy, Deino
+ÈricTwo took 2 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+Opponent took all of their Prize cards. ÈricTwo wins.

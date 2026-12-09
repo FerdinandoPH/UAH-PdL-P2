@@ -1,0 +1,173 @@
+Setup
+DrCompiler chose tails for the opening coin flip.
+DrCompiler won the coin toss.
+DrCompiler decided to go first.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Teal Mask Ogerpon ex, Basic Grass Energy, Bug Catching Set, Night Stretcher, Lillie's Determination, Basic Grass Energy, Bulbasaur
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler played Teal Mask Ogerpon ex to the Active Spot.
+DrCompiler played Bulbasaur to the Bench.
+ÈricTwo played Solrock to the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Mega Venusaur ex.
+DrCompiler played Bug Catching Set.
+- DrCompiler drew 2 cards.
+   • Ivysaur, Basic Grass Energy
+- DrCompiler shuffled their deck.
+DrCompiler attached Basic Grass Energy to Bulbasaur on the Bench.
+DrCompiler's Teal Mask Ogerpon ex used Teal Dance.
+- DrCompiler attached Basic Grass Energy to Teal Mask Ogerpon ex in the Active Spot.
+- DrCompiler drew Lillie's Determination.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Lunatone to the Bench.
+ÈricTwo played Gravity Mountain to the Stadium spot.
+ÈricTwo attached Air Balloon to Solrock in the Active Spot.
+ÈricTwo attached Basic Fighting Energy to Solrock in the Active Spot.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Ultra Ball, Switch
+- ÈricTwo drew Riolu.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Riolu to the Bench.
+ÈricTwo's Solrock used Cosmic Beam on DrCompiler’s Teal Mask Ogerpon ex for 70 damage.
+
+DrCompiler's Turn
+DrCompiler drew Meganium.
+DrCompiler evolved Bulbasaur to Ivysaur on the Bench.
+DrCompiler attached Basic Grass Energy to Ivysaur on the Bench.
+DrCompiler retreated Teal Mask Ogerpon ex to the Bench.
+- Basic Grass Energy was discarded from DrCompiler's Teal Mask Ogerpon ex.
+DrCompiler's Ivysaur is now in the Active Spot.
+DrCompiler played Night Stretcher.
+- DrCompiler moved DrCompiler's Basic Grass Energy to their hand.
+DrCompiler's Teal Mask Ogerpon ex used Teal Dance.
+- DrCompiler attached Basic Grass Energy to Teal Mask Ogerpon ex on the Bench.
+- DrCompiler drew Bayleef.
+DrCompiler's Ivysaur used Razor Leaf on ÈricTwo’s Solrock for 120 damage. ÈricTwo's Solrock took 60 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 60 damage
+   • Weakness to Grass: 60 damage
+   • Total damage: 120 damage
+
+ÈricTwo's Solrock was Knocked Out!
+- 2 cards were discarded from ÈricTwo's Solrock.
+   • Basic Fighting Energy, Air Balloon
+DrCompiler took a Prize card.
+Teal Mask Ogerpon ex was added to DrCompiler's hand.
+ÈricTwo's Lunatone is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Fighting Gong.
+- ÈricTwo drew Basic Fighting Energy.
+- ÈricTwo shuffled their deck.
+ÈricTwo attached Basic Fighting Energy to Riolu on the Bench.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Forest of Vitality.
+DrCompiler played Forest of Vitality to the Stadium spot.
+- ÈricTwo discarded Gravity Mountain.
+DrCompiler played Teal Mask Ogerpon ex to the Bench.
+DrCompiler evolved Ivysaur to Mega Venusaur ex in the Active Spot.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 3 cards into their deck.
+   • Lillie's Determination, Meganium, Bayleef
+- DrCompiler drew 6 cards.
+   • Ultra Ball, Forest of Vitality, Bulbasaur, Fezandipiti ex, Teal Mask Ogerpon ex, Ivysaur
+DrCompiler played Fezandipiti ex to the Bench.
+DrCompiler played Bulbasaur to the Bench.
+DrCompiler evolved Bulbasaur to Ivysaur on the Bench.
+DrCompiler played Ultra Ball.
+- DrCompiler discarded 2 cards.
+   • Forest of Vitality, Teal Mask Ogerpon ex
+- DrCompiler drew Mega Venusaur ex.
+- DrCompiler shuffled their deck.
+DrCompiler evolved Ivysaur to Mega Venusaur ex on the Bench.
+DrCompiler's Mega Venusaur ex used Solar Transfer.
+- DrCompiler attached Basic Grass Energy to Mega Venusaur ex in the Active Spot.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Fighting Gong.
+- ÈricTwo drew Solrock.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Solrock to the Bench.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Bug Catching Set.
+DrCompiler played Bug Catching Set.
+- DrCompiler drew 2 cards.
+   • Basic Grass Energy, Meganium
+- DrCompiler shuffled their deck.
+DrCompiler's Teal Mask Ogerpon ex used Teal Dance.
+- DrCompiler attached Basic Grass Energy to Teal Mask Ogerpon ex on the Bench.
+- DrCompiler drew Meganium.
+DrCompiler's Mega Venusaur ex used Solar Transfer.
+- DrCompiler attached Basic Grass Energy to Mega Venusaur ex in the Active Spot.
+DrCompiler's Mega Venusaur ex used Jungle Dump on ÈricTwo’s Lunatone for 480 damage. ÈricTwo's Lunatone took 240 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 240 damage
+   • Weakness to Grass: 240 damage
+   • Total damage: 480 damage
+
+ÈricTwo's Lunatone was Knocked Out!
+DrCompiler took a Prize card.
+Colress's Tenacity was added to DrCompiler's hand.
+ÈricTwo's Solrock is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Premium Power Pro.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Poké Pad.
+DrCompiler played Poké Pad.
+- DrCompiler drew Chikorita.
+- DrCompiler shuffled their deck.
+DrCompiler played Chikorita to the Bench.
+DrCompiler played Colress's Tenacity.
+- DrCompiler drew 2 cards.
+   • Grand Tree, Basic Grass Energy
+- DrCompiler shuffled their deck.
+DrCompiler played Grand Tree to the Stadium spot.
+- DrCompiler discarded Forest of Vitality.
+DrCompiler's Teal Mask Ogerpon ex used Teal Dance.
+- DrCompiler attached Basic Grass Energy to Teal Mask Ogerpon ex on the Bench.
+- DrCompiler drew Ultra Ball.
+DrCompiler's Mega Venusaur ex used Jungle Dump on ÈricTwo’s Solrock for 480 damage. ÈricTwo's Solrock took 240 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 240 damage
+   • Weakness to Grass: 240 damage
+   • Total damage: 480 damage
+
+ÈricTwo's Solrock was Knocked Out!
+DrCompiler took a Prize card.
+Judge was added to DrCompiler's hand.
+ÈricTwo's Riolu is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo's Riolu used Accelerating Stab on DrCompiler’s Mega Venusaur ex for 30 damage.
+
+DrCompiler's Turn
+DrCompiler drew Ivysaur.
+DrCompiler played Grand Tree.
+- DrCompiler evolved Chikorita to Bayleef on the Bench.
+- DrCompiler shuffled their deck.
+DrCompiler's Mega Venusaur ex used Jungle Dump on ÈricTwo’s Riolu for 240 damage.
+- DrCompiler's Mega Venusaur ex healed 30 damage.
+ÈricTwo's Riolu was Knocked Out!
+Basic Fighting Energy was discarded from ÈricTwo's Riolu.
+DrCompiler took a Prize card.
+Ultra Ball was added to DrCompiler's hand.
+No Benched Pokémon for backup. DrCompiler wins.

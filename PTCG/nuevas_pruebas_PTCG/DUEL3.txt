@@ -1,0 +1,299 @@
+Setup
+ÈricTwo chose tails for the opening coin flip.
+DrCompiler won the coin toss.
+DrCompiler decided to go first.
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Janine's Secret Art, Ultra Ball, Team Rocket's Petrel, Poké Pad, Basic Darkness Energy, Cyrano, Basic Darkness Energy
+DrCompiler took a mulligan.
+- Cards revealed from Mulligan 1
+   • Janine's Secret Art, Ultra Ball, Team Rocket's Petrel, Poké Pad, Basic Darkness Energy, Cyrano, Basic Darkness Energy
+DrCompiler took 2 mulligans.
+- Cards revealed from Mulligan 2
+   • Basic Darkness Energy, Basic Darkness Energy, Ultra Ball, Binding Mochi, Judge, N's Castle, N's Darmanitan
+ÈricTwo drew 2 more cards because DrCompiler took at least 1 mulligan.
+- ÈricTwo drew 2 cards.
+ÈricTwo played Bulbasaur to the Active Spot.
+ÈricTwo played Bulbasaur to the Bench.
+DrCompiler played N's Zorua to the Active Spot.
+DrCompiler played N's Darumaka to the Bench.
+
+DrCompiler's Turn
+DrCompiler drew N's PP Up.
+DrCompiler played Buddy-Buddy Poffin.
+- DrCompiler drew 2 cards and played them to the Bench.
+   • N's Zorua, N's Zorua
+- DrCompiler shuffled their deck.
+DrCompiler played N's Castle to the Stadium spot.
+DrCompiler attached Binding Mochi to N's Zorua on the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Boss's Orders.
+- DrCompiler's N's Darumaka was switched with DrCompiler's N's Zorua to become the Active Pokémon.
+DrCompiler's N's Darumaka is now in the Active Spot.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Dawn, Meganium
+- ÈricTwo drew Ivysaur.
+- ÈricTwo shuffled their deck.
+ÈricTwo attached Basic Grass Energy to Bulbasaur in the Active Spot.
+ÈricTwo played Bug Catching Set.
+- ÈricTwo drew Basic Grass Energy.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Bulbasaur used Bind Down on DrCompiler’s N's Darumaka for 10 damage.
+
+DrCompiler's Turn
+DrCompiler drew Basic Darkness Energy.
+DrCompiler attached Basic Darkness Energy to N's Zorua on the Bench.
+DrCompiler played Janine's Secret Art.
+- DrCompiler attached Basic Darkness Energy to N's Zorua on the Bench.
+- DrCompiler attached Basic Darkness Energy to N's Zorua on the Bench.
+- DrCompiler shuffled their deck.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo evolved Bulbasaur to Ivysaur on the Bench.
+ÈricTwo attached Basic Grass Energy to Bulbasaur in the Active Spot.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 2 cards into their deck.
+- ÈricTwo drew 8 cards.
+ÈricTwo played Bug Catching Set.
+- ÈricTwo drew 2 cards.
+   • Ivysaur, Basic Grass Energy
+- ÈricTwo shuffled their deck.
+ÈricTwo played Poké Pad.
+- ÈricTwo drew Chikorita.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Fezandipiti ex to the Bench.
+ÈricTwo played Chikorita to the Bench.
+ÈricTwo evolved Bulbasaur to Ivysaur in the Active Spot.
+ÈricTwo played Bulbasaur to the Bench.
+ÈricTwo's Ivysaur used Razor Leaf on DrCompiler’s N's Darumaka for 60 damage.
+
+DrCompiler's Turn
+DrCompiler drew N's Zoroark ex.
+DrCompiler evolved N's Zorua to N's Zoroark ex on the Bench.
+DrCompiler's N's Zoroark ex used Trade.
+- DrCompiler discarded N's PP Up.
+- DrCompiler drew 2 cards.
+   • N's Darmanitan, Basic Darkness Energy
+DrCompiler evolved N's Darumaka to N's Darmanitan in the Active Spot.
+DrCompiler attached Basic Darkness Energy to N's Zoroark ex on the Bench.
+DrCompiler retreated N's Darmanitan to the Bench.
+DrCompiler's N's Zorua is now in the Active Spot.
+DrCompiler's N's Zorua used Scratch on ÈricTwo’s Ivysaur for 20 damage.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Forest of Vitality to the Stadium spot.
+- DrCompiler discarded N's Castle.
+ÈricTwo attached Basic Grass Energy to Ivysaur in the Active Spot.
+ÈricTwo evolved Ivysaur to Mega Venusaur ex in the Active Spot.
+ÈricTwo evolved Ivysaur to Mega Venusaur ex on the Bench.
+ÈricTwo played Team Rocket's Petrel.
+- ÈricTwo drew Judge.
+- ÈricTwo shuffled their deck.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Redeemable Ticket.
+DrCompiler played Redeemable Ticket.
+- DrCompiler shuffled their Prize cards.
+- DrCompiler put 6 cards on the bottom of their deck.
+- DrCompiler moved DrCompiler's 6 cards to the Prize cards.
+DrCompiler's N's Zoroark ex used Trade.
+- DrCompiler discarded N's PP Up.
+- DrCompiler drew 2 cards.
+   • Poké Pad, Night Stretcher
+DrCompiler played Poké Pad.
+- DrCompiler drew N's Zekrom.
+- DrCompiler shuffled their deck.
+DrCompiler played N's Zekrom to the Bench.
+DrCompiler's N's Zorua used Scratch on ÈricTwo’s Mega Venusaur ex for 20 damage.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Grass Energy to Mega Venusaur ex in the Active Spot.
+ÈricTwo played Judge.
+- ÈricTwo shuffled a card into their deck.
+- DrCompiler shuffled Night Stretcher into their deck.
+- ÈricTwo drew 4 cards.
+- DrCompiler drew 4 cards.
+   • Judge, Meowth ex, Hero's Cape, Buddy-Buddy Poffin
+ÈricTwo played Teal Mask Ogerpon ex to the Bench.
+ÈricTwo's Mega Venusaur ex used Jungle Dump on DrCompiler’s N's Zorua for 480 damage. DrCompiler's N's Zorua took 240 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 240 damage
+   • Weakness to Grass: 240 damage
+   • Total damage: 480 damage
+
+- ÈricTwo's Mega Venusaur ex healed 30 damage.
+DrCompiler's N's Zorua was Knocked Out!
+Basic Darkness Energy was discarded from DrCompiler's N's Zorua.
+ÈricTwo took a Prize card.
+A card was added to ÈricTwo's hand.
+DrCompiler's N's Zoroark ex is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Cyrano.
+DrCompiler played Meowth ex to the Bench.
+DrCompiler's Meowth ex used Last-Ditch Catch.
+- DrCompiler drew Boss's Orders.
+- DrCompiler shuffled their deck.
+DrCompiler played Boss's Orders.
+- ÈricTwo's Fezandipiti ex was switched with ÈricTwo's Mega Venusaur ex to become the Active Pokémon.
+ÈricTwo's Fezandipiti ex is now in the Active Spot.
+DrCompiler played Buddy-Buddy Poffin.
+- DrCompiler drew N's Zorua and played it to the Bench.
+- DrCompiler shuffled their deck.
+DrCompiler attached Hero's Cape to N's Zorua on the Bench.
+DrCompiler's N's Zoroark ex used Trade.
+- DrCompiler discarded Cyrano.
+- DrCompiler drew 2 cards.
+   • Basic Darkness Energy, Powerglass
+DrCompiler attached Powerglass to Meowth ex on the Bench.
+DrCompiler attached Basic Darkness Energy to N's Zorua on the Bench.
+DrCompiler's N's Zoroark ex used Night Joker on ÈricTwo’s Fezandipiti ex for 250 damage.
+- DrCompiler chose Rampaging Thunder
+ÈricTwo's Fezandipiti ex was Knocked Out!
+DrCompiler took 2 Prize cards.
+Basic Darkness Energy was added to DrCompiler's hand.
+Cyrano was added to DrCompiler's hand.
+ÈricTwo's Mega Venusaur ex is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Boss's Orders.
+- DrCompiler's Meowth ex was switched with DrCompiler's N's Zoroark ex to become the Active Pokémon.
+DrCompiler's Meowth ex is now in the Active Spot.
+ÈricTwo's Mega Venusaur ex used Jungle Dump on DrCompiler’s Meowth ex for 240 damage.
+- ÈricTwo's Mega Venusaur ex healed 30 damage.
+DrCompiler's Meowth ex was Knocked Out!
+Powerglass was discarded from DrCompiler's Meowth ex.
+ÈricTwo took 2 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+DrCompiler's N's Zoroark ex is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Buddy-Buddy Poffin.
+DrCompiler attached Basic Darkness Energy to N's Zorua on the Bench.
+DrCompiler played Judge.
+- DrCompiler shuffled 2 cards into their deck.
+   • Cyrano, Buddy-Buddy Poffin
+- ÈricTwo shuffled 6 cards into their deck.
+- DrCompiler drew 4 cards.
+   • Ultra Ball, Lillie's Determination, N's PP Up, Pecharunt ex
+- ÈricTwo drew 4 cards.
+DrCompiler played Pecharunt ex to the Bench.
+DrCompiler's N's Zoroark ex used Trade.
+- DrCompiler discarded Ultra Ball.
+- DrCompiler drew 2 cards.
+   • Fezandipiti ex, Energy Recycler
+DrCompiler played Energy Recycler.
+- DrCompiler shuffled Basic Darkness Energy into their deck.
+DrCompiler's N's Zoroark ex used Night Joker on ÈricTwo’s Mega Venusaur ex for 250 damage.
+- DrCompiler chose Rampaging Thunder
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Meowth ex to the Bench.
+ÈricTwo's Meowth ex used Last-Ditch Catch.
+- ÈricTwo drew Judge.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Bug Catching Set.
+- ÈricTwo drew 2 cards.
+   • Teal Mask Ogerpon ex, Basic Grass Energy
+- ÈricTwo shuffled their deck.
+ÈricTwo attached Basic Grass Energy to Chikorita on the Bench.
+ÈricTwo's Teal Mask Ogerpon ex used Teal Dance.
+- ÈricTwo attached Basic Grass Energy to Teal Mask Ogerpon ex on the Bench.
+- ÈricTwo drew a card.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 4 cards into their deck.
+- ÈricTwo drew 6 cards.
+ÈricTwo played Poké Pad.
+- ÈricTwo drew Bayleef.
+- ÈricTwo shuffled their deck.
+ÈricTwo evolved Chikorita to Bayleef on the Bench.
+ÈricTwo evolved Bulbasaur to Ivysaur on the Bench.
+ÈricTwo played Grand Tree to the Stadium spot.
+- ÈricTwo discarded Forest of Vitality.
+ÈricTwo's Mega Venusaur ex used Jungle Dump on DrCompiler’s N's Zoroark ex for 480 damage. DrCompiler's N's Zoroark ex took 240 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 240 damage
+   • Weakness to Grass: 240 damage
+   • Total damage: 480 damage
+
+- ÈricTwo's Mega Venusaur ex healed 30 damage.
+DrCompiler's N's Zoroark ex was Knocked Out!
+- 4 cards were discarded from DrCompiler's N's Zoroark ex.
+   • Basic Darkness Energy, Basic Darkness Energy, N's Zorua, Binding Mochi
+ÈricTwo took 2 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+DrCompiler's N's Zorua is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Buddy-Buddy Poffin.
+DrCompiler played Fezandipiti ex to the Bench.
+DrCompiler's Fezandipiti ex used Flip the Script.
+- DrCompiler drew 3 cards.
+   • Cyrano, N's Zoroark ex, Ultra Ball
+DrCompiler evolved N's Zorua to N's Zoroark ex in the Active Spot.
+DrCompiler played N's PP Up.
+- DrCompiler attached Basic Darkness Energy to N's Zorua on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 3 cards into their deck.
+   • Buddy-Buddy Poffin, Cyrano, Ultra Ball
+- DrCompiler drew 6 cards.
+   • Lillie's Determination, Buddy-Buddy Poffin, Night Stretcher, Poké Pad, Basic Darkness Energy, Basic Darkness Energy
+DrCompiler attached Basic Darkness Energy to N's Zoroark ex in the Active Spot.
+DrCompiler's N's Zoroark ex used Trade.
+- DrCompiler discarded Buddy-Buddy Poffin.
+- DrCompiler drew 2 cards.
+   • N's Darmanitan, Lillie's Determination
+DrCompiler's N's Zoroark ex used Night Joker on ÈricTwo’s Mega Venusaur ex for 250 damage.
+- DrCompiler chose Rampaging Thunder
+ÈricTwo's Mega Venusaur ex was Knocked Out!
+- 6 cards were discarded from ÈricTwo's Mega Venusaur ex.
+   • Basic Grass Energy, Basic Grass Energy, Basic Grass Energy, Basic Grass Energy, Ivysaur, Bulbasaur
+DrCompiler took 3 Prize cards.
+Air Balloon was added to DrCompiler's hand.
+Boss's Orders was added to DrCompiler's hand.
+Team Rocket's Petrel was added to DrCompiler's hand.
+ÈricTwo's Mega Venusaur ex is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Judge.
+- ÈricTwo shuffled 5 cards into their deck.
+- DrCompiler shuffled 9 cards into their deck.
+   • Lillie's Determination, Night Stretcher, Poké Pad, Basic Darkness Energy, N's Darmanitan, Lillie's Determination, Air Balloon, Boss's Orders, Team Rocket's Petrel
+- ÈricTwo drew 4 cards.
+- DrCompiler drew 4 cards.
+   • Cyrano, Night Stretcher, Basic Darkness Energy, Lillie's Determination
+ÈricTwo attached Basic Grass Energy to Mega Venusaur ex in the Active Spot.
+ÈricTwo's Mega Venusaur ex used Solar Transfer.
+- ÈricTwo attached Basic Grass Energy to Mega Venusaur ex in the Active Spot.
+- ÈricTwo attached Basic Grass Energy to Mega Venusaur ex in the Active Spot.
+ÈricTwo played Night Stretcher.
+- ÈricTwo moved ÈricTwo's Meganium to their hand.
+ÈricTwo evolved Bayleef to Meganium on the Bench.
+ÈricTwo's Mega Venusaur ex used Jungle Dump on DrCompiler’s N's Zoroark ex for 480 damage. DrCompiler's N's Zoroark ex took 240 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 240 damage
+   • Weakness to Grass: 240 damage
+   • Total damage: 480 damage
+
+DrCompiler's N's Zoroark ex was Knocked Out!
+- 5 cards were discarded from DrCompiler's N's Zoroark ex.
+   • Basic Darkness Energy, Basic Darkness Energy, Basic Darkness Energy, N's Zorua, Hero's Cape
+ÈricTwo took a Prize card.
+A card was added to ÈricTwo's hand.
+Opponent took all of their Prize cards. ÈricTwo wins.

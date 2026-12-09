@@ -1,0 +1,231 @@
+Setup
+DrCompiler chose tails for the opening coin flip.
+ÈricTwo won the coin toss.
+ÈricTwo decided to go first.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Latios, Scramble Switch, Basic Metal Energy, Mega Latias ex, Steven's Metagross ex, Basic Metal Energy, Prism Energy
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler played Mega Latias ex to the Active Spot.
+DrCompiler played Latios to the Bench.
+ÈricTwo played Charmander to the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Poké Pad.
+- ÈricTwo drew Charmeleon.
+- ÈricTwo shuffled their deck.
+ÈricTwo attached Basic Fire Energy to Charmander in the Active Spot.
+ÈricTwo attached Air Balloon to Charmander in the Active Spot.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Metal Energy.
+DrCompiler attached Prism Energy to Mega Latias ex in the Active Spot.
+DrCompiler's Mega Latias ex used Strafe on ÈricTwo’s Charmander for 40 damage.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo evolved Charmander to Charmeleon in the Active Spot.
+ÈricTwo attached Basic Fire Energy to Charmeleon in the Active Spot.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 3 cards into their deck.
+- ÈricTwo drew 8 cards.
+ÈricTwo played Battle Cage to the Stadium spot.
+ÈricTwo's Charmeleon used Steady Firebreathing on DrCompiler’s Mega Latias ex for 40 damage.
+
+DrCompiler's Turn
+DrCompiler drew Lillie's Determination.
+DrCompiler attached Basic Metal Energy to Mega Latias ex in the Active Spot.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 4 cards into their deck.
+   • Scramble Switch, Basic Metal Energy, Steven's Metagross ex, Basic Metal Energy
+- DrCompiler drew 8 cards.
+   • Ultra Ball, Prism Energy, Dawn, Ultra Ball, Steven's Beldum, Mew ex, Lillie's Determination, Poké Pad
+DrCompiler played Mew ex to the Bench.
+DrCompiler played Steven's Beldum to the Bench.
+DrCompiler played Poké Pad.
+- DrCompiler drew Steven's Beldum.
+- DrCompiler shuffled their deck.
+DrCompiler played Steven's Beldum to the Bench.
+DrCompiler's Mega Latias ex used Strafe on ÈricTwo’s Charmeleon for 40 damage.
+- DrCompiler's Mew ex was switched with DrCompiler's Mega Latias ex to become the Active Pokémon.
+DrCompiler's Mew ex is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Firebreather.
+- ÈricTwo drew 7 cards.
+   • Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy
+- ÈricTwo shuffled their deck.
+ÈricTwo attached Basic Fire Energy to Charmeleon in the Active Spot.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Battle Cage, Lana's Aid
+- ÈricTwo drew Mega Charizard Y ex.
+- ÈricTwo shuffled their deck.
+ÈricTwo evolved Charmeleon to Mega Charizard Y ex in the Active Spot.
+ÈricTwo's Mega Charizard Y ex used Explosion Y.
+- DrCompiler's Mega Latias ex took 280 damage.
+- 3 cards were discarded from ÈricTwo's Mega Charizard Y ex.
+   • Basic Fire Energy, Basic Fire Energy, Basic Fire Energy
+DrCompiler's Mega Latias ex was Knocked Out!
+- 2 cards were discarded from DrCompiler's Mega Latias ex.
+   • Prism Energy, Basic Metal Energy
+ÈricTwo took 3 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+
+DrCompiler's Turn
+DrCompiler drew Steven's Metagross ex.
+DrCompiler attached Prism Energy to Mew ex in the Active Spot.
+DrCompiler played Dawn.
+- DrCompiler drew 3 cards.
+   • Fezandipiti ex, Steven's Metang, Steven's Metagross ex
+- DrCompiler shuffled their deck.
+DrCompiler evolved Steven's Beldum to Steven's Metang on the Bench.
+DrCompiler played Fezandipiti ex to the Bench.
+DrCompiler's Fezandipiti ex used Flip the Script.
+- DrCompiler drew 3 cards.
+   • Ultra Ball, Lillie's Determination, Hydreigon ex
+DrCompiler played Ultra Ball.
+- DrCompiler discarded 2 cards.
+   • Lillie's Determination, Steven's Metagross ex
+- DrCompiler drew Deino.
+- DrCompiler shuffled their deck.
+DrCompiler played Deino to the Bench.
+DrCompiler's Mew ex used Stomp Off.
+- ÈricTwo discarded Charmander.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Charmander to the Bench.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Basic Fire Energy, Basic Fire Energy
+- ÈricTwo drew Mega Charizard X ex.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Dawn.
+- ÈricTwo drew 3 cards.
+   • Charmander, Charmeleon, Mega Charizard X ex
+- ÈricTwo shuffled their deck.
+ÈricTwo played Charmander to the Bench.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Zweilous.
+DrCompiler evolved Deino to Zweilous on the Bench.
+DrCompiler evolved Steven's Metang to Steven's Metagross ex on the Bench.
+DrCompiler's Steven's Metagross ex used X-Boot.
+- DrCompiler attached Basic Psychic Energy to Mew ex in the Active Spot.
+- DrCompiler attached Basic Metal Energy to Mew ex in the Active Spot.
+- DrCompiler shuffled their deck.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 3 cards into their deck.
+   • Ultra Ball, Ultra Ball, Hydreigon ex
+- DrCompiler drew 8 cards.
+   • Rare Candy, Meowth ex, Night Stretcher, Deino, Hydreigon ex, Hydreigon ex, Buddy-Buddy Poffin, Lillie's Determination
+DrCompiler's Mew ex used Metal Stomp on ÈricTwo’s Mega Charizard Y ex for 200 damage.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Rare Candy.
+- ÈricTwo evolved Charmander to Mega Charizard X ex on the Bench.
+ÈricTwo evolved Charmander to Charmeleon on the Bench.
+ÈricTwo played Precious Trolley.
+- ÈricTwo drew 3 cards and played them to the Bench.
+   • Oricorio ex, Fezandipiti ex, Meowth ex
+- ÈricTwo shuffled their deck.
+ÈricTwo's Oricorio ex used Excited Turbo.
+- ÈricTwo attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+- ÈricTwo attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+- ÈricTwo attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+- ÈricTwo attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+- ÈricTwo attached Basic Fire Energy to Charmeleon on the Bench.
+- ÈricTwo attached Basic Fire Energy to Charmeleon on the Bench.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 2 cards into their deck.
+- ÈricTwo drew 6 cards.
+ÈricTwo played Mega Signal.
+- ÈricTwo drew Mega Charizard X ex.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Energy Retrieval.
+- ÈricTwo moved ÈricTwo's 2 cards to their hand.
+   • Basic Fire Energy, Basic Fire Energy
+ÈricTwo attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Reshiram, Basic Fire Energy
+- ÈricTwo drew Mega Charizard X ex.
+- ÈricTwo shuffled their deck.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Genesect ex.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo retreated Mega Charizard Y ex to the Bench.
+ÈricTwo's Mega Charizard X ex is now in the Active Spot.
+ÈricTwo's Mega Charizard X ex used Inferno X on DrCompiler’s Mew ex for 180 damage.
+- Damage breakdown:
+   • 2 selected Energy: 180 damage
+
+- 2 cards were discarded from ÈricTwo's Mega Charizard X ex.
+   • Basic Fire Energy, Basic Fire Energy
+DrCompiler's Mew ex was Knocked Out!
+- 3 cards were discarded from DrCompiler's Mew ex.
+   • Prism Energy, Basic Psychic Energy, Basic Metal Energy
+ÈricTwo took 2 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+DrCompiler's Zweilous is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Boss's Orders.
+DrCompiler evolved Zweilous to Hydreigon ex in the Active Spot.
+DrCompiler's Steven's Metagross ex used X-Boot.
+- DrCompiler attached Basic Psychic Energy to Steven's Metagross ex on the Bench.
+- DrCompiler attached Basic Metal Energy to Steven's Metagross ex on the Bench.
+- DrCompiler shuffled their deck.
+DrCompiler played Meowth ex to the Bench.
+DrCompiler's Meowth ex used Last-Ditch Catch.
+- DrCompiler drew Boss's Orders.
+- DrCompiler shuffled their deck.
+DrCompiler played Night Stretcher.
+- DrCompiler moved DrCompiler's Basic Psychic Energy to their hand.
+DrCompiler attached Basic Psychic Energy to Hydreigon ex in the Active Spot.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 7 cards into their deck.
+   • Rare Candy, Deino, Hydreigon ex, Buddy-Buddy Poffin, Genesect ex, Boss's Orders, Boss's Orders
+- DrCompiler drew 8 cards.
+   • Boss's Orders, Genesect ex, Team Rocket's Petrel, Ultra Ball, Buddy-Buddy Poffin, Scramble Switch, Ultra Ball, Rare Candy
+DrCompiler played Scramble Switch.
+- DrCompiler's Steven's Metagross ex was switched with DrCompiler's Hydreigon ex to become the Active Pokémon.
+- DrCompiler attached Basic Psychic Energy to Steven's Metagross ex in the Active Spot.
+DrCompiler's Steven's Metagross ex is now in the Active Spot.
+DrCompiler's Fezandipiti ex used Flip the Script.
+- DrCompiler drew 3 cards.
+   • Dawn, Deino, Mew ex
+DrCompiler's Steven's Metagross ex used Metal Stomp on ÈricTwo’s Mega Charizard X ex for 200 damage.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Poké Pad.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Mega Charizard X ex used Inferno X on DrCompiler’s Steven's Metagross ex for 540 damage. DrCompiler's Steven's Metagross ex took 270 more damage because of Fire Weakness.
+- Damage breakdown:
+   • 3 selected Energy: 270 damage
+   • Weakness to Fire: 270 damage
+
+- 3 cards were discarded from ÈricTwo's Mega Charizard X ex.
+   • Basic Fire Energy, Basic Fire Energy, Basic Fire Energy
+DrCompiler's Steven's Metagross ex was Knocked Out!
+- 5 cards were discarded from DrCompiler's Steven's Metagross ex.
+   • Basic Psychic Energy, Basic Metal Energy, Basic Psychic Energy, Steven's Metang, Steven's Beldum
+ÈricTwo took a Prize card.
+A card was added to ÈricTwo's hand.
+Opponent took all of their Prize cards. ÈricTwo wins.

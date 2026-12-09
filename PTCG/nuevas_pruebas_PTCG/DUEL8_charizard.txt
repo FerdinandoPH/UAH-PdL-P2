@@ -1,0 +1,323 @@
+Setup
+DrCompiler chose tails for the opening coin flip.
+ÈricTwo won the coin toss.
+ÈricTwo decided to go first.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Charmander, Meowth ex, Rare Candy, Mega Charizard X ex, Lana's Aid, Battle Cage, Air Balloon
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+ÈricTwo took a mulligan.
+- Cards revealed from Mulligan 1
+   • Hariyama, Ultra Ball, Mega Lucario ex, Basic Fighting Energy, Poké Pad, Premium Power Pro, Basic Fighting Energy
+DrCompiler drew 1 more card because ÈricTwo took at least 1 mulligan.
+- DrCompiler drew Air Balloon.
+DrCompiler played Charmander to the Active Spot.
+DrCompiler played Meowth ex to the Bench.
+ÈricTwo played Makuhita to the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Fezandipiti ex to the Bench.
+ÈricTwo played Meowth ex to the Bench.
+ÈricTwo's Meowth ex used Last-Ditch Catch.
+- ÈricTwo drew Tarragon.
+- ÈricTwo shuffled their deck.
+ÈricTwo attached Basic Fighting Energy to Makuhita in the Active Spot.
+ÈricTwo played Premium Power Pro.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Tarragon, Premium Power Pro
+- ÈricTwo drew Riolu.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Riolu to the Bench.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Poké Pad.
+DrCompiler played Poké Pad.
+- DrCompiler drew Charmander.
+- DrCompiler shuffled their deck.
+DrCompiler played Charmander to the Bench.
+DrCompiler retreated Charmander to the Bench.
+DrCompiler's Meowth ex is now in the Active Spot.
+DrCompiler played Battle Cage to the Stadium spot.
+DrCompiler attached Air Balloon to Meowth ex in the Active Spot.
+DrCompiler attached Air Balloon to Charmander on the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo evolved Riolu to Mega Lucario ex on the Bench.
+ÈricTwo played Salvatore.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Makuhita used Corkscrew Punch on DrCompiler’s Meowth ex for 20 damage. DrCompiler's Meowth ex took 10 more damage because of Fighting Weakness.
+- Damage breakdown:
+   • Base damage: 10 damage
+   • Weakness to Fighting: 10 damage
+   • Total damage: 20 damage
+
+
+DrCompiler's Turn
+DrCompiler drew Lillie's Determination.
+DrCompiler played Rare Candy.
+- DrCompiler evolved Charmander to Mega Charizard X ex on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled Lana's Aid into their deck.
+- DrCompiler drew 8 cards.
+   • Mega Signal, Basic Fire Energy, Mega Charizard X ex, Battle Cage, Fezandipiti ex, Poké Pad, Charmeleon, Lana's Aid
+DrCompiler played Fezandipiti ex to the Bench.
+DrCompiler evolved Charmander to Charmeleon on the Bench.
+DrCompiler attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+DrCompiler played Mega Signal.
+- DrCompiler drew Mega Charizard Y ex.
+- DrCompiler shuffled their deck.
+DrCompiler played Poké Pad.
+- DrCompiler drew Charmander.
+- DrCompiler shuffled their deck.
+DrCompiler played Charmander to the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Fighting Energy to Makuhita in the Active Spot.
+ÈricTwo's Makuhita used Confront on DrCompiler’s Meowth ex for 60 damage. DrCompiler's Meowth ex took 30 more damage because of Fighting Weakness.
+- Damage breakdown:
+   • Base damage: 30 damage
+   • Weakness to Fighting: 30 damage
+   • Total damage: 60 damage
+
+
+DrCompiler's Turn
+DrCompiler drew Rare Candy.
+DrCompiler evolved Charmeleon to Mega Charizard Y ex on the Bench.
+DrCompiler played Rare Candy.
+- DrCompiler evolved Charmander to Mega Charizard X ex on the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Gravity Mountain to the Stadium spot.
+- DrCompiler discarded Battle Cage.
+ÈricTwo's Makuhita used Confront on DrCompiler’s Meowth ex for 60 damage. DrCompiler's Meowth ex took 30 more damage because of Fighting Weakness.
+- Damage breakdown:
+   • Base damage: 30 damage
+   • Weakness to Fighting: 30 damage
+   • Total damage: 60 damage
+
+
+DrCompiler's Turn
+DrCompiler drew Charmeleon.
+DrCompiler played Battle Cage to the Stadium spot.
+- ÈricTwo discarded Gravity Mountain.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Team Rocket's Petrel.
+- ÈricTwo drew Lillie's Determination.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Makuhita used Confront on DrCompiler’s Meowth ex for 60 damage. DrCompiler's Meowth ex took 30 more damage because of Fighting Weakness.
+- Damage breakdown:
+   • Base damage: 30 damage
+   • Weakness to Fighting: 30 damage
+   • Total damage: 60 damage
+
+DrCompiler's Meowth ex was Knocked Out!
+Air Balloon was discarded from DrCompiler's Meowth ex.
+ÈricTwo took 2 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+DrCompiler's Mega Charizard X ex is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Energy Retrieval.
+DrCompiler's Fezandipiti ex used Flip the Script.
+- DrCompiler drew 3 cards.
+   • Basic Fire Energy, Lillie's Determination, Basic Fire Energy
+DrCompiler attached Basic Fire Energy to Mega Charizard Y ex on the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Fighting Energy to Mega Lucario ex on the Bench.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 2 cards into their deck.
+- ÈricTwo drew 6 cards.
+ÈricTwo evolved Makuhita to Hariyama in the Active Spot.
+ÈricTwo's Hariyama used Heave-Ho Catcher.
+- DrCompiler's Fezandipiti ex was switched with DrCompiler's Mega Charizard X ex to become the Active Pokémon.
+DrCompiler's Fezandipiti ex is now in the Active Spot.
+ÈricTwo played Riolu to the Bench.
+ÈricTwo played Solrock to the Bench.
+ÈricTwo attached Maximum Belt to Mega Lucario ex on the Bench.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Rare Candy.
+DrCompiler attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 4 cards into their deck.
+   • Lana's Aid, Charmeleon, Energy Retrieval, Rare Candy
+- DrCompiler drew 8 cards.
+   • Firebreather, Boss's Orders, Reshiram, Oricorio ex, Ultra Ball, Night Stretcher, Ultra Ball, Basic Fire Energy
+DrCompiler played Oricorio ex to the Bench.
+DrCompiler's Oricorio ex used Excited Turbo.
+- DrCompiler attached Basic Fire Energy to Mega Charizard Y ex on the Bench.
+DrCompiler played Reshiram to the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Fighting Energy to Hariyama in the Active Spot.
+ÈricTwo's Hariyama used Wild Press on DrCompiler’s Fezandipiti ex for 420 damage. DrCompiler's Fezandipiti ex took 210 more damage because of Fighting Weakness.
+- Damage breakdown:
+   • Base damage: 210 damage
+   • Weakness to Fighting: 210 damage
+   • Total damage: 420 damage
+
+- ÈricTwo's Hariyama took 70 damage.
+DrCompiler's Fezandipiti ex was Knocked Out!
+ÈricTwo took 2 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+DrCompiler's Mega Charizard Y ex is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Rare Candy.
+DrCompiler played Firebreather.
+- DrCompiler drew 5 cards.
+   • Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy
+- DrCompiler shuffled their deck.
+DrCompiler attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+DrCompiler's Oricorio ex used Excited Turbo.
+- DrCompiler attached Basic Fire Energy to Oricorio ex on the Bench.
+- DrCompiler attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+- DrCompiler attached Basic Fire Energy to Reshiram on the Bench.
+- DrCompiler attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+DrCompiler retreated Mega Charizard Y ex to the Bench.
+- Basic Fire Energy was discarded from DrCompiler's Mega Charizard Y ex.
+DrCompiler's Mega Charizard X ex is now in the Active Spot.
+DrCompiler played Night Stretcher.
+- DrCompiler moved DrCompiler's Basic Fire Energy to their hand.
+DrCompiler's Oricorio ex used Excited Turbo.
+- DrCompiler attached Basic Fire Energy to Mega Charizard Y ex on the Bench.
+DrCompiler's Mega Charizard X ex used Inferno X on ÈricTwo’s Hariyama for 360 damage.
+- Damage breakdown:
+   • 4 selected Energy: 360 damage
+
+- 3 cards were discarded from DrCompiler's Mega Charizard X ex.
+   • Basic Fire Energy, Basic Fire Energy, Basic Fire Energy
+- Basic Fire Energy was discarded from DrCompiler's Reshiram.
+ÈricTwo's Hariyama was Knocked Out!
+- 4 cards were discarded from ÈricTwo's Hariyama.
+   • Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy, Makuhita
+DrCompiler took a Prize card.
+Basic Fire Energy was added to DrCompiler's hand.
+ÈricTwo's Mega Lucario ex is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Lunatone to the Bench.
+ÈricTwo attached Basic Fighting Energy to Mega Lucario ex in the Active Spot.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 2 cards into their deck.
+- ÈricTwo drew 6 cards.
+ÈricTwo evolved Riolu to Mega Lucario ex on the Bench.
+ÈricTwo played Fighting Gong.
+- ÈricTwo drew Makuhita.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Fezandipiti ex used Flip the Script.
+- ÈricTwo drew 3 cards.
+ÈricTwo played Premium Power Pro.
+ÈricTwo's Mega Lucario ex used Mega Brave on DrCompiler’s Mega Charizard X ex for 350 damage.
+- Damage breakdown:
+   • Base damage: 270 damage
+   • (Pokémon Tool) Maximum Belt: 50 damage
+   • (Item) Premium Power Pro: 30 damage
+   • Total damage: 350 damage
+
+
+DrCompiler's Turn
+DrCompiler drew Energy Retrieval.
+DrCompiler played Energy Retrieval.
+- DrCompiler moved DrCompiler's 2 cards to their hand.
+   • Basic Fire Energy, Basic Fire Energy
+DrCompiler's Oricorio ex used Excited Turbo.
+- DrCompiler attached Basic Fire Energy to Oricorio ex on the Bench.
+- DrCompiler attached Basic Fire Energy to Oricorio ex on the Bench.
+- DrCompiler attached Basic Fire Energy to Mega Charizard Y ex on the Bench.
+DrCompiler retreated Mega Charizard X ex to the Bench.
+DrCompiler's Mega Charizard X ex is now in the Active Spot.
+DrCompiler's Mega Charizard X ex used Inferno X on ÈricTwo’s Mega Lucario ex for 450 damage.
+- Damage breakdown:
+   • 5 selected Energy: 450 damage
+
+- 3 cards were discarded from DrCompiler's Oricorio ex.
+   • Basic Fire Energy, Basic Fire Energy, Basic Fire Energy
+- 2 cards were discarded from DrCompiler's Mega Charizard X ex.
+   • Basic Fire Energy, Basic Fire Energy
+ÈricTwo's Mega Lucario ex was Knocked Out!
+- 4 cards were discarded from ÈricTwo's Mega Lucario ex.
+   • Basic Fighting Energy, Basic Fighting Energy, Riolu, Maximum Belt
+DrCompiler took 3 Prize cards.
+Night Stretcher was added to DrCompiler's hand.
+Lillie's Determination was added to DrCompiler's hand.
+Team Rocket's Petrel was added to DrCompiler's hand.
+ÈricTwo's Solrock is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Night Stretcher.
+- ÈricTwo moved ÈricTwo's Mega Lucario ex to their hand.
+ÈricTwo played Riolu to the Bench.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 6 cards into their deck.
+- ÈricTwo drew 6 cards.
+ÈricTwo's Fezandipiti ex used Flip the Script.
+- ÈricTwo drew 3 cards.
+ÈricTwo played Fighting Gong.
+- ÈricTwo drew Basic Fighting Energy.
+- ÈricTwo shuffled their deck.
+ÈricTwo attached Basic Fighting Energy to Solrock in the Active Spot.
+ÈricTwo attached Air Balloon to Solrock in the Active Spot.
+ÈricTwo played Poké Pad.
+- ÈricTwo drew Hariyama.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Solrock used Cosmic Beam on DrCompiler’s Mega Charizard X ex for 70 damage.
+
+DrCompiler's Turn
+DrCompiler drew Mega Charizard X ex.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 7 cards into their deck.
+   • Boss's Orders, Ultra Ball, Ultra Ball, Rare Candy, Night Stretcher, Team Rocket's Petrel, Mega Charizard X ex
+- DrCompiler drew 6 cards.
+   • Energy Retrieval, Lillie's Determination, Night Stretcher, Boss's Orders, Precious Trolley, Boss's Orders
+DrCompiler played Energy Retrieval.
+- DrCompiler moved DrCompiler's 2 cards to their hand.
+   • Basic Fire Energy, Basic Fire Energy
+DrCompiler's Oricorio ex used Excited Turbo.
+- DrCompiler attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+- DrCompiler attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+DrCompiler played Precious Trolley.
+- DrCompiler drew Oricorio ex and played it to the Bench.
+- DrCompiler shuffled their deck.
+DrCompiler played Night Stretcher.
+- DrCompiler moved DrCompiler's Basic Fire Energy to their hand.
+DrCompiler's Oricorio ex used Excited Turbo.
+- DrCompiler attached Basic Fire Energy to Reshiram on the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Boss's Orders.
+- DrCompiler's Mega Charizard X ex was switched with DrCompiler's Mega Charizard X ex to become the Active Pokémon.
+DrCompiler's Mega Charizard X ex is now in the Active Spot.
+ÈricTwo's Solrock used Cosmic Beam on DrCompiler’s Mega Charizard X ex for 70 damage.
+DrCompiler's Mega Charizard X ex was Knocked Out!
+- 4 cards were discarded from DrCompiler's Mega Charizard X ex.
+   • Basic Fire Energy, Basic Fire Energy, Charmander, Air Balloon
+ÈricTwo took 2 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+Opponent took all of their Prize cards. ÈricTwo wins.

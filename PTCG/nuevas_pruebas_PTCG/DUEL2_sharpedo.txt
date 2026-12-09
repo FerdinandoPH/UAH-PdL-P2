@@ -1,0 +1,318 @@
+Setup
+DrCompiler chose tails for the opening coin flip.
+ÈricTwo won the coin toss.
+ÈricTwo decided to go first.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Basic Darkness Energy, Basic Darkness Energy, Binding Mochi, Academy at Night, Toxtricity, Buddy-Buddy Poffin, Boss's Orders
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler took 2 mulligans.
+- Cards revealed from Mulligan 1
+   • Basic Darkness Energy, Basic Darkness Energy, Binding Mochi, Academy at Night, Toxtricity, Buddy-Buddy Poffin, Boss's Orders
+- Cards revealed from Mulligan 2
+   • Janine's Secret Art, Mega Sharpedo ex, Basic Darkness Energy, Team Rocket's Petrel, Ultra Ball, Academy at Night, Ultra Ball
+ÈricTwo took a mulligan.
+- Cards revealed from Mulligan 1
+   • Lillie's Determination, Judge, Steven's Metagross ex, Basic Psychic Energy, Team Rocket's Petrel, Basic Psychic Energy, Night Stretcher
+ÈricTwo drew 1 more card because DrCompiler took at least 1 mulligan.
+- ÈricTwo drew a card.
+DrCompiler played Toxel to the Active Spot.
+DrCompiler played Fezandipiti ex to the Bench.
+ÈricTwo played Meowth ex to the Active Spot.
+ÈricTwo played Mega Mawile ex to the Bench.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Switch.
+- ÈricTwo's Mega Mawile ex was switched with ÈricTwo's Meowth ex to become the Active Pokémon.
+ÈricTwo's Mega Mawile ex is now in the Active Spot.
+ÈricTwo attached Basic Metal Energy to Mega Mawile ex in the Active Spot.
+ÈricTwo played Full Metal Lab to the Stadium spot.
+ÈricTwo played Buddy-Buddy Poffin.
+- ÈricTwo drew 2 cards and played them to the Bench.
+   • Steven's Beldum, Steven's Beldum
+- ÈricTwo shuffled their deck.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Munkidori.
+DrCompiler played Munkidori to the Bench.
+DrCompiler played Judge.
+- DrCompiler shuffled 4 cards into their deck.
+   • Judge, Boss's Orders, Binding Mochi, Mega Sharpedo ex
+- ÈricTwo shuffled 3 cards into their deck.
+- DrCompiler drew 4 cards.
+   • Basic Darkness Energy, Buddy-Buddy Poffin, Basic Darkness Energy, Carvanha
+- ÈricTwo drew 4 cards.
+DrCompiler attached Basic Darkness Energy to Toxel in the Active Spot.
+DrCompiler played Buddy-Buddy Poffin.
+- DrCompiler drew 2 cards and played them to the Bench.
+   • Carvanha, Toxel
+- DrCompiler shuffled their deck.
+DrCompiler's Toxel used Call for Family.
+- DrCompiler drew Pecharunt ex and played it to the Bench.
+- DrCompiler shuffled their deck.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Metal Energy to Mega Mawile ex in the Active Spot.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 3 cards into their deck.
+- ÈricTwo drew 8 cards.
+ÈricTwo played Mega Skarmory ex to the Bench.
+ÈricTwo played Switch.
+- ÈricTwo's Mega Skarmory ex was switched with ÈricTwo's Mega Mawile ex to become the Active Pokémon.
+ÈricTwo's Mega Skarmory ex is now in the Active Spot.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Darkness Energy.
+DrCompiler attached Basic Darkness Energy to Munkidori on the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Psychic Energy to Mega Skarmory ex in the Active Spot.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 5 cards into their deck.
+- ÈricTwo drew 8 cards.
+ÈricTwo played Poké Pad.
+- ÈricTwo drew Steven's Metang.
+- ÈricTwo shuffled their deck.
+ÈricTwo evolved Steven's Beldum to Steven's Metang on the Bench.
+ÈricTwo played Steven's Beldum to the Bench.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Toxtricity.
+DrCompiler evolved Toxel to Toxtricity on the Bench.
+DrCompiler attached Basic Darkness Energy to Pecharunt ex on the Bench.
+DrCompiler's Toxtricity used Sinister Surge.
+- DrCompiler attached Basic Darkness Energy to Pecharunt ex on the Bench.
+- DrCompiler shuffled their deck.
+- DrCompiler put 2 damage counters on DrCompiler's Pecharunt ex.
+DrCompiler's Munkidori used Adrena-Brain.
+- DrCompiler moved 2 damage counters from DrCompiler's Pecharunt ex to DrCompiler's Steven's Beldum.
+DrCompiler's Pecharunt ex used Subjugating Chains.
+- DrCompiler's Carvanha was switched with DrCompiler's Toxel to become the Active Pokémon.
+- DrCompiler's Carvanha is now Poisoned.
+DrCompiler's Carvanha is now in the Active Spot.
+DrCompiler ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on DrCompiler's Carvanha for the Special Condition Poisoned.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo evolved Steven's Metang to Steven's Metagross ex on the Bench.
+ÈricTwo played Judge.
+- ÈricTwo shuffled 5 cards into their deck.
+- DrCompiler shuffled Carvanha into their deck.
+- ÈricTwo drew 4 cards.
+- DrCompiler drew 4 cards.
+   • Munkidori, Lillie's Determination, Legacy Energy, Basic Darkness Energy
+ÈricTwo attached Basic Psychic Energy to Steven's Metagross ex on the Bench.
+ÈricTwo's Steven's Metagross ex used X-Boot.
+- ÈricTwo attached Basic Psychic Energy to Steven's Metagross ex on the Bench.
+- ÈricTwo attached Basic Metal Energy to Steven's Metagross ex on the Bench.
+- ÈricTwo shuffled their deck.
+ÈricTwo ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on DrCompiler's Carvanha for the Special Condition Poisoned.
+
+DrCompiler's Turn
+DrCompiler drew Lillie's Determination.
+DrCompiler attached Legacy Energy to Fezandipiti ex on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 3 cards into their deck.
+   • Munkidori, Lillie's Determination, Basic Darkness Energy
+- DrCompiler drew 8 cards.
+   • Academy at Night, Air Balloon, Mega Sharpedo ex, Air Balloon, Buddy-Buddy Poffin, Toxel, Basic Darkness Energy, Energy Recycler
+DrCompiler played Academy at Night to the Stadium spot.
+- ÈricTwo discarded Full Metal Lab.
+DrCompiler evolved Carvanha to Mega Sharpedo ex in the Active Spot.
+- DrCompiler's Mega Sharpedo ex is no longer Poisoned.
+DrCompiler attached Air Balloon to Toxtricity on the Bench.
+DrCompiler attached Air Balloon to Fezandipiti ex on the Bench.
+DrCompiler's Toxtricity used Sinister Surge.
+- DrCompiler attached Basic Darkness Energy to Fezandipiti ex on the Bench.
+- DrCompiler shuffled their deck.
+- DrCompiler put 2 damage counters on DrCompiler's Fezandipiti ex.
+DrCompiler played Academy at Night.
+- DrCompiler put Toxel on top of their deck.
+DrCompiler's Pecharunt ex used Subjugating Chains.
+- DrCompiler's Toxel was switched with DrCompiler's Mega Sharpedo ex to become the Active Pokémon.
+- DrCompiler's Toxel is now Poisoned.
+DrCompiler's Toxel is now in the Active Spot.
+DrCompiler's Munkidori used Adrena-Brain.
+- DrCompiler moved 2 damage counters from DrCompiler's Mega Sharpedo ex to DrCompiler's Steven's Beldum.
+
+Pokémon Checkup
+1 damage counter was placed on DrCompiler's Toxel for the Special Condition Poisoned.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Metal Energy to Mega Skarmory ex in the Active Spot.
+ÈricTwo ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on DrCompiler's Toxel for the Special Condition Poisoned.
+
+DrCompiler's Turn
+DrCompiler drew Toxel.
+DrCompiler attached Basic Darkness Energy to Fezandipiti ex on the Bench.
+DrCompiler's Toxtricity used Sinister Surge.
+- DrCompiler attached Basic Darkness Energy to Mega Sharpedo ex on the Bench.
+- DrCompiler shuffled their deck.
+- DrCompiler put 2 damage counters on DrCompiler's Mega Sharpedo ex.
+DrCompiler's Munkidori used Adrena-Brain.
+- DrCompiler moved 2 damage counters from DrCompiler's Mega Sharpedo ex to DrCompiler's Steven's Beldum.
+DrCompiler ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on DrCompiler's Toxel for the Special Condition Poisoned.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo retreated Mega Skarmory ex to the Bench.
+ÈricTwo's Steven's Metagross ex is now in the Active Spot.
+ÈricTwo's Steven's Metagross ex used X-Boot.
+- ÈricTwo attached Basic Psychic Energy to Steven's Beldum on the Bench.
+- ÈricTwo attached Basic Metal Energy to Mega Skarmory ex on the Bench.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Steven's Metagross ex used Metal Stomp on DrCompiler’s Toxel for 200 damage.
+DrCompiler's Toxel was Knocked Out!
+Basic Darkness Energy was discarded from DrCompiler's Toxel.
+ÈricTwo took a Prize card.
+A card was added to ÈricTwo's hand.
+DrCompiler's Fezandipiti ex is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Night Stretcher.
+DrCompiler's Fezandipiti ex used Flip the Script.
+- DrCompiler drew 3 cards.
+   • Basic Darkness Energy, Toxtricity, Boss's Orders
+DrCompiler played Boss's Orders.
+- ÈricTwo's Meowth ex was switched with ÈricTwo's Steven's Metagross ex to become the Active Pokémon.
+ÈricTwo's Meowth ex is now in the Active Spot.
+DrCompiler attached Basic Darkness Energy to Mega Sharpedo ex on the Bench.
+DrCompiler played Toxel to the Bench.
+DrCompiler's Toxtricity used Sinister Surge.
+- DrCompiler attached Basic Darkness Energy to Toxtricity on the Bench.
+- DrCompiler shuffled their deck.
+- DrCompiler put 2 damage counters on DrCompiler's Toxtricity.
+DrCompiler's Pecharunt ex used Subjugating Chains.
+- DrCompiler's Mega Sharpedo ex was switched with DrCompiler's Fezandipiti ex to become the Active Pokémon.
+- DrCompiler's Mega Sharpedo ex is now Poisoned.
+DrCompiler's Mega Sharpedo ex is now in the Active Spot.
+DrCompiler's Munkidori used Adrena-Brain.
+- DrCompiler moved 2 damage counters from DrCompiler's Fezandipiti ex to DrCompiler's Steven's Beldum.
+ÈricTwo's Steven's Beldum was Knocked Out!
+DrCompiler took a Prize card.
+Basic Darkness Energy was added to DrCompiler's hand.
+DrCompiler played Night Stretcher.
+- DrCompiler moved DrCompiler's Basic Darkness Energy to their hand.
+DrCompiler's Mega Sharpedo ex used Hungry Jaws on ÈricTwo’s Meowth ex for 120 damage.
+
+Pokémon Checkup
+1 damage counter was placed on DrCompiler's Mega Sharpedo ex for the Special Condition Poisoned.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Unfair Stamp.
+- ÈricTwo shuffled 5 cards into their deck.
+- DrCompiler shuffled 5 cards into their deck.
+   • Buddy-Buddy Poffin, Energy Recycler, Toxtricity, Basic Darkness Energy, Basic Darkness Energy
+- ÈricTwo drew 5 cards.
+- DrCompiler drew 2 cards.
+   • Boss's Orders, Poké Pad
+ÈricTwo played Frillish to the Bench.
+ÈricTwo evolved Steven's Beldum to Steven's Metang on the Bench.
+ÈricTwo played Dawn.
+- ÈricTwo drew 3 cards.
+   • Genesect ex, Jellicent ex, Steven's Metagross ex
+- ÈricTwo shuffled their deck.
+ÈricTwo ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on DrCompiler's Mega Sharpedo ex for the Special Condition Poisoned.
+
+DrCompiler's Turn
+DrCompiler drew Lillie's Determination.
+DrCompiler played Boss's Orders.
+- ÈricTwo's Mega Mawile ex was switched with ÈricTwo's Meowth ex to become the Active Pokémon.
+ÈricTwo's Mega Mawile ex is now in the Active Spot.
+DrCompiler's Toxtricity used Sinister Surge.
+- DrCompiler attached Basic Darkness Energy to Toxel on the Bench.
+- DrCompiler shuffled their deck.
+- DrCompiler put 2 damage counters on DrCompiler's Toxel.
+DrCompiler's Munkidori used Adrena-Brain.
+- DrCompiler moved 2 damage counters from DrCompiler's Toxtricity to DrCompiler's Meowth ex.
+DrCompiler played Poké Pad.
+- DrCompiler drew Seviper.
+- DrCompiler shuffled their deck.
+DrCompiler's Mega Sharpedo ex used Hungry Jaws on ÈricTwo’s Mega Mawile ex for 270 damage.
+- Damage breakdown:
+   • Base damage: 120 damage
+   • 2 damage counters: 150 damage
+   • Total damage: 270 damage
+
+ÈricTwo's Mega Mawile ex was Knocked Out!
+- 2 cards were discarded from ÈricTwo's Mega Mawile ex.
+   • Basic Metal Energy, Basic Metal Energy
+DrCompiler took 3 Prize cards.
+Binding Mochi was added to DrCompiler's hand.
+Ultra Ball was added to DrCompiler's hand.
+Toxtricity was added to DrCompiler's hand.
+ÈricTwo's Steven's Metagross ex is now in the Active Spot.
+
+Pokémon Checkup
+1 damage counter was placed on DrCompiler's Mega Sharpedo ex for the Special Condition Poisoned.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Genesect ex to the Bench.
+ÈricTwo evolved Frillish to Jellicent ex on the Bench.
+ÈricTwo evolved Steven's Metang to Steven's Metagross ex on the Bench.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 2 cards into their deck.
+- ÈricTwo drew 6 cards.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Lillie's Determination, Basic Psychic Energy
+- ÈricTwo drew Fezandipiti ex.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Steven's Metagross ex used X-Boot.
+- ÈricTwo attached Basic Metal Energy to Jellicent ex on the Bench.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Steven's Metagross ex used Metal Stomp on DrCompiler’s Mega Sharpedo ex for 200 damage.
+
+Pokémon Checkup
+1 damage counter was placed on DrCompiler's Mega Sharpedo ex for the Special Condition Poisoned.
+
+DrCompiler's Turn
+DrCompiler drew Munkidori.
+DrCompiler evolved Toxel to Toxtricity on the Bench.
+DrCompiler attached Binding Mochi to Mega Sharpedo ex in the Active Spot.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 3 cards into their deck.
+   • Seviper, Ultra Ball, Munkidori
+- DrCompiler drew 6 cards.
+   • Academy at Night, Carvanha, Munkidori, Team Rocket's Petrel, Ultra Ball, Basic Darkness Energy
+DrCompiler attached Basic Darkness Energy to Toxtricity on the Bench.
+DrCompiler's Toxtricity used Sinister Surge.
+- DrCompiler shuffled their deck.
+DrCompiler played Ultra Ball.
+- DrCompiler discarded 2 cards.
+   • Munkidori, Carvanha
+- DrCompiler drew Mega Sharpedo ex.
+- DrCompiler shuffled their deck.
+DrCompiler's Munkidori used Adrena-Brain.
+- DrCompiler moved 3 damage counters from DrCompiler's Mega Sharpedo ex to DrCompiler's Meowth ex.
+ÈricTwo's Meowth ex was Knocked Out!
+DrCompiler took 2 Prize cards.
+Lillie's Determination was added to DrCompiler's hand.
+Meowth ex was added to DrCompiler's hand.
+All Prize cards taken. DrCompiler wins.

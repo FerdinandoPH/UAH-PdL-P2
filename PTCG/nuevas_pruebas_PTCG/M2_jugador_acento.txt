@@ -1,0 +1,223 @@
+Setup
+ÈricTwo chose heads for the opening coin flip.
+ÈricTwo won the coin toss.
+ÈricTwo decided to go first.
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Basic Fighting Energy, Makuhita, Basic Fighting Energy, Okidogi, Lillie's Determination, Mega Lucario ex, Boss's Orders
+ÈricTwo played Makuhita to the Active Spot.
+ÈricTwo played Solrock to the Bench.
+DrCompiler played Makuhita to the Active Spot.
+DrCompiler played Okidogi to the Bench.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Fighting Gong.
+- ÈricTwo drew Riolu.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Riolu to the Bench.
+ÈricTwo attached Rocky Fighting Energy to Riolu on the Bench.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Makuhita.
+DrCompiler played Makuhita to the Bench.
+DrCompiler attached Basic Fighting Energy to Okidogi on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 3 cards into their deck.
+   • Basic Fighting Energy, Mega Lucario ex, Boss's Orders
+- DrCompiler drew 8 cards.
+   • Basic Fighting Energy, Basic Fighting Energy, Lillie's Determination, Poké Pad, Fighting Gong, Lunatone, Mega Lucario ex, Lillie's Determination
+DrCompiler played Lunatone to the Bench.
+DrCompiler played Fighting Gong.
+- DrCompiler drew Riolu.
+- DrCompiler shuffled their deck.
+DrCompiler played Riolu to the Bench.
+DrCompiler played Poké Pad.
+- DrCompiler drew Hariyama.
+- DrCompiler shuffled their deck.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Riolu to the Bench.
+ÈricTwo played Meowth ex to the Bench.
+ÈricTwo's Meowth ex used Last-Ditch Catch.
+- ÈricTwo drew Lillie's Determination.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 3 cards into their deck.
+- ÈricTwo drew 8 cards.
+ÈricTwo played Solrock to the Bench.
+ÈricTwo evolved Riolu to Mega Lucario ex on the Bench.
+ÈricTwo played Switch.
+- ÈricTwo's Mega Lucario ex was switched with ÈricTwo's Makuhita to become the Active Pokémon.
+ÈricTwo's Mega Lucario ex is now in the Active Spot.
+ÈricTwo attached Basic Fighting Energy to Mega Lucario ex in the Active Spot.
+ÈricTwo's Mega Lucario ex used Aura Jab on DrCompiler’s Makuhita for 130 damage.
+DrCompiler's Makuhita was Knocked Out!
+ÈricTwo took a Prize card.
+A card was added to ÈricTwo's hand.
+DrCompiler's Riolu is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Night Stretcher.
+DrCompiler attached Basic Fighting Energy to Riolu in the Active Spot.
+DrCompiler evolved Riolu to Mega Lucario ex in the Active Spot.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 4 cards into their deck.
+   • Basic Fighting Energy, Lillie's Determination, Hariyama, Night Stretcher
+- DrCompiler drew 8 cards.
+   • Mega Lucario ex, Premium Power Pro, Boss's Orders, Solrock, Boss's Orders, Lillie's Determination, Basic Fighting Energy, Fezandipiti ex
+DrCompiler played Fezandipiti ex to the Bench.
+DrCompiler played Solrock to the Bench.
+DrCompiler played Premium Power Pro.
+DrCompiler's Mega Lucario ex used Aura Jab on ÈricTwo’s Mega Lucario ex for 160 damage.
+- Damage breakdown:
+   • Base damage: 130 damage
+   • (Item) Premium Power Pro: 30 damage
+   • Total damage: 160 damage
+
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 5 cards into their deck.
+- ÈricTwo drew 6 cards.
+ÈricTwo evolved Riolu to Mega Lucario ex on the Bench.
+ÈricTwo attached Basic Fighting Energy to Mega Lucario ex on the Bench.
+ÈricTwo played Prime Catcher.
+- DrCompiler's Lunatone was switched with DrCompiler's Mega Lucario ex to become the Active Pokémon.
+- ÈricTwo's Mega Lucario ex was switched with ÈricTwo's Mega Lucario ex to become the Active Pokémon.
+DrCompiler's Lunatone is now in the Active Spot.
+ÈricTwo's Mega Lucario ex is now in the Active Spot.
+ÈricTwo's Mega Lucario ex used Aura Jab on DrCompiler’s Lunatone for 130 damage.
+DrCompiler's Lunatone was Knocked Out!
+ÈricTwo took a Prize card.
+A card was added to ÈricTwo's hand.
+DrCompiler's Mega Lucario ex is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Basic Fighting Energy.
+DrCompiler attached Basic Fighting Energy to Mega Lucario ex in the Active Spot.
+DrCompiler played Boss's Orders.
+- ÈricTwo's Mega Lucario ex was switched with ÈricTwo's Mega Lucario ex to become the Active Pokémon.
+ÈricTwo's Mega Lucario ex is now in the Active Spot.
+DrCompiler's Fezandipiti ex used Flip the Script.
+- DrCompiler drew 3 cards.
+   • Hariyama, Ultra Ball, Basic Fighting Energy
+DrCompiler evolved Makuhita to Hariyama on the Bench.
+DrCompiler played Ultra Ball.
+- DrCompiler discarded 2 cards.
+   • Mega Lucario ex, Basic Fighting Energy
+- DrCompiler drew Meowth ex.
+- DrCompiler shuffled their deck.
+DrCompiler's Mega Lucario ex used Mega Brave on ÈricTwo’s Mega Lucario ex for 270 damage.
+ÈricTwo's Mega Lucario ex was Knocked Out!
+- 3 cards were discarded from ÈricTwo's Mega Lucario ex.
+   • Rocky Fighting Energy, Basic Fighting Energy, Riolu
+DrCompiler took 3 Prize cards.
+Ultra Ball was added to DrCompiler's hand.
+Premium Power Pro was added to DrCompiler's hand.
+Lunatone was added to DrCompiler's hand.
+ÈricTwo's Mega Lucario ex is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Fighting Gong, Judge
+- ÈricTwo drew Lunatone.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Lunatone to the Bench.
+ÈricTwo's Lunatone used Lunar Cycle.
+- ÈricTwo discarded Basic Fighting Energy.
+- ÈricTwo drew 3 cards.
+ÈricTwo attached Basic Fighting Energy to Mega Lucario ex in the Active Spot.
+ÈricTwo played Judge.
+- ÈricTwo shuffled 2 cards into their deck.
+- DrCompiler shuffled 7 cards into their deck.
+   • Boss's Orders, Lillie's Determination, Basic Fighting Energy, Meowth ex, Ultra Ball, Premium Power Pro, Lunatone
+- ÈricTwo drew 4 cards.
+- DrCompiler drew 4 cards.
+   • Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy, Tarragon
+ÈricTwo's Mega Lucario ex used Aura Jab on DrCompiler’s Mega Lucario ex for 130 damage.
+- ÈricTwo attached Basic Fighting Energy to Makuhita on the Bench.
+- ÈricTwo attached Basic Fighting Energy to Makuhita on the Bench.
+
+DrCompiler's Turn
+DrCompiler drew Judge.
+DrCompiler attached Basic Fighting Energy to Okidogi on the Bench.
+DrCompiler played Judge.
+- DrCompiler shuffled 3 cards into their deck.
+   • Basic Fighting Energy, Basic Fighting Energy, Tarragon
+- ÈricTwo shuffled 4 cards into their deck.
+- DrCompiler drew 4 cards.
+   • Night Stretcher, Basic Fighting Energy, Meowth ex, Premium Power Pro
+- ÈricTwo drew 4 cards.
+DrCompiler played Night Stretcher.
+- DrCompiler moved DrCompiler's Lunatone to their hand.
+DrCompiler played Premium Power Pro.
+DrCompiler's Mega Lucario ex used Aura Jab on ÈricTwo’s Mega Lucario ex for 160 damage.
+- Damage breakdown:
+   • Base damage: 130 damage
+   • (Item) Premium Power Pro: 30 damage
+   • Total damage: 160 damage
+
+- DrCompiler attached Basic Fighting Energy to Okidogi on the Bench.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Fighting Gong.
+- ÈricTwo drew Basic Fighting Energy.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Lunatone used Lunar Cycle.
+- ÈricTwo discarded Basic Fighting Energy.
+- ÈricTwo drew 3 cards.
+ÈricTwo evolved Makuhita to Hariyama on the Bench.
+ÈricTwo's Hariyama used Heave-Ho Catcher.
+- DrCompiler's Okidogi was switched with DrCompiler's Mega Lucario ex to become the Active Pokémon.
+DrCompiler's Okidogi is now in the Active Spot.
+ÈricTwo attached Basic Fighting Energy to Hariyama on the Bench.
+ÈricTwo retreated Mega Lucario ex to the Bench.
+- 2 cards were discarded from ÈricTwo's Mega Lucario ex.
+   • Basic Fighting Energy, Basic Fighting Energy
+ÈricTwo's Hariyama is now in the Active Spot.
+ÈricTwo played Premium Power Pro.
+ÈricTwo's Hariyama used Wild Press on DrCompiler’s Okidogi for 240 damage.
+- Damage breakdown:
+   • Base damage: 210 damage
+   • (Item) Premium Power Pro: 30 damage
+   • Total damage: 240 damage
+
+- ÈricTwo's Hariyama took 70 damage.
+DrCompiler's Okidogi was Knocked Out!
+- 3 cards were discarded from DrCompiler's Okidogi.
+   • Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy
+ÈricTwo took a Prize card.
+A card was added to ÈricTwo's hand.
+DrCompiler's Mega Lucario ex is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Team Rocket's Petrel.
+DrCompiler's Fezandipiti ex used Flip the Script.
+- DrCompiler drew 3 cards.
+   • Gravity Mountain, Switch, Tarragon
+DrCompiler played Meowth ex to the Bench.
+DrCompiler's Meowth ex used Last-Ditch Catch.
+- DrCompiler drew Boss's Orders.
+- DrCompiler shuffled their deck.
+DrCompiler played Boss's Orders.
+- ÈricTwo's Mega Lucario ex was switched with ÈricTwo's Hariyama to become the Active Pokémon.
+ÈricTwo's Mega Lucario ex is now in the Active Spot.
+DrCompiler attached Basic Fighting Energy to Solrock on the Bench.
+DrCompiler's Mega Lucario ex used Mega Brave on ÈricTwo’s Mega Lucario ex for 270 damage.
+ÈricTwo's Mega Lucario ex was Knocked Out!
+Riolu was discarded from ÈricTwo's Mega Lucario ex.
+DrCompiler took 3 Prize cards.
+Basic Fighting Energy was added to DrCompiler's hand.
+Switch was added to DrCompiler's hand.
+Air Balloon was added to DrCompiler's hand.
+All Prize cards taken. DrCompiler wins.

@@ -1,0 +1,129 @@
+Setup
+DrCompiler chose heads for the opening coin flip.
+DrCompiler won the coin toss.
+DrCompiler decided to go first.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Dreepy, Crispin, Basic Fire Energy, Dawn, Lillie's Determination, Basic Psychic Energy, Ultra Ball
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler played Dreepy to the Active Spot.
+ÈricTwo played Riolu to the Active Spot.
+ÈricTwo played Riolu to the Bench.
+ÈricTwo played Makuhita to the Bench.
+
+DrCompiler's Turn
+DrCompiler drew Drakloak.
+DrCompiler attached Basic Psychic Energy to Dreepy in the Active Spot.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Fighting Energy to Riolu in the Active Spot.
+ÈricTwo played Solrock to the Bench.
+ÈricTwo played Salvatore.
+- ÈricTwo evolved Riolu to Mega Lucario ex on the Bench.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Fighting Gong.
+- ÈricTwo drew Lunatone.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Lunatone to the Bench.
+ÈricTwo's Riolu used Accelerating Stab on DrCompiler’s Dreepy for 30 damage.
+
+DrCompiler's Turn
+DrCompiler drew Jamming Tower.
+DrCompiler evolved Dreepy to Drakloak in the Active Spot.
+DrCompiler attached Basic Fire Energy to Drakloak in the Active Spot.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 4 cards into their deck.
+   • Crispin, Dawn, Ultra Ball, Jamming Tower
+- DrCompiler drew 8 cards.
+   • Dawn, Boss's Orders, Rare Candy, Night Stretcher, Hilda, Drakloak, Dreepy, Duskull
+DrCompiler played Duskull to the Bench.
+DrCompiler played Dreepy to the Bench.
+DrCompiler's Drakloak used Recon Directive.
+- DrCompiler drew Neo Upper Energy.
+DrCompiler's Drakloak used Dragon Headbutt on ÈricTwo’s Riolu for 70 damage.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Makuhita to the Bench.
+ÈricTwo attached Basic Fighting Energy to Mega Lucario ex on the Bench.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Basic Psychic Energy.
+DrCompiler evolved Dreepy to Drakloak on the Bench.
+DrCompiler played Dawn.
+- DrCompiler drew 3 cards.
+   • Meowth ex, Dusclops, Dragapult ex
+- DrCompiler shuffled their deck.
+DrCompiler evolved Drakloak to Dragapult ex in the Active Spot.
+DrCompiler evolved Duskull to Dusclops on the Bench.
+DrCompiler attached Neo Upper Energy to Drakloak on the Bench.
+DrCompiler played Meowth ex to the Bench.
+DrCompiler's Meowth ex used Last-Ditch Catch.
+- DrCompiler drew Lillie's Determination.
+- DrCompiler shuffled their deck.
+DrCompiler's Drakloak used Recon Directive.
+- DrCompiler drew Fezandipiti ex.
+DrCompiler played Fezandipiti ex to the Bench.
+DrCompiler's Dusclops used Cursed Blast.
+- DrCompiler put 5 damage counters on DrCompiler's Riolu.
+ÈricTwo's Riolu was Knocked Out!
+Basic Fighting Energy was discarded from ÈricTwo's Riolu.
+DrCompiler's Dusclops was Knocked Out!
+Duskull was discarded from DrCompiler's Dusclops.
+ÈricTwo took a Prize card.
+A card was added to ÈricTwo's hand.
+DrCompiler took a Prize card.
+Dragapult ex was added to DrCompiler's hand.
+ÈricTwo's Mega Lucario ex is now in the Active Spot.
+DrCompiler's Dragapult ex used Phantom Dive on ÈricTwo’s Mega Lucario ex for 200 damage.
+- DrCompiler put 6 damage counters on DrCompiler's Makuhita.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Fighting Gong.
+- ÈricTwo drew Basic Fighting Energy.
+- ÈricTwo shuffled their deck.
+ÈricTwo attached Basic Fighting Energy to Mega Lucario ex in the Active Spot.
+ÈricTwo's Mega Lucario ex used Mega Brave on DrCompiler’s Dragapult ex for 270 damage.
+
+DrCompiler's Turn
+DrCompiler drew Team Rocket's Petrel.
+DrCompiler evolved Drakloak to Dragapult ex on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 6 cards into their deck.
+   • Boss's Orders, Rare Candy, Night Stretcher, Hilda, Basic Psychic Energy, Team Rocket's Petrel
+- DrCompiler drew 6 cards.
+   • Rare Candy, Lillie's Determination, Lillie's Determination, Boss's Orders, Drakloak, Jamming Tower
+DrCompiler's Dragapult ex used Phantom Dive on ÈricTwo’s Mega Lucario ex for 200 damage.
+- DrCompiler put 2 damage counters on DrCompiler's Makuhita.
+- DrCompiler put 4 damage counters on DrCompiler's Makuhita.
+ÈricTwo's Mega Lucario ex was Knocked Out!
+- 3 cards were discarded from ÈricTwo's Mega Lucario ex.
+   • Basic Fighting Energy, Basic Fighting Energy, Riolu
+ÈricTwo's Makuhita was Knocked Out!
+DrCompiler took 4 Prize cards.
+Dusclops was added to DrCompiler's hand.
+Dreepy was added to DrCompiler's hand.
+Rare Candy was added to DrCompiler's hand.
+Buddy-Buddy Poffin was added to DrCompiler's hand.
+ÈricTwo's Solrock is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Maximum Belt to Solrock in the Active Spot.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Boss's Orders.
+DrCompiler's Dragapult ex used Phantom Dive on ÈricTwo’s Solrock for 200 damage.
+- DrCompiler put 6 damage counters on DrCompiler's Makuhita.
+ÈricTwo's Solrock was Knocked Out!
+Maximum Belt was discarded from ÈricTwo's Solrock.
+ÈricTwo's Makuhita was Knocked Out!
+DrCompiler took a Prize card.
+Judge was added to DrCompiler's hand.
+All Prize cards taken. DrCompiler wins.

@@ -1,0 +1,362 @@
+Setup
+DrCompiler chose heads for the opening coin flip.
+DrCompiler won the coin toss.
+DrCompiler decided to go first.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Ultra Ball, Meowth ex, Gravity Mountain, Air Balloon, Eelektrik, Lillie's Determination, Eelektrik
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler played Meowth ex to the Active Spot.
+ÈricTwo played Toxel to the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Electrike.
+DrCompiler played Electrike to the Bench.
+DrCompiler attached Air Balloon to Meowth ex in the Active Spot.
+DrCompiler played Ultra Ball.
+- DrCompiler discarded 2 cards.
+   • Eelektrik, Gravity Mountain
+- DrCompiler drew Mega Manectric ex.
+- DrCompiler shuffled their deck.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Basic Darkness Energy to Toxel in the Active Spot.
+ÈricTwo played Meowth ex to the Bench.
+ÈricTwo's Meowth ex used Last-Ditch Catch.
+- ÈricTwo drew Boss's Orders.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo shuffled 5 cards into their deck.
+- ÈricTwo drew 8 cards.
+ÈricTwo attached Binding Mochi to Toxel in the Active Spot.
+ÈricTwo played Toxel to the Bench.
+ÈricTwo played Seviper to the Bench.
+ÈricTwo's Toxel used Call for Family.
+- ÈricTwo drew 2 cards and played them to the Bench.
+   • Pecharunt ex, Munkidori
+- ÈricTwo shuffled their deck.
+
+DrCompiler's Turn
+DrCompiler drew Tynamo.
+DrCompiler played Tynamo to the Bench.
+DrCompiler evolved Electrike to Mega Manectric ex on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled Eelektrik into their deck.
+- DrCompiler drew 8 cards.
+   • Tynamo, Poké Pad, Carmine, Iris's Fighting Spirit, Air Balloon, Switch, Zeraora, Judge
+DrCompiler played Zeraora to the Bench.
+DrCompiler played Poké Pad.
+- DrCompiler drew Eelektrik.
+- DrCompiler shuffled their deck.
+DrCompiler played Tynamo to the Bench.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Team Rocket's Petrel.
+- ÈricTwo drew Boss's Orders.
+- ÈricTwo shuffled their deck.
+ÈricTwo's Pecharunt ex used Subjugating Chains.
+- ÈricTwo's Toxel was switched with ÈricTwo's Toxel to become the Active Pokémon.
+- ÈricTwo's Toxel is now Poisoned.
+ÈricTwo's Toxel is now in the Active Spot.
+ÈricTwo ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Toxel for the Special Condition Poisoned.
+
+DrCompiler's Turn
+DrCompiler drew Boss's Orders.
+DrCompiler evolved Tynamo to Eelektrik on the Bench.
+DrCompiler attached Air Balloon to Eelektrik on the Bench.
+DrCompiler played Judge.
+- DrCompiler shuffled 4 cards into their deck.
+   • Carmine, Iris's Fighting Spirit, Switch, Boss's Orders
+- ÈricTwo shuffled 6 cards into their deck.
+- DrCompiler drew 4 cards.
+   • Basic Lightning Energy, Basic Lightning Energy, Buddy-Buddy Poffin, Ultra Ball
+- ÈricTwo drew 4 cards.
+DrCompiler attached Basic Lightning Energy to Mega Manectric ex on the Bench.
+DrCompiler played Ultra Ball.
+- DrCompiler discarded 2 cards.
+   • Basic Lightning Energy, Buddy-Buddy Poffin
+- DrCompiler drew Mega Eelektross ex.
+- DrCompiler shuffled their deck.
+DrCompiler's Eelektrik used Dynamotor.
+- DrCompiler attached Basic Lightning Energy to Mega Manectric ex on the Bench.
+DrCompiler retreated Meowth ex to the Bench.
+DrCompiler's Mega Manectric ex is now in the Active Spot.
+DrCompiler's Mega Manectric ex used Flash Ray on ÈricTwo’s Toxel for 120 damage.
+ÈricTwo's Toxel was Knocked Out!
+DrCompiler took a Prize card.
+Electrike was added to DrCompiler's hand.
+ÈricTwo's Toxel is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Judge, Buddy-Buddy Poffin
+- ÈricTwo drew Toxtricity.
+- ÈricTwo shuffled their deck.
+ÈricTwo evolved Toxel to Toxtricity in the Active Spot.
+ÈricTwo's Toxtricity used Sinister Surge.
+- ÈricTwo attached Basic Darkness Energy to Seviper on the Bench.
+- ÈricTwo shuffled their deck.
+- ÈricTwo put 2 damage counters on ÈricTwo's Seviper.
+ÈricTwo attached Basic Darkness Energy to Seviper on the Bench.
+ÈricTwo played Boss's Orders.
+- DrCompiler's Zeraora was switched with DrCompiler's Mega Manectric ex to become the Active Pokémon.
+DrCompiler's Zeraora is now in the Active Spot.
+ÈricTwo's Pecharunt ex used Subjugating Chains.
+- ÈricTwo's Seviper was switched with ÈricTwo's Toxtricity to become the Active Pokémon.
+- ÈricTwo's Seviper is now Poisoned.
+ÈricTwo's Seviper is now in the Active Spot.
+ÈricTwo ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Seviper for the Special Condition Poisoned.
+
+DrCompiler's Turn
+DrCompiler drew Secret Box.
+DrCompiler evolved Eelektrik to Mega Eelektross ex on the Bench.
+DrCompiler ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Seviper for the Special Condition Poisoned.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo's Toxtricity used Sinister Surge.
+- ÈricTwo attached Basic Darkness Energy to Toxtricity on the Bench.
+- ÈricTwo shuffled their deck.
+- ÈricTwo put 2 damage counters on ÈricTwo's Toxtricity.
+ÈricTwo's Pecharunt ex used Subjugating Chains.
+- ÈricTwo's Toxtricity was switched with ÈricTwo's Seviper to become the Active Pokémon.
+- ÈricTwo's Toxtricity is now Poisoned.
+ÈricTwo's Toxtricity is now in the Active Spot.
+ÈricTwo played Buddy-Buddy Poffin.
+- ÈricTwo drew Carvanha and played it to the Bench.
+- ÈricTwo shuffled their deck.
+ÈricTwo ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Toxtricity for the Special Condition Poisoned.
+
+DrCompiler's Turn
+DrCompiler drew Basic Lightning Energy.
+DrCompiler ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Toxtricity for the Special Condition Poisoned.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo attached Legacy Energy to Toxtricity in the Active Spot.
+ÈricTwo's Toxtricity used Sinister Surge.
+- ÈricTwo attached Basic Darkness Energy to Seviper on the Bench.
+- ÈricTwo shuffled their deck.
+- ÈricTwo put 2 damage counters on ÈricTwo's Seviper.
+ÈricTwo's Toxtricity used Gentle Slap on DrCompiler’s Zeraora for 140 damage.
+- Damage breakdown:
+   • Base damage: 100 damage
+   • (Pokémon Tool) Binding Mochi: 40 damage
+   • Total damage: 140 damage
+
+DrCompiler's Zeraora was Knocked Out!
+ÈricTwo took a Prize card.
+A card was added to ÈricTwo's hand.
+DrCompiler's Mega Manectric ex is now in the Active Spot.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Toxtricity for the Special Condition Poisoned.
+
+DrCompiler's Turn
+DrCompiler drew Basic Lightning Energy.
+DrCompiler played Secret Box.
+- DrCompiler discarded 3 cards.
+   • Electrike, Basic Lightning Energy, Basic Lightning Energy
+- DrCompiler drew 3 cards.
+   • Energy Search, Canari, Gravity Mountain
+- DrCompiler shuffled their deck.
+DrCompiler played Canari.
+- DrCompiler discarded Gravity Mountain.
+- DrCompiler drew 4 cards.
+   • Electrike, Zekrom ex, Mega Manectric ex, Eelektrik
+- DrCompiler shuffled their deck.
+DrCompiler played Energy Search.
+- DrCompiler drew Basic Lightning Energy.
+- DrCompiler shuffled their deck.
+DrCompiler evolved Tynamo to Eelektrik on the Bench.
+DrCompiler attached Basic Lightning Energy to Mega Eelektross ex on the Bench.
+DrCompiler played Electrike to the Bench.
+DrCompiler played Zekrom ex to the Bench.
+DrCompiler's Eelektrik used Dynamotor.
+- DrCompiler attached Basic Lightning Energy to Mega Eelektross ex on the Bench.
+DrCompiler's Mega Manectric ex used Flash Ray on ÈricTwo’s Toxtricity for 120 damage.
+ÈricTwo's Toxtricity was Knocked Out!
+- 5 cards were discarded from ÈricTwo's Toxtricity.
+   • Basic Darkness Energy, Basic Darkness Energy, Legacy Energy, Toxel, Binding Mochi
+ÈricTwo's Meowth ex is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Poké Pad.
+- ÈricTwo drew Carvanha.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Carvanha to the Bench.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo drew 6 cards.
+ÈricTwo attached Binding Mochi to Seviper on the Bench.
+ÈricTwo attached Basic Darkness Energy to Munkidori on the Bench.
+ÈricTwo attached Air Balloon to Meowth ex in the Active Spot.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Toxel, Toxel
+- ÈricTwo drew Mega Sharpedo ex.
+- ÈricTwo shuffled their deck.
+ÈricTwo evolved Carvanha to Mega Sharpedo ex on the Bench.
+ÈricTwo's Munkidori used Adrena-Brain.
+- ÈricTwo moved 3 damage counters from ÈricTwo's Seviper to ÈricTwo's Mega Manectric ex.
+ÈricTwo's Pecharunt ex used Subjugating Chains.
+- ÈricTwo's Mega Sharpedo ex was switched with ÈricTwo's Meowth ex to become the Active Pokémon.
+- ÈricTwo's Mega Sharpedo ex is now Poisoned.
+ÈricTwo's Mega Sharpedo ex is now in the Active Spot.
+ÈricTwo ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Mega Sharpedo ex for the Special Condition Poisoned.
+
+DrCompiler's Turn
+DrCompiler drew Boss's Orders.
+DrCompiler evolved Electrike to Mega Manectric ex on the Bench.
+DrCompiler's Eelektrik used Dynamotor.
+- DrCompiler attached Basic Lightning Energy to Mega Eelektross ex on the Bench.
+DrCompiler played Boss's Orders.
+- ÈricTwo's Carvanha was switched with ÈricTwo's Mega Sharpedo ex to become the Active Pokémon.
+ÈricTwo's Carvanha is now in the Active Spot.
+DrCompiler's Mega Manectric ex used Flash Ray on ÈricTwo’s Carvanha for 120 damage.
+ÈricTwo's Carvanha was Knocked Out!
+DrCompiler took a Prize card.
+Basic Lightning Energy was added to DrCompiler's hand.
+ÈricTwo's Seviper is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Hilda.
+- ÈricTwo drew 2 cards.
+   • Mega Sharpedo ex, Basic Darkness Energy
+- ÈricTwo shuffled their deck.
+ÈricTwo attached Basic Darkness Energy to Mega Sharpedo ex on the Bench.
+ÈricTwo's Munkidori used Adrena-Brain.
+- ÈricTwo moved 3 damage counters from ÈricTwo's Seviper to ÈricTwo's Mega Manectric ex.
+ÈricTwo's Pecharunt ex used Subjugating Chains.
+- ÈricTwo's Mega Sharpedo ex was switched with ÈricTwo's Seviper to become the Active Pokémon.
+- ÈricTwo's Mega Sharpedo ex is now Poisoned.
+ÈricTwo's Mega Sharpedo ex is now in the Active Spot.
+ÈricTwo's Mega Sharpedo ex used Greedy Fang on DrCompiler’s Mega Manectric ex for 70 damage.
+- ÈricTwo drew 2 cards.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Mega Sharpedo ex for the Special Condition Poisoned.
+
+DrCompiler's Turn
+DrCompiler drew Team Rocket's Petrel.
+DrCompiler attached Basic Lightning Energy to Mega Manectric ex in the Active Spot.
+DrCompiler played Team Rocket's Petrel.
+- DrCompiler drew Lillie's Determination.
+- DrCompiler shuffled their deck.
+DrCompiler's Mega Manectric ex used Flash Ray on ÈricTwo’s Mega Sharpedo ex for 120 damage.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Mega Sharpedo ex for the Special Condition Poisoned.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Grimsley's Move.
+- ÈricTwo drew Carvanha and played it to the Bench.
+- DrCompiler shuffled their cards.
+ÈricTwo's Munkidori used Adrena-Brain.
+- ÈricTwo moved 3 damage counters from ÈricTwo's Mega Sharpedo ex to ÈricTwo's Meowth ex.
+ÈricTwo's Pecharunt ex used Subjugating Chains.
+- ÈricTwo's Seviper was switched with ÈricTwo's Mega Sharpedo ex to become the Active Pokémon.
+- ÈricTwo's Seviper is now Poisoned.
+ÈricTwo's Seviper is now in the Active Spot.
+ÈricTwo's Seviper used Pitch-Black Fangs on DrCompiler’s Mega Manectric ex for 0 damage.
+- Damage breakdown:
+   • Base damage: 120 damage
+   • (Ability) Excited Power: 120 damage
+   • (Pokémon Tool) Binding Mochi: 40 damage
+   • Total damage: 0 damage
+
+DrCompiler's Mega Manectric ex used Flash Ray.
+- Damage to Mega Manectric ex was prevented.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Seviper for the Special Condition Poisoned.
+
+DrCompiler's Turn
+DrCompiler drew Iris's Fighting Spirit.
+DrCompiler played Iris's Fighting Spirit.
+- DrCompiler discarded Lillie's Determination.
+- DrCompiler drew 6 cards.
+   • Tynamo, Boss's Orders, Tynamo, Eelektrik, Ultra Ball, Basic Lightning Energy
+DrCompiler ended their turn.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Seviper for the Special Condition Poisoned.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo evolved Carvanha to Mega Sharpedo ex on the Bench.
+ÈricTwo's Seviper used Pitch-Black Fangs on DrCompiler’s Mega Manectric ex for 280 damage.
+- Damage breakdown:
+   • Base damage: 120 damage
+   • (Ability) Excited Power: 120 damage
+   • (Pokémon Tool) Binding Mochi: 40 damage
+   • Total damage: 280 damage
+
+DrCompiler's Mega Manectric ex was Knocked Out!
+- 4 cards were discarded from DrCompiler's Mega Manectric ex.
+   • Basic Lightning Energy, Basic Lightning Energy, Basic Lightning Energy, Electrike
+ÈricTwo took 3 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+DrCompiler's Mega Eelektross ex is now in the Active Spot.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Seviper for the Special Condition Poisoned.
+
+DrCompiler's Turn
+DrCompiler drew Carmine.
+DrCompiler's Mega Eelektross ex used Split Bomb.
+- ÈricTwo's Mega Sharpedo ex took 60 damage.
+- ÈricTwo's Munkidori took 60 damage.
+
+Pokémon Checkup
+1 damage counter was placed on ÈricTwo's Seviper for the Special Condition Poisoned.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo's Munkidori used Adrena-Brain.
+- ÈricTwo moved 3 damage counters from ÈricTwo's Seviper to ÈricTwo's Mega Eelektross ex.
+ÈricTwo played Boss's Orders.
+- DrCompiler's Meowth ex was switched with DrCompiler's Mega Eelektross ex to become the Active Pokémon.
+DrCompiler's Meowth ex is now in the Active Spot.
+ÈricTwo's Seviper used Pitch-Black Fangs on DrCompiler’s Meowth ex for 280 damage.
+- Damage breakdown:
+   • Base damage: 120 damage
+   • (Ability) Excited Power: 120 damage
+   • (Pokémon Tool) Binding Mochi: 40 damage
+   • Total damage: 280 damage
+
+DrCompiler's Meowth ex was Knocked Out!
+Air Balloon was discarded from DrCompiler's Meowth ex.
+ÈricTwo took 2 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+Opponent took all of their Prize cards. ÈricTwo wins.

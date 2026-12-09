@@ -161,7 +161,9 @@ end_reason: 'All Prize cards taken.'                                            
           | 'No Benched Pokémon for backup.'                                          #noBenchedPokemonBackup
           | 'You were inactive too long.'                                             #inactiveTooLong
           | 'Opponent Knocked Out all your Pokémon in play and took all their Prize cards.' #opponentKnockedOutAll
+          | 'Knocked Out all your opponent\'s Pokémon in play and took all your Prize cards.' #knockedOutAllOpponent
           | 'Opponent\'s deck ran out of cards.'                                      #opponentDeckOut
+          | 'Your deck ran out of cards.'                                             #yourDeckOut
           | 'Opponent took all of their Prize cards.'                                 #opponentTookPrizes
           ;
 

@@ -1,0 +1,310 @@
+Setup
+DrCompiler chose tails for the opening coin flip.
+DrCompiler won the coin toss.
+DrCompiler decided to go first.
+DrCompiler drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Basic Fire Energy, Night Stretcher, Boss's Orders, Dreepy, Jamming Tower, Dragapult ex, Night Stretcher
+ÈricTwo drew 7 cards for the opening hand.
+- 7 drawn cards.
+DrCompiler played Dreepy to the Active Spot.
+ÈricTwo played Charmander to the Active Spot.
+ÈricTwo played Oricorio ex to the Bench.
+
+DrCompiler's Turn
+DrCompiler drew Fezandipiti ex.
+DrCompiler played Fezandipiti ex to the Bench.
+DrCompiler played Jamming Tower to the Stadium spot.
+DrCompiler attached Basic Fire Energy to Dreepy in the Active Spot.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Battle Cage to the Stadium spot.
+- DrCompiler discarded Jamming Tower.
+ÈricTwo attached Basic Fire Energy to Charmander in the Active Spot.
+ÈricTwo's Charmander used Live Coal on DrCompiler’s Dreepy for 20 damage.
+
+DrCompiler's Turn
+DrCompiler drew Buddy-Buddy Poffin.
+DrCompiler played Buddy-Buddy Poffin.
+- DrCompiler drew 2 cards and played them to the Bench.
+   • Dreepy, Duskull
+- DrCompiler shuffled their deck.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Oricorio ex to the Bench.
+ÈricTwo attached Basic Fire Energy to Charmander in the Active Spot.
+ÈricTwo's Charmander used Live Coal on DrCompiler’s Dreepy for 20 damage.
+
+DrCompiler's Turn
+DrCompiler drew Crispin.
+DrCompiler played Crispin.
+- DrCompiler drew Basic Fire Energy.
+- DrCompiler attached Basic Psychic Energy to Dreepy in the Active Spot.
+- DrCompiler shuffled their deck.
+DrCompiler attached Basic Fire Energy to Dreepy on the Bench.
+DrCompiler's Dreepy used Bite on ÈricTwo’s Charmander for 40 damage.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Rare Candy.
+- ÈricTwo evolved Charmander to Mega Charizard X ex in the Active Spot.
+ÈricTwo's Oricorio ex used Excited Turbo.
+- ÈricTwo attached Basic Fire Energy to Oricorio ex on the Bench.
+ÈricTwo's Mega Charizard X ex used Inferno X on DrCompiler’s Dreepy for 90 damage.
+- Damage breakdown:
+   • 1 selected Energy: 90 damage
+
+- Basic Fire Energy was discarded from ÈricTwo's Oricorio ex.
+DrCompiler's Dreepy was Knocked Out!
+- 2 cards were discarded from DrCompiler's Dreepy.
+   • Basic Fire Energy, Basic Psychic Energy
+ÈricTwo took a Prize card.
+A card was added to ÈricTwo's hand.
+DrCompiler's Duskull is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Buddy-Buddy Poffin.
+DrCompiler played Buddy-Buddy Poffin.
+- DrCompiler drew 2 cards and played them to the Bench.
+   • Dreepy, Dreepy
+- DrCompiler shuffled their deck.
+DrCompiler played Night Stretcher.
+- DrCompiler moved DrCompiler's Basic Fire Energy to their hand.
+DrCompiler played Night Stretcher.
+- DrCompiler moved DrCompiler's Basic Psychic Energy to their hand.
+DrCompiler's Fezandipiti ex used Flip the Script.
+- DrCompiler drew 3 cards.
+   • Jamming Tower, Basic Fire Energy, Rare Candy
+DrCompiler played Rare Candy.
+- DrCompiler evolved Dreepy to Dragapult ex on the Bench.
+DrCompiler attached Basic Psychic Energy to Dragapult ex on the Bench.
+DrCompiler played Jamming Tower to the Stadium spot.
+- ÈricTwo discarded Battle Cage.
+DrCompiler played Boss's Orders.
+- ÈricTwo's Oricorio ex was switched with ÈricTwo's Mega Charizard X ex to become the Active Pokémon.
+ÈricTwo's Oricorio ex is now in the Active Spot.
+DrCompiler ended their turn.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Firebreather.
+- ÈricTwo drew 7 cards.
+   • Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy
+- ÈricTwo shuffled their deck.
+ÈricTwo attached Basic Fire Energy to Oricorio ex in the Active Spot.
+ÈricTwo's Oricorio ex used Excited Turbo.
+- ÈricTwo attached Basic Fire Energy to Oricorio ex on the Bench.
+- ÈricTwo attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+- ÈricTwo attached Basic Fire Energy to Oricorio ex on the Bench.
+- ÈricTwo attached Basic Fire Energy to Oricorio ex on the Bench.
+- ÈricTwo attached Basic Fire Energy to Oricorio ex on the Bench.
+- ÈricTwo attached Basic Fire Energy to Mega Charizard X ex on the Bench.
+ÈricTwo retreated Oricorio ex to the Bench.
+- Basic Fire Energy was discarded from ÈricTwo's Oricorio ex.
+ÈricTwo's Mega Charizard X ex is now in the Active Spot.
+ÈricTwo's Mega Charizard X ex used Inferno X on DrCompiler’s Duskull for 90 damage.
+- Damage breakdown:
+   • 1 selected Energy: 90 damage
+
+- Basic Fire Energy was discarded from ÈricTwo's Oricorio ex.
+DrCompiler's Duskull was Knocked Out!
+ÈricTwo took a Prize card.
+A card was added to ÈricTwo's hand.
+DrCompiler's Dragapult ex is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Basic Psychic Energy.
+DrCompiler's Fezandipiti ex used Flip the Script.
+- DrCompiler drew 3 cards.
+   • Team Rocket's Petrel, Lillie's Determination, Energy Search
+DrCompiler attached Basic Fire Energy to Dreepy on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 4 cards into their deck.
+   • Basic Fire Energy, Basic Psychic Energy, Team Rocket's Petrel, Energy Search
+- DrCompiler drew 8 cards.
+   • Rare Candy, Neo Upper Energy, Ultra Ball, Ultra Ball, Ultra Ball, Team Rocket's Petrel, Dusknoir, Dragapult ex
+DrCompiler played Rare Candy.
+- DrCompiler evolved Dreepy to Dragapult ex on the Bench.
+DrCompiler played Ultra Ball.
+- DrCompiler discarded 2 cards.
+   • Ultra Ball, Ultra Ball
+- DrCompiler drew Meowth ex.
+- DrCompiler shuffled their deck.
+DrCompiler played Meowth ex to the Bench.
+DrCompiler's Meowth ex used Last-Ditch Catch.
+- DrCompiler drew Lillie's Determination.
+- DrCompiler shuffled their deck.
+DrCompiler's Dragapult ex used Phantom Dive on ÈricTwo’s Mega Charizard X ex for 200 damage.
+- DrCompiler put 6 damage counters on DrCompiler's Oricorio ex.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Fezandipiti ex to the Bench.
+ÈricTwo played Night Stretcher.
+- ÈricTwo moved ÈricTwo's Basic Fire Energy to their hand.
+ÈricTwo attached Basic Fire Energy to Mega Charizard X ex in the Active Spot.
+ÈricTwo played Team Rocket's Petrel.
+- ÈricTwo drew Energy Retrieval.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Energy Retrieval.
+- ÈricTwo moved ÈricTwo's 2 cards to their hand.
+   • Basic Fire Energy, Basic Fire Energy
+ÈricTwo's Oricorio ex used Excited Turbo.
+- ÈricTwo attached Basic Fire Energy to Oricorio ex on the Bench.
+- ÈricTwo attached Basic Fire Energy to Oricorio ex on the Bench.
+ÈricTwo's Mega Charizard X ex used Inferno X on DrCompiler’s Dragapult ex for 360 damage.
+- Damage breakdown:
+   • 4 selected Energy: 360 damage
+
+- 4 cards were discarded from ÈricTwo's Oricorio ex.
+   • Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy
+DrCompiler's Dragapult ex was Knocked Out!
+- 3 cards were discarded from DrCompiler's Dragapult ex.
+   • Basic Fire Energy, Basic Psychic Energy, Dreepy
+ÈricTwo took 2 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+DrCompiler's Dragapult ex is now in the Active Spot.
+
+DrCompiler's Turn
+DrCompiler drew Judge.
+DrCompiler attached Neo Upper Energy to Dragapult ex in the Active Spot.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 3 cards into their deck.
+   • Team Rocket's Petrel, Dusknoir, Judge
+- DrCompiler drew 8 cards.
+   • Dragapult ex, Rare Candy, Dusknoir, Basic Fire Energy, Judge, Hilda, Boss's Orders, Dusknoir
+DrCompiler's Fezandipiti ex used Flip the Script.
+- DrCompiler drew 3 cards.
+   • Team Rocket's Petrel, Drakloak, Judge
+DrCompiler evolved Dreepy to Drakloak on the Bench.
+DrCompiler's Drakloak used Recon Directive.
+- DrCompiler drew Lillie's Determination.
+DrCompiler's Dragapult ex used Phantom Dive on ÈricTwo’s Mega Charizard X ex for 200 damage.
+- DrCompiler put 6 damage counters on DrCompiler's Oricorio ex.
+ÈricTwo's Mega Charizard X ex was Knocked Out!
+- 6 cards were discarded from ÈricTwo's Mega Charizard X ex.
+   • Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Basic Fire Energy, Charmander
+DrCompiler took 3 Prize cards.
+Basic Psychic Energy was added to DrCompiler's hand.
+Buddy-Buddy Poffin was added to DrCompiler's hand.
+Lillie's Determination was added to DrCompiler's hand.
+ÈricTwo's Oricorio ex is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo's Fezandipiti ex used Flip the Script.
+- ÈricTwo drew 3 cards.
+ÈricTwo played Poké Pad.
+- ÈricTwo drew Charmander.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Charmander to the Bench.
+ÈricTwo played Night Stretcher.
+- ÈricTwo moved ÈricTwo's Basic Fire Energy to their hand.
+ÈricTwo attached Basic Fire Energy to Charmander on the Bench.
+ÈricTwo played Poké Pad.
+- ÈricTwo drew Reshiram.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Reshiram to the Bench.
+ÈricTwo retreated Oricorio ex to the Bench.
+- Basic Fire Energy was discarded from ÈricTwo's Oricorio ex.
+ÈricTwo's Reshiram is now in the Active Spot.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Drakloak.
+DrCompiler evolved Drakloak to Dragapult ex on the Bench.
+DrCompiler played Buddy-Buddy Poffin.
+- DrCompiler shuffled their deck.
+DrCompiler attached Basic Psychic Energy to Dragapult ex on the Bench.
+DrCompiler played Lillie's Determination.
+- DrCompiler shuffled 11 cards into their deck.
+   • Rare Candy, Dusknoir, Basic Fire Energy, Judge, Hilda, Boss's Orders, Dusknoir, Team Rocket's Petrel, Judge, Lillie's Determination, Drakloak
+- DrCompiler drew 6 cards.
+   • Dusclops, Team Rocket's Petrel, Dusknoir, Judge, Buddy-Buddy Poffin, Dawn
+DrCompiler played Buddy-Buddy Poffin.
+- DrCompiler shuffled their deck.
+DrCompiler's Dragapult ex used Phantom Dive on ÈricTwo’s Reshiram for 200 damage.
+- DrCompiler put 6 damage counters on DrCompiler's Oricorio ex.
+ÈricTwo's Reshiram was Knocked Out!
+DrCompiler took a Prize card.
+Duskull was added to DrCompiler's hand.
+ÈricTwo's Charmander is now in the Active Spot.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Rare Candy.
+- ÈricTwo evolved Charmander to Mega Charizard X ex in the Active Spot.
+ÈricTwo played Ultra Ball.
+- ÈricTwo discarded 2 cards.
+   • Ultra Ball, Rare Candy
+- ÈricTwo drew Meowth ex.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Meowth ex to the Bench.
+ÈricTwo's Meowth ex used Last-Ditch Catch.
+- ÈricTwo drew Lillie's Determination.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Lillie's Determination.
+- ÈricTwo drew 6 cards.
+ÈricTwo played Battle Cage to the Stadium spot.
+- DrCompiler discarded Jamming Tower.
+ÈricTwo played Charmander to the Bench.
+ÈricTwo's Fezandipiti ex used Flip the Script.
+- ÈricTwo drew 3 cards.
+ÈricTwo attached Basic Fire Energy to Mega Charizard X ex in the Active Spot.
+ÈricTwo ended their turn.
+
+DrCompiler's Turn
+DrCompiler drew Rare Candy.
+DrCompiler played Duskull to the Bench.
+DrCompiler played Judge.
+- DrCompiler shuffled 5 cards into their deck.
+   • Dusclops, Team Rocket's Petrel, Dusknoir, Dawn, Rare Candy
+- ÈricTwo shuffled 6 cards into their deck.
+- DrCompiler drew 4 cards.
+   • Hilda, Basic Psychic Energy, Poké Pad, Basic Fire Energy
+- ÈricTwo drew 4 cards.
+DrCompiler played Poké Pad.
+- DrCompiler drew Dusclops.
+- DrCompiler shuffled their deck.
+DrCompiler attached Basic Psychic Energy to Duskull on the Bench.
+DrCompiler's Dragapult ex used Phantom Dive on ÈricTwo’s Mega Charizard X ex for 200 damage.
+Battle Cage was activated.
+- Damage to Oricorio ex was prevented.
+Battle Cage was activated.
+- Damage to Fezandipiti ex was prevented.
+Battle Cage was activated.
+- Damage to Oricorio ex was prevented.
+Battle Cage was activated.
+- Damage to Meowth ex was prevented.
+Battle Cage was activated.
+- Damage to Charmander was prevented.
+
+ÈricTwo's Turn
+ÈricTwo drew a card.
+ÈricTwo played Firebreather.
+- ÈricTwo shuffled their deck.
+ÈricTwo played Energy Retrieval.
+- ÈricTwo moved ÈricTwo's 2 cards to their hand.
+   • Basic Fire Energy, Basic Fire Energy
+ÈricTwo attached Basic Fire Energy to Mega Charizard X ex in the Active Spot.
+ÈricTwo's Oricorio ex used Excited Turbo.
+- ÈricTwo attached Basic Fire Energy to Oricorio ex on the Bench.
+ÈricTwo's Mega Charizard X ex used Inferno X on DrCompiler’s Dragapult ex for 360 damage.
+- Damage breakdown:
+   • 4 selected Energy: 360 damage
+
+- Basic Fire Energy was discarded from ÈricTwo's Oricorio ex.
+- 3 cards were discarded from ÈricTwo's Mega Charizard X ex.
+   • Basic Fire Energy, Basic Fire Energy, Basic Fire Energy
+DrCompiler's Dragapult ex was Knocked Out!
+- 3 cards were discarded from DrCompiler's Dragapult ex.
+   • Basic Fire Energy, Neo Upper Energy, Dreepy
+ÈricTwo took 2 Prize cards.
+A card was added to ÈricTwo's hand.
+A card was added to ÈricTwo's hand.
+Opponent took all of their Prize cards. ÈricTwo wins.

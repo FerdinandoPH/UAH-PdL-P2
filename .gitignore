@@ -2,3 +2,5 @@
 *.bak
 Cminus/.antlr/
 Cminus/salida/
+PTCG/antlr_output/*.interp
+PTCG/antlr_output/*.tokens

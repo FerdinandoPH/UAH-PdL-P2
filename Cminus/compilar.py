@@ -17,7 +17,7 @@ from antlr_output.Cminus_extraParser import Cminus_extraParser as CminusParser
 from semantic_visitor import SemanticVisitor
 from ir_generator import IRGenerator
 from optimizer import optimize
-from riscv_backend import RiscVBackend
+from riscv_backend import BackendError, RiscVBackend
 
 
 class ColectorErrores(ErrorListener):
@@ -54,7 +54,12 @@ def compilar(ruta_c: str, ruta_s: str, mostrar_ir: bool = False, optimizar: bool
         optimize(programa_ir)  # pyright: ignore[reportArgumentType]
     if mostrar_ir:
         print(programa_ir)
-    Path(ruta_s).write_text(RiscVBackend(programa_ir).generate(), encoding="utf-8")  # pyright: ignore[reportArgumentType]
+    try:
+        codigo = RiscVBackend(programa_ir).generate()  # pyright: ignore[reportArgumentType]
+    except BackendError as e:
+        print("\n".join(e.errors))
+        return False
+    Path(ruta_s).write_text(codigo, encoding="utf-8")
     print(f"OK: {ruta_s}")
     return True
 

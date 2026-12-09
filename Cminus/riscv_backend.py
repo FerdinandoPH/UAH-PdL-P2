@@ -59,6 +59,14 @@ _input_ret:
     ret"""
 
 
+class BackendError(Exception):
+    """Programa válido en C- que el backend no sabe traducir."""
+
+    def __init__(self, errors: List[str]) -> None:
+        super().__init__("\n".join(errors))
+        self.errors = errors
+
+
 def asm_name(s: Symbol) -> str:
     """Prefijo para no chocar con nombres reservados del ensamblador."""
     return ("f_" if s.kind == SymKind.FUNC else "v_") + s.name
@@ -121,7 +129,6 @@ class RiscVBackend:
         return "0(t3)"
 
     def prologue(self, func: IRFunction) -> None:
-        assert len(func.params) <= 8, "más de 8 parámetros: no caben en a0..a7"
         size = self.frame_size
         self.emit_label(asm_name(func.symbol))
         if size <= 2047:
@@ -289,6 +296,14 @@ class RiscVBackend:
         self.epilogue()
 
     def generate(self) -> str:
+        # Los argumentos solo se pasan en a0..a7, no por la pila
+        errors = [
+            f"Error de generación de código (línea {f.symbol.line}): la función "
+            f"'{f.symbol.name}' tiene {len(f.params)} parámetros, pero solo caben 8 (a0..a7)."
+            for f in self.program.functions if len(f.params) > 8
+        ]
+        if errors:
+            raise BackendError(errors)
         uses_input = any(q.op == "call" and isinstance(q.arg1, Symbol) and q.arg1.name == "input"
                          for func in self.program.functions for q in func.quads)
         self.lines = []

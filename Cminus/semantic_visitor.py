@@ -173,6 +173,14 @@ class SemanticVisitor(Cminus_extraVisitor):
                 params.append(p_sym)
                 self.annotate(p_ctx, symbol=p_sym, type=p_type, is_array=p_is_array)
 
+            # Como mucho 8 parámetros (los argumentos van en a0..a7)
+            if len(params) > 8:
+                self.error(
+                    line,
+                    f"la función '{fn_name}' tiene {len(params)} parámetros, "
+                    f"pero el máximo es 8."
+                )
+
         fn_sym = Symbol(
             name=fn_name,
             sym_type=ret_type,

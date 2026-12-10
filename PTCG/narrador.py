@@ -114,7 +114,7 @@ class Narrador_PTCG(Partida_PTCG):
     def enterOrder_decision(self, ctx: ptcgParser.Order_decisionContext):
         super().enterOrder_decision(ctx)
         self.setup_info["order_decider"] = self.custom_getText(ctx.player())
-        self.setup_info["order_choice"] = ctx.getChild(2).getText()  # 'first' o 'second'
+        self.setup_info["order_choice"] = self.custom_getText(ctx.getChild(2))  # 'first' o 'second'
 
     @override
     def enterOneMulligan(self, ctx: ptcgParser.OneMulliganContext):
@@ -160,7 +160,7 @@ class Narrador_PTCG(Partida_PTCG):
         super().enterTurn(ctx)
         self._en_checkup = False
         self._ultimo_ataque_ev = None
-        self._turno_en_curso = TurnoRegistrado(numero=self.n_turnos, jugador=self.jugador_turno_actual)
+        self._turno_en_curso = TurnoRegistrado(numero=self.n_turnos, jugador=self.jugador_turno_actual or "")
         self.turnos_registrados.append(self._turno_en_curso)
 
     @override
@@ -270,7 +270,8 @@ class Narrador_PTCG(Partida_PTCG):
     @override
     def enterAttach_card(self, ctx: ptcgParser.Attach_cardContext):
         super().enterAttach_card(ctx)
-        es_herramienta = ctx.card_name().trainer_card() is not None
+        nombre = ctx.card_name()
+        es_herramienta = nombre is not None and nombre.trainer_card() is not None
         self._registrar(
             "adjuntar",
             self.custom_getText(ctx.player()),
@@ -330,7 +331,7 @@ class Narrador_PTCG(Partida_PTCG):
     def enterDamage_breakdown(self, ctx: ptcgParser.Damage_breakdownContext):
         super().enterDamage_breakdown(ctx)
         lineas: List[str] = []
-        for dl in ctx.damage_line():
+        for dl in ctx.getTypedRuleContexts(ptcgParser.Damage_lineContext):
             if isinstance(dl, ptcgParser.TotalDamageContext):
                 continue
             if isinstance(dl, ptcgParser.BaseDamageContext):

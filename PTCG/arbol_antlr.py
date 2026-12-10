@@ -1,4 +1,4 @@
-"""Dibuja árboles sintácticos de ANTLR con matplotlib: en una ventana o guardados como imagen.
+"""Dibuja árboles sintácticos de ANTLR con matplotlib, en una ventana o guardados como imagen.
 
 Uso:
     from arbol_antlr import arbol_antlr
@@ -16,7 +16,7 @@ from matplotlib.patches import FancyBboxPatch, PathPatch
 from matplotlib.path import Path as Trazo
 from antlr4.tree.Tree import ErrorNodeImpl, TerminalNodeImpl
 
-# Medidas en pulgadas: el eje usa pulgadas como unidad, así el texto siempre cabe en su caja
+# Medidas en pulgadas (la unidad del eje), así el texto siempre cabe en su caja
 ANCHO_CARACTER = 0.075
 RELLENO = 0.1
 ALTO_CAJA = 0.3

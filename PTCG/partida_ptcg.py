@@ -51,7 +51,7 @@ class Partida_PTCG(ptcgListener):
         self.ctx_actual = None  # Último nodo en el que ha entrado el recorrido (para errores)
         self.estadio_actual = None
     def resumen_final(self, base = True):
-        mensaje = f"Resumen de la partida\n"
+        mensaje = "Resumen de la partida\n"
         nombres = list(self.jugadores.keys())
         mensaje += f"J1: {nombres[0]}  J2: {nombres[1]}\n"
         mensaje += f"Dueño del log: {self.dueño_log}\n"
@@ -61,8 +61,8 @@ class Partida_PTCG(ptcgListener):
             for nombre_jugador in nombres:
                 mensaje+=self.resumen_jugador(nombre_jugador, self.n_turnos)
         if self.ko_dudosos:
-            mensaje += f"\nAviso: hay KO dudosos sin resolver, por lo que los pokémon activos/en banca pueden no ser exactos (dudas marcadas con \"?\").\n"
-            mensaje += f"Esto ocurre cuando un jugador tiene un Pokémon activo y otro en la banca con el mismo nombre, y uno de ellos es noqueado en la última acción (se corta información).\n"
+            mensaje += "\nAviso: hay KO dudosos sin resolver, por lo que los pokémon activos/en banca pueden no ser exactos (dudas marcadas con \"?\").\n"
+            mensaje += "Esto ocurre cuando un jugador tiene un Pokémon activo y otro en la banca con el mismo nombre, y uno de ellos es noqueado en la última acción (se corta información).\n"
         return mensaje
     def resumen_turno(self, turno):
         mensaje = f"Resumen del turno {turno}:\n"
@@ -71,7 +71,7 @@ class Partida_PTCG(ptcgListener):
             mensaje+=self.resumen_jugador(nombre_jugador, turno)
         return mensaje
     def resumen_todos_los_turnos(self):
-        mensaje = f"Resumen de todos los turnos:\n"
+        mensaje = "Resumen de todos los turnos:\n"
         for turno in range(1, self.n_turnos+1):
             mensaje += self.resumen_turno(turno)
         mensaje += self.resumen_final(base=False)
@@ -209,7 +209,7 @@ class Partida_PTCG(ptcgListener):
         self.entran_cartas(nombre, int(self.custom_getText(ctx.INT(0))), self.extraer_cartas_de_card_block(ctx))
 
     # mulligan
-    # Las cartas reveladas son la mano que se devuelve al mazo; la nueva mano del dueño no se muestra en el log
+    # Las cartas reveladas son la mano que vuelve al mazo (la nueva mano del dueño no sale en el log)
     def mano_desconocida_tras_mulligan(self, nombre_jugador):
         if nombre_jugador == self.dueño_log:
             jugador = self.jugadores[nombre_jugador]

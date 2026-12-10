@@ -40,7 +40,7 @@ def parsear(fichero):
 def buscar_logs(args):
     for arg in map(Path, args):
         if arg.is_dir():
-            # Los .txt de salida también acaban en .txt: hay que saltarse las carpetas de resultados
+            # Sin entrar en las carpetas de resultados, que también tienen .txt
             yield from sorted(f for f in arg.rglob("*.txt") if CARPETA_SALIDA not in f.parts)
         elif arg.suffix == ".txt" and arg.is_file():
             yield arg

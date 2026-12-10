@@ -85,20 +85,20 @@ class Narrador_PTCG(Partida_PTCG):
         self._ultima_plantilla[categoria] = elegida
         return elegida
 
-    def _resolver_dueno_pokemon(self, dueno_log: str, pokemon: str) -> str:
+    def _resolver_dueño_pokemon(self, dueño_log: str, pokemon: str) -> str:
         """
         Corrige el bug de PTCG Live donde los contadores puestos por efectos aparecen
         atribuidos al jugador activo en lugar de al dueño real del Pokémon objetivo.
         """
-        j = self.jugadores.get(dueno_log)
+        j = self.jugadores.get(dueño_log)
         if j and (j.activo == pokemon or pokemon in j.banca):
-            return dueno_log
-        rival = self.obtener_nombre_jugador_contrario(dueno_log)
+            return dueño_log
+        rival = self.obtener_nombre_jugador_contrario(dueño_log)
         if rival:
             jr = self.jugadores.get(rival)
             if jr and (jr.activo == pokemon or pokemon in jr.banca):
                 return rival
-        return dueno_log
+        return dueño_log
 
     def _registrar(self, tipo: str, jugador: str, **datos) -> Optional[EventoNarrativo]:
         if self.n_turnos == 0:
@@ -325,7 +325,7 @@ class Narrador_PTCG(Partida_PTCG):
             defensor=self.custom_getText(ctx.pokemon_card(1)),
             defensor_jugador=self.custom_getText(ctx.player(1)),
             ataque=self.custom_getText(ctx.attack_name()),
-            dano=int(self.custom_getText(ctx.INT())),
+            daño=int(self.custom_getText(ctx.INT())),
             nota_mod=nota_mod,
             desglose=[],
         )
@@ -370,12 +370,12 @@ class Narrador_PTCG(Partida_PTCG):
             elif isinstance(dl, ptcgParser.PerBenchedContext):
                 val = int(self.custom_getText(dl.number()))
                 n = int(self.custom_getText(dl.INT()))
-                lineas.append(f"{val:+d} por {n} Pokémon en banca")
+                lineas.append(f"{val:+d} por {F.numero(n)} Pokémon en banca")
             elif isinstance(dl, ptcgParser.PerEnergyContext):
                 val = int(self.custom_getText(dl.number()))
                 n = int(self.custom_getText(dl.INT()))
                 et = "energía unida" if n == 1 else "energías unidas"
-                lineas.append(f"{val:+d} por {n} {et}")
+                lineas.append(f"{val:+d} por {'una' if n == 1 else F.numero(n)} {et}")
             elif isinstance(dl, (ptcgParser.PerCounterContext, ptcgParser.PerOneCounterContext)):
                 val = int(self.custom_getText(dl.number()))
                 n = int(self.custom_getText(dl.INT()))
@@ -397,7 +397,7 @@ class Narrador_PTCG(Partida_PTCG):
 
         # Asociar el desglose al evento de daño correspondiente dentro de la misma acción
         eventos = self._turno_en_curso.eventos if self._turno_en_curso else []
-        if eventos and eventos[-1].tipo == "dano_extra" and eventos[-1].action_id == self._action_id:
+        if eventos and eventos[-1].tipo == "daño_extra" and eventos[-1].action_id == self._action_id:
             eventos[-1].datos["desglose"] = lineas
         elif self._ultimo_ataque_ev is not None:
             self._ultimo_ataque_ev.datos["desglose"] = lineas
@@ -601,10 +601,10 @@ class Narrador_PTCG(Partida_PTCG):
         elif isinstance(mod, ptcgParser.ResistanceNoteContext):
             nota_mod = f"resistencia al tipo {F.traducir_tipo(self.custom_getText(mod.TYPE_NAME()))}"
         self._registrar(
-            "dano_extra",
+            "daño_extra",
             self.custom_getText(ctx.player()),
             pokemon=self.custom_getText(ctx.pokemon_card()),
-            dano=int(self.custom_getText(ctx.INT())),
+            daño=int(self.custom_getText(ctx.INT())),
             nota_mod=nota_mod,
             desglose=[],
         )
@@ -657,17 +657,17 @@ class Narrador_PTCG(Partida_PTCG):
     def enterPutOneCounter(self, ctx: ptcgParser.PutOneCounterContext):
         super().enterPutOneCounter(ctx)
         poke = self.custom_getText(ctx.pokemon_card())
-        dueno_real = self._resolver_dueno_pokemon(self.custom_getText(ctx.player(1)), poke)
-        self._registrar("contadores", dueno_real, actor=self.custom_getText(ctx.player(0)), pokemon=poke, n=1)
+        dueño_real = self._resolver_dueño_pokemon(self.custom_getText(ctx.player(1)), poke)
+        self._registrar("contadores", dueño_real, actor=self.custom_getText(ctx.player(0)), pokemon=poke, n=1)
 
     @override
     def enterPutManyCounters(self, ctx: ptcgParser.PutManyCountersContext):
         super().enterPutManyCounters(ctx)
         poke = self.custom_getText(ctx.pokemon_card())
-        dueno_real = self._resolver_dueno_pokemon(self.custom_getText(ctx.player(1)), poke)
+        dueño_real = self._resolver_dueño_pokemon(self.custom_getText(ctx.player(1)), poke)
         self._registrar(
             "contadores",
-            dueno_real,
+            dueño_real,
             actor=self.custom_getText(ctx.player(0)),
             pokemon=poke,
             n=int(self.custom_getText(ctx.INT())),
@@ -681,9 +681,9 @@ class Narrador_PTCG(Partida_PTCG):
             "mover_contadores",
             self.custom_getText(ctx.player(0)),
             n=1,
-            origen_jugador=self._resolver_dueno_pokemon(self.custom_getText(ctx.player(1)), p_orig),
+            origen_jugador=self._resolver_dueño_pokemon(self.custom_getText(ctx.player(1)), p_orig),
             origen_pokemon=p_orig,
-            destino_jugador=self._resolver_dueno_pokemon(self.custom_getText(ctx.player(2)), p_dest),
+            destino_jugador=self._resolver_dueño_pokemon(self.custom_getText(ctx.player(2)), p_dest),
             destino_pokemon=p_dest,
         )
 
@@ -695,9 +695,9 @@ class Narrador_PTCG(Partida_PTCG):
             "mover_contadores",
             self.custom_getText(ctx.player(0)),
             n=int(self.custom_getText(ctx.INT())),
-            origen_jugador=self._resolver_dueno_pokemon(self.custom_getText(ctx.player(1)), p_orig),
+            origen_jugador=self._resolver_dueño_pokemon(self.custom_getText(ctx.player(1)), p_orig),
             origen_pokemon=p_orig,
-            destino_jugador=self._resolver_dueno_pokemon(self.custom_getText(ctx.player(2)), p_dest),
+            destino_jugador=self._resolver_dueño_pokemon(self.custom_getText(ctx.player(2)), p_dest),
             destino_pokemon=p_dest,
         )
 
@@ -705,7 +705,7 @@ class Narrador_PTCG(Partida_PTCG):
     def enterConditionOneCounter(self, ctx: ptcgParser.ConditionOneCounterContext):
         super().enterConditionOneCounter(ctx)
         self._registrar(
-            "dano_condicion",
+            "daño_condicion",
             self.custom_getText(ctx.player()),
             pokemon=self.custom_getText(ctx.pokemon_card()),
             n=1,
@@ -716,7 +716,7 @@ class Narrador_PTCG(Partida_PTCG):
     def enterConditionManyCounters(self, ctx: ptcgParser.ConditionManyCountersContext):
         super().enterConditionManyCounters(ctx)
         self._registrar(
-            "dano_condicion",
+            "daño_condicion",
             self.custom_getText(ctx.player()),
             pokemon=self.custom_getText(ctx.pokemon_card()),
             n=int(self.custom_getText(ctx.INT())),
@@ -890,23 +890,33 @@ class Narrador_PTCG(Partida_PTCG):
             ev = filtrados[i]
 
             if ev.tipo == "contadores":
-                total = ev.datos["n"]
-                j = i + 1
-                while (
-                    j < n
-                    and filtrados[j].tipo == "contadores"
-                    and filtrados[j].action_id == ev.action_id
-                    and filtrados[j].jugador == ev.jugador
-                    and filtrados[j].datos["pokemon"] == ev.datos["pokemon"]
-                ):
-                    total += filtrados[j].datos["n"]
+                # Primero se suman los contadores seguidos sobre un mismo Pokémon y luego se juntan
+                # los de la misma jugada sobre Pokémon distintos (Phantom Dive, Cursed Blast...)
+                reparto: List[EventoNarrativo] = []
+                j = i
+                while j < n and filtrados[j].tipo == "contadores" and filtrados[j].action_id == ev.action_id:
+                    primero = filtrados[j]
+                    total = primero.datos["n"]
                     j += 1
-                agrupados.append(EventoNarrativo(
-                    "contadores",
-                    ev.jugador,
-                    ev.action_id,
-                    {"actor": ev.datos["actor"], "pokemon": ev.datos["pokemon"], "n": total},
-                ))
+                    while (
+                        j < n
+                        and filtrados[j].tipo == "contadores"
+                        and filtrados[j].action_id == primero.action_id
+                        and filtrados[j].jugador == primero.jugador
+                        and filtrados[j].datos["pokemon"] == primero.datos["pokemon"]
+                    ):
+                        total += filtrados[j].datos["n"]
+                        j += 1
+                    reparto.append(EventoNarrativo(
+                        "contadores",
+                        primero.jugador,
+                        primero.action_id,
+                        {"actor": primero.datos["actor"], "pokemon": primero.datos["pokemon"], "n": total},
+                    ))
+                if len(reparto) == 1:
+                    agrupados.append(reparto[0])
+                else:
+                    agrupados.append(EventoNarrativo("contadores_grupo", ev.jugador, ev.action_id, {"eventos": reparto}))
                 i = j
                 continue
 
@@ -1266,14 +1276,23 @@ class Narrador_PTCG(Partida_PTCG):
             intro = self._elegir("intro_pri", F.INTRO_PRIMERO).format(
                 j1=j1, j2=j2, ganador=ganador_moneda
             )
+        if decisor != ganador_moneda:
+            # El orden lo eligió quien perdió la moneda, así que no vale decir que el ganador "decidió" o "cedió"
+            if primero == ganador_moneda:
+                intro = self._elegir("intro_pri", F.INTRO_PRIMERO).format(j1=j1, j2=j2, ganador=ganador_moneda)
+            else:
+                intro = self._elegir("intro_otro", F.INTRO_DECIDE_OTRO).format(
+                    j1=j1, j2=j2, ganador=ganador_moneda, primero=primero
+                )
         segundo = self.obtener_nombre_jugador_contrario(primero) or (j2 if primero == j1 else j1)
 
         notas_mulligan: List[str] = []
         for p, n in self.setup_info["mulligans"].items():
             rival = self.obtener_nombre_jugador_contrario(p)
             extra = self.setup_info["mulligan_extra"].get(rival, 0) if rival else 0
-            veces = "una vez" if n == 1 else f"{n} veces"
-            texto_m = f"{p} tuvo que repetir su mano inicial {veces}"
+            veces = "una vez" if n == 1 else f"{F.numero(n)} veces"
+            # El segundo jugador con mulligan no repite la frase entera ("Ana tuvo que repetir... y Beto, una vez")
+            texto_m = f"{p}, {veces}" if notas_mulligan else f"{p} tuvo que repetir su mano inicial {veces}"
             if extra > 0 and rival:
                 adicional = "adicional" if extra == 1 else "adicionales"
                 texto_m += f", por lo que {rival} robó {F.cartas_str(extra)} {adicional}"
@@ -1305,7 +1324,11 @@ class Narrador_PTCG(Partida_PTCG):
             if es_ultimo_turno and self.tipo_fin == "deck_out":
                 return self._elegir("fin_t_deck", F.TURNO_FINAL_DECKOUT).format(n=num_turno, jugador=jugador)
             if es_ultimo_turno and self.tipo_fin == "conceded":
-                return self._elegir("fin_t_conc", F.TURNO_FINAL_RENDICION).format(n=num_turno, jugador=jugador)
+                # Se rinde el perdedor, que no tiene por qué ser el jugador del turno
+                perdedor = self.obtener_nombre_jugador_contrario(self.ganador) if self.ganador else jugador
+                if perdedor == jugador:
+                    return self._elegir("fin_t_conc", F.TURNO_FINAL_RENDICION).format(n=num_turno, jugador=jugador)
+                return self._elegir("fin_t_conc_rival", F.TURNO_FINAL_RENDICION_RIVAL).format(n=num_turno, jugador=jugador, perdedor=perdedor)
             hubo_robo = any(e.tipo == "robo" for e in turno.eventos)
             plantillas = F.TURNO_VACIO_ROBO if hubo_robo else F.TURNO_VACIO_SIN_ROBO
             return self._elegir("turno_vacio", plantillas).format(n=num_turno, jugador=jugador)
@@ -1686,7 +1709,7 @@ class Narrador_PTCG(Partida_PTCG):
                 ultimo_sujeto = None
                 frase = f"El {d['pokemon']} de {ev.jugador} se libró de todas sus condiciones especiales."
 
-            elif t == "dano_condicion":
+            elif t == "daño_condicion":
                 ultimo_sujeto = None
                 frase = f"El {d['pokemon']} de {ev.jugador} sufrió {F.contadores_str(d['n'])} por estar {d['condicion']}."
 
@@ -1714,19 +1737,23 @@ class Narrador_PTCG(Partida_PTCG):
                     frase = F.aplicar_sujeto(suj, f"lanzó una moneda y salió {d['cara']}.")
                 else:
                     cara_txt = F.cara_moneda_str(d["cara"], d["aciertos"])
-                    frase = F.aplicar_sujeto(
-                        suj, f"lanzó {d['total']} monedas con un balance de {d['aciertos']} {cara_txt}."
-                    )
+                    if d["aciertos"] == 0:
+                        frase = F.aplicar_sujeto(suj, f"lanzó {F.numero(d['total'])} monedas y no salió ninguna {F.cara_moneda_str(d['cara'], 1)}.")
+                    else:
+                        aciertos = "una" if d["aciertos"] == 1 else F.numero(d["aciertos"])
+                        frase = F.aplicar_sujeto(
+                            suj, f"lanzó {F.numero(d['total'])} monedas con un balance de {aciertos} {cara_txt}."
+                        )
 
             elif t == "ataque":
-                dano = d["dano"]
-                if dano == 0:
+                daño = d["daño"]
+                if daño == 0:
                     verbo_atk, prep = self._elegir("atk_0", F.VERBOS_ATAQUE_CERO)
-                elif dano <= 60:
+                elif daño <= 60:
                     verbo_atk, prep = self._elegir("atk_b", F.VERBOS_ATAQUE_BAJO)
-                elif dano <= 150:
+                elif daño <= 150:
                     verbo_atk, prep = self._elegir("atk_m", F.VERBOS_ATAQUE_MEDIO)
-                elif dano < 250:
+                elif daño < 250:
                     verbo_atk, prep = self._elegir("atk_a", F.VERBOS_ATAQUE_ALTO)
                 else:
                     verbo_atk, prep = self._elegir("atk_x", F.VERBOS_ATAQUE_BRUTAL)
@@ -1737,10 +1764,10 @@ class Narrador_PTCG(Partida_PTCG):
                 defensor_txt = f"al {d['defensor']} de {d['defensor_jugador']}" if prep == "a" else f"{prep} el {d['defensor']} de {d['defensor_jugador']}"
                 frase = f"{atacante_txt} {verbo_atk} {d['ataque']} {defensor_txt}"
 
-                if dano == 0:
+                if daño == 0:
                     frase += ", pero no le causó daño"
                 else:
-                    frase += f" y le causó {dano} puntos de daño"
+                    frase += f" y le causó {daño} puntos de daño"
 
                 if d["desglose"]:
                     frase += f" ({', '.join(d['desglose'])})"
@@ -1756,12 +1783,12 @@ class Narrador_PTCG(Partida_PTCG):
                     atacante=atacante_txt, jugador=ev.jugador, pokemon=d["atacante"], ataque=d["ataque"]
                 )
 
-            elif t == "dano_extra":
+            elif t == "daño_extra":
                 ultimo_sujeto = None
                 if ev.jugador == jugador:
-                    frase = f"Por el retroceso, el {d['pokemon']} de {ev.jugador} sufrió {d['dano']} puntos de daño"
+                    frase = f"Por el retroceso, el {d['pokemon']} de {ev.jugador} sufrió {d['daño']} puntos de daño"
                 else:
-                    frase = f"Además, el {d['pokemon']} de {ev.jugador} recibió {d['dano']} puntos de daño"
+                    frase = f"Además, el {d['pokemon']} de {ev.jugador} recibió {d['daño']} puntos de daño"
                 if d.get("desglose"):
                     frase += f" ({', '.join(d['desglose'])})"
                 elif d.get("nota_mod"):
@@ -1776,6 +1803,22 @@ class Narrador_PTCG(Partida_PTCG):
                     f"{verbo} {F.contadores_str(d['n'])} sobre {obj}.",
                     f"El {d['pokemon']} de {ev.jugador} recibió {F.contadores_str(d['n'])}.",
                 ])
+
+            elif t == "contadores_grupo":
+                ultimo_sujeto = None
+                # Una parte por dueño, en el orden del log
+                por_dueño: Dict[str, List[EventoNarrativo]] = {}
+                for e in d["eventos"]:
+                    por_dueño.setdefault(e.jugador, []).append(e)
+                trozos = []
+                for dueño, evs_d in por_dueño.items():
+                    if len(evs_d) == 1:
+                        e = evs_d[0]
+                        trozos.append(f"el {e.datos['pokemon']} de {dueño} recibió {F.contadores_str(e.datos['n'])}")
+                    else:
+                        partes = [f"{'uno' if e.datos['n'] == 1 else F.numero(e.datos['n'])} en {e.datos['pokemon']}" for e in evs_d]
+                        trozos.append(f"los Pokémon de {dueño} recibieron contadores de daño ({F.enumerar(partes)})")
+                frase = F.capitalizar_frase(", y ".join(trozos)) + "."
 
             elif t == "mover_contadores":
                 suj = sujeto_para(ev.jugador)
@@ -1806,14 +1849,14 @@ class Narrador_PTCG(Partida_PTCG):
             elif t == "ko_multiple":
                 ultimo_sujeto = None
                 kos: List[EventoNarrativo] = d["kos"]
-                duenos = {k.jugador for k in kos}
-                if len(duenos) == 1:
-                    dueno = kos[0].jugador
+                dueños = {k.jugador for k in kos}
+                if len(dueños) == 1:
+                    dueño = kos[0].jugador
                     pokes = F.contar_y_enumerar([k.datos["pokemon"] for k in kos])
                     if ev.action_id in acciones_decisivas:
-                        frase = f"La ofensiva resultó definitiva: cayeron {pokes} de {dueno} y sentenciaron la partida."
+                        frase = f"La ofensiva resultó definitiva: cayeron {pokes} de {dueño} y sentenciaron la partida."
                     else:
-                        frase = f"La jugada se saldó con varias bajas para {dueno}, que perdió a {pokes}."
+                        frase = f"La jugada se saldó con varias bajas para {dueño}, que perdió a {pokes}."
                 else:
                     partes_ko = [f"al {k.datos['pokemon']} de {k.jugador}" for k in kos]
                     frase = f"El intercambio dejó fuera de combate {F.enumerar(partes_ko)}."
@@ -1836,11 +1879,11 @@ class Narrador_PTCG(Partida_PTCG):
                     )
                 else:
                     if rest == rest_riv:
-                        marcador = f"empate a {rest} premios restantes"
+                        marcador = f"empate a {F.numero(rest)} premios restantes"
                     elif rest < rest_riv:
-                        marcador = f"por delante con {rest} frente a {rest_riv}"
+                        marcador = f"por delante con {F.numero(rest)} frente a {F.numero(rest_riv)}"
                     else:
-                        marcador = f"le restan {rest} frente a {rest_riv}"
+                        marcador = f"le quedaban {F.numero(rest)} frente a {F.numero(rest_riv)}"
 
                     if not self._hubo_primer_premio:
                         self._hubo_primer_premio = True
@@ -1859,7 +1902,7 @@ class Narrador_PTCG(Partida_PTCG):
             if not frase:
                 continue
 
-            puede_conector = idx > 0 and t not in ("ko", "ko_multiple", "premio", "nuevo_activo", "prevenido", "dano_extra")
+            puede_conector = idx > 0 and t not in ("ko", "ko_multiple", "premio", "nuevo_activo", "prevenido", "daño_extra")
             if puede_conector and self.rng.random() < 0.35:
                 con = self._elegir("conector", F.CONECTORES)
                 frase = f"{con} {F.minusculizar_si_procede(frase)}"
@@ -1877,7 +1920,7 @@ class Narrador_PTCG(Partida_PTCG):
         partes: List[str] = []
         for ev in eventos:
             d = ev.datos
-            if ev.tipo == "dano_condicion":
+            if ev.tipo == "daño_condicion":
                 partes.append(f"el {d['pokemon']} de {ev.jugador} sufrió {F.contadores_str(d['n'])} por estar {d['condicion']}")
             elif ev.tipo == "ko":
                 partes.append(f"el {d['pokemon']} de {ev.jugador} cayó debilitado")
@@ -1910,16 +1953,25 @@ class Narrador_PTCG(Partida_PTCG):
         )
 
         if j_gan and j_per:
-            dano = j_gan.daño_infligido
+            daño = j_gan.daño_infligido
             kos = j_gan.n_pokemons_noqueados
             rest_per = j_per.n_premios_restantes
 
-            if dano == 0 and kos == 0:
+            if daño == 0 and kos == 0 and j_per.daño_infligido == 0 and j_per.n_pokemons_noqueados == 0:
                 cierre += " El encuentro terminó sin que llegaran a producirse bajas ni intercambios de daño."
+            elif daño == 0 and kos == 0:
+                # Solo atacó el perdedor
+                partes_per: List[str] = []
+                if j_per.daño_infligido > 0:
+                    partes_per.append(f"acumuló {j_per.daño_infligido} puntos de daño infligido")
+                if j_per.n_pokemons_noqueados > 0:
+                    partes_per.append(f"dejó fuera de combate a {F.pokemon_rival_str(j_per.n_pokemons_noqueados)}")
+                cierre += (f" En el balance final, {ganador} ganó sin llegar a infligir daño, "
+                           f"mientras que {perdedor} {' y '.join(partes_per)}.")
             else:
                 partes_bal: List[str] = []
-                if dano > 0:
-                    partes_bal.append(f"{ganador} acumuló {dano} puntos de daño infligido")
+                if daño > 0:
+                    partes_bal.append(f"{ganador} acumuló {daño} puntos de daño infligido")
                 if kos > 0:
                     partes_bal.append(f"dejó fuera de combate a {F.pokemon_rival_str(kos)}")
                 resumen_gan = " y ".join(partes_bal)

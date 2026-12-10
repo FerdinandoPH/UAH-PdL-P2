@@ -96,7 +96,7 @@ def contar_y_enumerar(items: List[str]) -> str:
         if n == 1:
             partes.append(item)
         else:
-            cant = NUMEROS_PALABRA.get(n, str(n))
+            cant = numero(n)
             partes.append(f"{cant} {item}")
     return enumerar(partes)
 
@@ -106,28 +106,33 @@ def contraer_articulos(texto: str) -> str:
     return texto.replace(" a el ", " al ").replace(" de el ", " del ")
 
 
+def numero(n: int) -> str:
+    """Del 2 al 10 en letra ('tres'), el resto en cifra."""
+    return NUMEROS_PALABRA.get(n, str(n))
+
+
 def cartas_str(n: int) -> str:
-    return "una carta" if n == 1 else f"{n} cartas"
+    return "una carta" if n == 1 else f"{numero(n)} cartas"
 
 
 def premios_str(n: int) -> str:
-    return "un premio" if n == 1 else f"{n} premios"
+    return "un premio" if n == 1 else f"{numero(n)} premios"
 
 
 def contadores_str(n: int) -> str:
-    return "un contador de daño" if n == 1 else f"{n} contadores de daño"
+    return "un contador de daño" if n == 1 else f"{numero(n)} contadores de daño"
 
 
 def energias_str(n: int) -> str:
-    return "una energía" if n == 1 else f"{n} energías"
+    return "una energía" if n == 1 else f"{numero(n)} energías"
 
 
 def turnos_str(n: int) -> str:
-    return "un turno" if n == 1 else f"{n} turnos"
+    return "un turno" if n == 1 else f"{numero(n)} turnos"
 
 
 def pokemon_rival_str(n: int) -> str:
-    return "un Pokémon rival" if n == 1 else f"{n} Pokémon rivales"
+    return "un Pokémon rival" if n == 1 else f"{numero(n)} Pokémon rivales"
 
 
 def cara_moneda_str(cara: str, n: int) -> str:
@@ -186,6 +191,12 @@ INTRO_SEGUNDO: List[str] = [
     "Arrancó el choque entre {j1} y {j2}: {ganador} acertó la moneda inicial y cedió la salida a {primero}.",
 ]
 
+# Cuando el orden lo decide quien perdió la moneda (las plantillas anteriores suponen que lo elige el ganador)
+INTRO_DECIDE_OTRO: List[str] = [
+    "El encuentro enfrentó a {j1} y {j2}. {ganador} ganó el lanzamiento inicial de moneda, y fue {primero} quien abrió la partida.",
+    "{j1} y {j2} se vieron las caras en un duelo con sorteo inicial para {ganador} y primer turno para {primero}.",
+]
+
 INTRO_MESA: List[str] = [
     "Sobre el tablero,",
     "De salida,",
@@ -235,6 +246,12 @@ TURNO_FINAL_DECKOUT: List[str] = [
 TURNO_FINAL_RENDICION: List[str] = [
     "Al llegar al turno {n}, {jugador} decidió no continuar y concedió la partida.",
     "En el turno {n}, {jugador} optó por la rendición antes de realizar nuevas jugadas.",
+]
+
+# Cuando se rinde el rival del jugador que tiene el turno
+TURNO_FINAL_RENDICION_RIVAL: List[str] = [
+    "En el turno {n}, antes de que {jugador} hiciera ninguna jugada, {perdedor} decidió no continuar y concedió la partida.",
+    "El turno {n} de {jugador} no llegó a disputarse, porque {perdedor} optó por la rendición.",
 ]
 
 # Acciones de desarrollo y tablero (se formatean con aplicar_sujeto(suj, ...))
@@ -526,7 +543,7 @@ MOTIVOS_FIN: Dict[str, List[str]] = {
         "después de agotar el marcador de premios",
     ],
     "conceded": [
-        "por rendición rival",
+        "por rendición de su rival",
         "tras la retirada voluntaria de su oponente",
         "al conceder la partida su adversario",
     ],

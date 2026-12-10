@@ -11,7 +11,8 @@ sys.path.insert(0, str(RUTA_PTCG))
 import frases as F  # noqa: E402
 from generar_ASTs_ptcg import elegir_ficheros, parsear  # noqa: E402
 from partida_ptcg import Partida_PTCG  # noqa: E402
-from ptcgParser import ptcgParser  # noqa: E402
+from antlr_output.ptcgListener import ptcgListener  # noqa: E402
+from antlr_output.ptcgParser import ptcgParser  # noqa: E402
 
 T = TypeVar("T")
 
@@ -646,12 +647,12 @@ class Narrador_PTCG(Partida_PTCG):
     @override
     def enterAddHiddenToHand(self, ctx: ptcgParser.AddHiddenToHandContext):
         super().enterAddHiddenToHand(ctx)
-        self._registrar("anadida_mano", self.custom_getText(ctx.player()), carta=None)
+        self._registrar("añadida_mano", self.custom_getText(ctx.player()), carta=None)
 
     @override
     def enterAddNamedToHand(self, ctx: ptcgParser.AddNamedToHandContext):
         super().enterAddNamedToHand(ctx)
-        self._registrar("anadida_mano", self.custom_getText(ctx.player()), carta=self.custom_getText(ctx.card_name()))
+        self._registrar("añadida_mano", self.custom_getText(ctx.player()), carta=self.custom_getText(ctx.card_name()))
 
     @override
     def enterPutOneCounter(self, ctx: ptcgParser.PutOneCounterContext):
@@ -858,7 +859,7 @@ class Narrador_PTCG(Partida_PTCG):
                 continue
             if ev.tipo == "descarte_pokemon" and (ev.action_id, ev.jugador, ev.datos["pokemon"]) in kos_por_accion:
                 continue
-            if ev.tipo == "anadida_mano" and ev.action_id in premios_acciones:
+            if ev.tipo == "añadida_mano" and ev.action_id in premios_acciones:
                 continue
             if ev.tipo == "nuevo_activo" and (ev.action_id, ev.jugador) in cambios_por_accion:
                 continue
@@ -1496,7 +1497,7 @@ class Narrador_PTCG(Partida_PTCG):
                         pred = self._elegir("rob_o", F.PLANTILLAS_ROBO_OCULTO).format(cant=F.cartas_str(d["n"]))
                     frase = F.aplicar_sujeto(suj, pred)
 
-            elif t == "anadida_mano":
+            elif t == "añadida_mano":
                 suj = sujeto_para(ev.jugador)
                 que = d["carta"] if d["carta"] else "una carta"
                 frase = F.aplicar_sujeto(suj, f"incorporó {que} a su mano.")

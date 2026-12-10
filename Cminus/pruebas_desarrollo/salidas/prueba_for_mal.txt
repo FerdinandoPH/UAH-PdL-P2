@@ -1,0 +1,4 @@
+Error semántico (línea 2): la condición del bucle 'for' debe ser una expresión escalar válida.
+Error semántico (línea 2): la condición del bucle 'for' debe ser una expresión escalar válida.
+Error semántico (línea 2): la variable 'x' no está declarada.
+Error semántico (línea 2): la variable 'y' no está declarada.

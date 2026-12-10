@@ -4,8 +4,8 @@ from typing import override
 
 ANTLR_OUTPUT = Path(__file__).resolve().parent / "antlr_output"  # PTCG/antlr_output/, para poder lanzarlo desde cualquier sitio
 sys.path.insert(0, str(ANTLR_OUTPUT))
-from ptcgListener import ptcgListener  # noqa: E402
-from ptcgParser import ptcgParser  # noqa: E402
+from antlr_output.ptcgListener import ptcgListener  # noqa: E402
+from antlr_output.ptcgParser import ptcgParser  # noqa: E402
 
 
 # Ni el autodaño ni el daño de las condiciones especiales cuentan como daño infligido (marcado con "autodaño")

@@ -1,5 +1,3 @@
-# El runtime de ANTLR declara que todo hijo del árbol puede ser None y que visit() no devuelve nada.
-# En un árbol ya parseado sin errores no es así, de modo que se desactivan esos avisos en este fichero.
 # pyright: reportOptionalMemberAccess=false, reportOptionalSubscript=false, reportOptionalIterable=false
 # pyright: reportAttributeAccessIssue=false, reportArgumentType=false, reportReturnType=false
 # pyright: reportGeneralTypeIssues=false
@@ -10,21 +8,13 @@ from symbol_table import Symbol, SymbolTable, SymKind, SymType
 
 
 class SemanticVisitor(Cminus_extraVisitor):
-    """
-    Visitor de análisis semántico para C- (y sus ampliaciones en Cminus_extra).
-    - Construye y valida la tabla de símbolos con ámbitos (global, función, bloque).
-    - Recolecta todos los errores semánticos sin detenerse en el primero.
-    - Anota cada nodo relevante del AST en `self.annotations` para el generador de código.
-    """
+    """Análisis semántico de C- con las ampliaciones. Guarda en annotations lo que necesita el generador."""
 
     def __init__(self):
         super().__init__()
         self.symtab = SymbolTable()
         self.errors: List[str] = []
-        # Mapa nodo_AST -> dict con metadatos ('symbol', 'type', 'is_array', 'is_lvalue', etc.)
-        self.annotations: Dict[Any, Dict[str, Any]] = {}
-
-        # Estado contextual durante el recorrido
+        self.annotations: Dict[Any, Dict[str, Any]] = {}   # nodo -> {'symbol', 'type', 'is_array'...}
         self.current_function: Optional[Symbol] = None
         self._pending_func_params: List[Symbol] = []
         self._local_offset_counter: int = 0
@@ -38,33 +28,28 @@ class SemanticVisitor(Cminus_extraVisitor):
         self.annotations[ctx].update(kwargs)
 
     def _is_numeric(self, t: Optional[SymType]) -> bool:
-        # Como en C, char y bool son enteros (bool vale 0 o 1): en C- una comparación es un int (Louden, A.2)
+        # Como en C, char y bool son enteros (en C- una comparación es un int, Louden A.2)
         return t in (SymType.INT, SymType.CHAR, SymType.BOOL)
 
     def _is_condition_valid(self, t: Optional[SymType]) -> bool:
-        # En C- las condiciones pueden ser int (0/no-0) o bool (ampliación)
         return t in (SymType.INT, SymType.CHAR, SymType.BOOL)
 
     def _are_types_compatible(self, target: Optional[SymType], source: Optional[SymType]) -> bool:
         if target is None or source is None or target == SymType.ERROR or source == SymType.ERROR:
-            return True  # Evitar cascada de errores
+            return True  # el error ya se ha dado antes
         if target == source:
             return True
-        # int, char y bool son compatibles entre sí (todos son enteros, como en C)
-        if self._is_numeric(target) and self._is_numeric(source):
-            return True
-        return False
+        return self._is_numeric(target) and self._is_numeric(source)
 
-    # -------------------------------------------------------------------------
-    # PROGRAMA Y DECLARACIONES GLOBALES
-    # -------------------------------------------------------------------------
+    # ---------- programa y declaraciones ----------
+
     def visitProgram(self, ctx: Cminus_extraParser.ProgramContext):
         declarations = self._flatten_declaration_list(ctx.declaration_list())
 
         for decl in declarations:
             self.visit(decl)
 
-        # Comprobación obligatoria: la última declaración debe ser void main(void)
+        # La última declaración tiene que ser void main(void)
         if not declarations:
             self.error(1, "el programa está vacío; debe terminar con 'void main(void)'.")
         else:
@@ -125,7 +110,6 @@ class SemanticVisitor(Cminus_extraVisitor):
             array_size=array_size
         )
 
-        # Cálculo de offset local en pila (4 bytes por palabra en RV32)
         if not self.symtab.is_global:
             words = 1
             if is_array:
@@ -146,7 +130,7 @@ class SemanticVisitor(Cminus_extraVisitor):
         fn_name = ctx.ID().getText()
         line = ctx.ID().getSymbol().line
 
-        # Construir lista de parámetros antes de registrar la función en el ámbito global
+        # Los parámetros se crean antes que la función, que los guarda en su Symbol
         params: List[Symbol] = []
         seen_param_names = set()
         if ctx.params().param_list() is not None:
@@ -168,7 +152,7 @@ class SemanticVisitor(Cminus_extraVisitor):
                     sym_type=p_type,
                     kind=SymKind.PARAM_ARRAY if p_is_array else SymKind.PARAM,
                     line=p_line,
-                    offset=idx  # Índice de argumento (a0..a7 o pila)
+                    offset=idx
                 )
                 params.append(p_sym)
                 self.annotate(p_ctx, symbol=p_sym, type=p_type, is_array=p_is_array)
@@ -189,8 +173,7 @@ class SemanticVisitor(Cminus_extraVisitor):
 
         self.annotate(ctx, symbol=fn_sym, type=ret_type)
 
-        # Entrar en el cuerpo de la función: los parámetros comparten ámbito con las
-        # declaraciones locales iniciales del compound_stmt de la función.
+        # Los parámetros van en el mismo ámbito que las variables locales del cuerpo
         prev_func = self.current_function
         self.current_function = fn_sym
         self._pending_func_params = params
@@ -210,29 +193,24 @@ class SemanticVisitor(Cminus_extraVisitor):
         items.reverse()
         return items
 
-    # -------------------------------------------------------------------------
-    # BLOQUES Y SENTENCIAS
-    # -------------------------------------------------------------------------
+    # ---------- bloques y sentencias ----------
+
     def visitCompound_stmt(self, ctx: Cminus_extraParser.Compound_stmtContext):
-        if self.symtab.is_global:  # bloque principal de una función: lo abre visitFun_declaration
+        if self.symtab.is_global:  # cuerpo de una función
             assert self.current_function is not None
             scope_name = f"func:{self.current_function.name}"
         else:
             scope_name = "block"
         self.symtab.enter_scope(scope_name)
 
-        # Si es el bloque principal de una función, insertar sus parámetros en este mismo ámbito
-        if self._pending_func_params:
-            for p_sym in self._pending_func_params:
-                self.symtab.define(p_sym)
+        for p_sym in self._pending_func_params:
+            self.symtab.define(p_sym)
         self._pending_func_params = []
 
-        # Declaraciones locales del bloque
         local_decls = self._flatten_local_declarations(ctx.local_declarations())
         for decl in local_decls:
             self.visit(decl)
 
-        # Sentencias del bloque
         stmts = self._flatten_statement_list(ctx.statement_list())
         for stmt in stmts:
             self.visit(stmt)
@@ -302,8 +280,7 @@ class SemanticVisitor(Cminus_extraVisitor):
         return None
 
     def visitFor_stmt(self, ctx: Cminus_extraParser.For_stmtContext):
-        # for ( init? ; cond? ; step? ) statement
-        # init, cond y step son etiquetas de la gramática: None si esa parte falta
+        # init, cond y step son etiquetas de la gramática (None si falta esa parte)
         line = ctx.FOR().getSymbol().line
 
         if ctx.init is not None:
@@ -351,9 +328,8 @@ class SemanticVisitor(Cminus_extraVisitor):
 
         return None
 
-    # -------------------------------------------------------------------------
-    # EXPRESIONES (devuelven tupla: (tipo: str, es_array: bool))
-    # -------------------------------------------------------------------------
+    # ---------- expresiones (devuelven el tipo y si es un array sin indexar) ----------
+
     def visitExpression(self, ctx: Cminus_extraParser.ExpressionContext) -> Tuple[SymType, bool]:
         if ctx.ASSIGN() is not None:
             line = ctx.ASSIGN().getSymbol().line
@@ -558,8 +534,7 @@ class SemanticVisitor(Cminus_extraVisitor):
             self.annotate(ctx, symbol=sym, type=sym.sym_type, is_array=False, is_indexed=True)
             return (sym.sym_type, False)
         else:
-            # Si no está indexado, devolvemos is_array=True si el símbolo es un array.
-            # Si se usa fuera de un argumento de llamada (ej. v + 1), el padre dará error.
+            # Un array sin indexar solo vale como argumento (en v + 1 da error el padre)
             self.annotate(ctx, symbol=sym, type=sym.sym_type, is_array=sym_is_array, is_indexed=False)
             return (sym.sym_type, sym_is_array)
 
@@ -570,7 +545,7 @@ class SemanticVisitor(Cminus_extraVisitor):
         sym = self.symtab.resolve(fn_name)
         if sym is None:
             self.error(line, f"la función '{fn_name}' no está declarada.")
-            # Visitar argumentos igualmente para detectar errores dentro de ellos
+            # Los argumentos se comprueban igualmente
             for arg_ctx in self._extract_args(ctx.args()):
                 self.visit(arg_ctx)
             self.annotate(ctx, type=SymType.ERROR, is_array=False)

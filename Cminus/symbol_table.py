@@ -9,7 +9,7 @@ class SymType(StrEnum):
     CHAR = "char"
     BOOL = "bool"
     VOID = "void"
-    ERROR = "error"   # solo en expresiones: ya se informó de un fallo y no hay que dar más errores
+    ERROR = "error"   # expresión con un error ya informado (para no repetirlo)
 
 
 class SymKind(StrEnum):
@@ -17,7 +17,7 @@ class SymKind(StrEnum):
     VAR = "var"
     ARRAY = "array"
     PARAM = "param"
-    PARAM_ARRAY = "param_array"   # array recibido como parámetro: guarda una dirección
+    PARAM_ARRAY = "param_array"   # array recibido como parámetro (guarda una dirección)
     FUNC = "func"
 
     @property

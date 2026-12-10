@@ -303,9 +303,15 @@ class RiscVBackend:
             self.gen_quad(q)
         self.epilogue()
 
+    def uses_input(self) -> bool:
+        for func in self.program.functions:
+            for q in func.quads:
+                if q.op == "call" and q.arg1.name == "input":
+                    return True
+        return False
+
     def generate(self) -> str:
-        uses_input = any(q.op == "call" and isinstance(q.arg1, Symbol) and q.arg1.name == "input"
-                         for func in self.program.functions for q in func.quads)
+        uses_input = self.uses_input()
         self.lines = []
         self.errors = []
         if self.program.globals or uses_input:

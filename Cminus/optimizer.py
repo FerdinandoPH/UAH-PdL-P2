@@ -116,8 +116,14 @@ def propagate_copies(func: IRFunction) -> bool:
     copies: Dict[Union[Var, Temp], Operand] = {}
 
     def forget(target: object) -> None:
-        for k in [k for k, v in copies.items() if k == target or v == target]:
-            del copies[k]
+        for k, v in list(copies.items()):
+            if k == target or v == target:
+                del copies[k]
+
+    def forget_globals() -> None:
+        for k, v in list(copies.items()):
+            if isinstance(k, Var) and is_global(k.symbol) or isinstance(v, Var) and is_global(v.symbol):
+                del copies[k]
 
     for q in func.quads:
         if q.op == "label":
@@ -129,9 +135,7 @@ def propagate_copies(func: IRFunction) -> bool:
                 setattr(q, field, copies[value])
                 changed = True
         if q.op == "call":
-            for k in [k for k, v in copies.items()
-                      if isinstance(k, Var) and is_global(k.symbol) or isinstance(v, Var) and is_global(v.symbol)]:
-                del copies[k]
+            forget_globals()
         if q.op in WRITES and q.result is not None:
             forget(q.result)
         if q.op == "copy" and q.arg1 != q.result:

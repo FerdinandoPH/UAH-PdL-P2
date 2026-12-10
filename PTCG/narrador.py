@@ -6,12 +6,11 @@ from typing import Any, Dict, List, Optional, Sequence, Tuple, TypeVar, override
 
 from antlr4 import ParseTreeWalker
 
-RUTA_PTCG = Path(__file__).resolve().parent  # PTCG/, donde están el parser, el estado y las plantillas
+RUTA_PTCG = Path(__file__).resolve().parent
 sys.path.insert(0, str(RUTA_PTCG))
 import frases as F  # noqa: E402
 from generar_ASTs_ptcg import elegir_ficheros, parsear  # noqa: E402
 from partida_ptcg import Partida_PTCG  # noqa: E402
-from antlr_output.ptcgListener import ptcgListener  # noqa: E402
 from antlr_output.ptcgParser import ptcgParser  # noqa: E402
 
 T = TypeVar("T")
@@ -34,32 +33,24 @@ class TurnoRegistrado:
 
 
 class Narrador_PTCG(Partida_PTCG):
-    """
-    Extiende Partida_PTCG (Listener de PL1) en dos fases:
-      1) Recorrido del árbol sintáctico para capturar el modelo estructurado de la partida.
-      2) Agrupación de jugadas y redacción de la crónica periodística en español
-         (pasado, tercera persona, género neutro y contexto global de la partida).
-    """
+    """Primero recorre el árbol guardando los eventos de cada turno y después redacta la crónica."""
 
     def __init__(self, seed: int = 42):
         super().__init__()
         self.rng = random.Random(seed)
-        self.seed = seed
 
-        # Datos de preparación (Setup)
         self.setup_info: Dict[str, Any] = {
             "coin_chooser": None,
             "coin_face": None,
             "coin_winner": None,
             "order_decider": None,
             "order_choice": None,   # "first" o "second"
-            "mulligans": {},        # jugador -> total mulligans
+            "mulligans": {},        # jugador -> nº de mulligans
             "mulligan_extra": {},   # jugador -> cartas extra robadas
-            "activos": {},          # jugador -> pokemon activo inicial
-            "bancas": {},           # jugador -> lista de pokemon iniciales en banca
+            "activos": {},
+            "bancas": {},
         }
 
-        # Captura estructurada durante el recorrido
         self._action_id: int = 0
         self._en_checkup: bool = False
         self._ultimo_ataque_ev: Optional[EventoNarrativo] = None
@@ -69,15 +60,11 @@ class Narrador_PTCG(Partida_PTCG):
         self.tipo_fin: str = ""
         self.motivo_fin: str = ""
 
-        # Control de variación y contexto en fase de redacción
         self._ultima_plantilla: Dict[str, Any] = {}
         self._hubo_primer_premio: bool = False
 
-    # -------------------------------------------------------------------------
-    # UTILIDADES INTERNAS
-    # -------------------------------------------------------------------------
     def _elegir(self, categoria: str, opciones: Sequence[T]) -> T:
-        """Elige una opción evitando repetir la inmediatamente anterior de esa categoría."""
+        """Elige una opción al azar sin repetir la última que salió en esa categoría."""
         if len(opciones) == 1:
             return opciones[0]
         anterior = self._ultima_plantilla.get(categoria)
@@ -87,10 +74,8 @@ class Narrador_PTCG(Partida_PTCG):
         return elegida
 
     def _resolver_dueño_pokemon(self, dueño_log: str, pokemon: str) -> str:
-        """
-        Corrige el bug de PTCG Live donde los contadores puestos por efectos aparecen
-        atribuidos al jugador activo en lugar de al dueño real del Pokémon objetivo.
-        """
+        # En el log, los contadores puestos por un efecto salen a nombre del jugador del turno
+        # aunque el Pokémon sea del rival
         j = self.jugadores.get(dueño_log)
         if j and (j.activo == pokemon or pokemon in j.banca):
             return dueño_log
@@ -111,9 +96,8 @@ class Narrador_PTCG(Partida_PTCG):
             self._turno_en_curso.eventos.append(ev)
         return ev
 
-    # -------------------------------------------------------------------------
-    # FASE 1: CAPTURA DE PREPARACIÓN (SETUP)
-    # -------------------------------------------------------------------------
+    # ---------- preparación ----------
+
     @override
     def enterCoin_choose(self, ctx: ptcgParser.Coin_chooseContext):
         super().enterCoin_choose(ctx)
@@ -142,7 +126,7 @@ class Narrador_PTCG(Partida_PTCG):
     def enterManyMulligans(self, ctx: ptcgParser.ManyMulligansContext):
         super().enterManyMulligans(ctx)
         p = self.custom_getText(ctx.player())
-        n = int(self.custom_getText(ctx.INT(0)))  # INT(0) es el nº de mulligans; el resto son cartas reveladas
+        n = int(self.custom_getText(ctx.INT(0)))  # nº de mulligans (los demás INT son de las cartas reveladas)
         self.setup_info["mulligans"][p] = self.setup_info["mulligans"].get(p, 0) + n
 
     @override
@@ -169,9 +153,8 @@ class Narrador_PTCG(Partida_PTCG):
         p = self.custom_getText(ctx.player())
         self.setup_info["bancas"].setdefault(p, []).append(self.custom_getText(ctx.pokemon_card()))
 
-    # -------------------------------------------------------------------------
-    # FASE 1: CAPTURA DE TURNOS, ACCIONES Y CHEQUEO
-    # -------------------------------------------------------------------------
+    # ---------- turnos y chequeo ----------
+
     @override
     def enterTurn(self, ctx: ptcgParser.TurnContext):
         super().enterTurn(ctx)
@@ -220,9 +203,8 @@ class Narrador_PTCG(Partida_PTCG):
             self.turnos_registrados[-1].checkup.extend(self._eventos_checkup)
         self._eventos_checkup = []
 
-    # -------------------------------------------------------------------------
-    # FASE 1: ACCIONES DEL JUGADOR (player_action)
-    # -------------------------------------------------------------------------
+    # ---------- player_action ----------
+
     @override
     def enterDrawOne(self, ctx: ptcgParser.DrawOneContext):
         super().enterDrawOne(ctx)
@@ -396,7 +378,7 @@ class Narrador_PTCG(Partida_PTCG):
                 if val != 0:
                     lineas.append(f"{val:+d} adicional")
 
-        # Asociar el desglose al evento de daño correspondiente dentro de la misma acción
+        # El desglose es del último daño de esta acción
         eventos = self._turno_en_curso.eventos if self._turno_en_curso else []
         if eventos and eventos[-1].tipo == "daño_extra" and eventos[-1].action_id == self._action_id:
             eventos[-1].datos["desglose"] = lineas
@@ -436,9 +418,8 @@ class Narrador_PTCG(Partida_PTCG):
             cara=cara,
         )
 
-    # -------------------------------------------------------------------------
-    # FASE 1: CONSECUENCIAS (consequence)
-    # -------------------------------------------------------------------------
+    # ---------- consequence ----------
+
     @override
     def enterShuffleDeck(self, ctx: ptcgParser.ShuffleDeckContext):
         super().enterShuffleDeck(ctx)
@@ -789,9 +770,8 @@ class Narrador_PTCG(Partida_PTCG):
         super().enterCard_activated(ctx)
         self._registrar("carta_activada", self.jugador_turno_actual or "", carta=self.custom_getText(ctx.card_name()))
 
-    # -------------------------------------------------------------------------
-    # FASE 1: FIN DE PARTIDA (las 10 alternativas etiquetadas de end_reason)
-    # -------------------------------------------------------------------------
+    # ---------- fin de partida ----------
+
     @override
     def enterEnd(self, ctx: ptcgParser.EndContext):
         super().enterEnd(ctx)
@@ -813,11 +793,10 @@ class Narrador_PTCG(Partida_PTCG):
         if clave in F.MOTIVOS_FIN:
             self.motivo_fin = self._elegir(f"fin_{clave}", F.MOTIVOS_FIN[clave])
 
-    # -------------------------------------------------------------------------
-    # FASE 2: FILTRADO Y AGRUPACIÓN INTELIGENTE DE EVENTOS
-    # -------------------------------------------------------------------------
+    # ---------- agrupación de eventos ----------
+
     def _agrupar_eventos(self, eventos: List[EventoNarrativo]) -> List[EventoNarrativo]:
-        """Omite detalles irrelevantes y agrupa acciones consecutivas o pertenecientes a la misma jugada."""
+        """Quita los eventos que no se narran y junta los que van en la misma frase."""
         kos_por_accion: set[Tuple[int, str, str]] = set()
         cambios_por_accion: set[Tuple[int, str]] = set()
         retirada_costes: Dict[Tuple[int, str, str], int] = {}
@@ -970,7 +949,7 @@ class Narrador_PTCG(Partida_PTCG):
             agrupados.append(ev)
             i += 1
 
-        # Enlazar Entrenadores y Habilidades con sus consecuencias directas del mismo action_id
+        # Cartas de entrenador y habilidades junto con lo que provocan en la misma acción
         enlazados: List[EventoNarrativo] = []
         i = 0
         m = len(agrupados)
@@ -1110,7 +1089,7 @@ class Narrador_PTCG(Partida_PTCG):
                     continue
 
             if ev.tipo == "habilidad":
-                # Habilidad + descarte + robo (ej. Lunar Cycle, Trade)
+                # Habilidad + descarte + robo (Lunar Cycle, Trade...)
                 if (
                     i + 2 < m
                     and agrupados[i + 1].action_id == ev.action_id
@@ -1203,22 +1182,21 @@ class Narrador_PTCG(Partida_PTCG):
 
     @staticmethod
     def _es_accion_compleja(eventos: List[EventoNarrativo], idx: int) -> bool:
-        """Comprueba si el evento en idx pertenece a un action_id con otro evento previo distinto."""
+        """Si el evento anterior es de la misma acción pero de otro tipo."""
         aid = eventos[idx].action_id
         return idx > 0 and eventos[idx - 1].action_id == aid and eventos[idx - 1].tipo != eventos[idx].tipo
 
-    # -------------------------------------------------------------------------
-    # FASE 2: FORMATEADORES DE BLOQUES
-    # -------------------------------------------------------------------------
+    # ---------- redacción ----------
+
     @staticmethod
     def _resumir_cartas(n: int, cartas: List[str], umbral_enumerar: int = 3) -> str:
-        """Enumera búsquedas concretas (1-3 cartas) y resume robos grandes (>=4 cartas)."""
+        """Nombra las cartas si son pocas y si no solo dice cuántas."""
         if cartas and len(cartas) <= umbral_enumerar and n <= umbral_enumerar:
             return F.contar_y_enumerar(cartas)
         return F.cartas_str(n)
 
     def _formatear_adjuntar_predicado(self, uniones: List[Tuple[str, str, bool]]) -> str:
-        """Genera el predicado verbal sin sujeto, agrupando por Pokémon y contando cartas repetidas."""
+        """Frase sin sujeto para las cartas unidas, agrupadas por Pokémon."""
         if len(uniones) == 1:
             carta, poke, es_herr = uniones[0]
             if es_herr:
@@ -1257,9 +1235,6 @@ class Narrador_PTCG(Partida_PTCG):
             return f"llevó a su {entra} al puesto activo en lugar de {sale}"
         return f"llevó al {entra} de {jugador_cambio} al puesto activo en lugar de {sale}"
 
-    # -------------------------------------------------------------------------
-    # FASE 2: REDACCIÓN DE INTRODUCCIÓN, TURNOS, CHEQUEO Y CIERRE
-    # -------------------------------------------------------------------------
     def _redactar_introduccion(self) -> str:
         nombres = list(self.jugadores.keys())
         j1, j2 = nombres[0], nombres[1]
@@ -1278,7 +1253,7 @@ class Narrador_PTCG(Partida_PTCG):
                 j1=j1, j2=j2, ganador=ganador_moneda
             )
         if decisor != ganador_moneda:
-            # El orden lo eligió quien perdió la moneda, así que no vale decir que el ganador "decidió" o "cedió"
+            # Si el orden lo eligió quien perdió la moneda, el ganador no "decidió" ni "cedió" nada
             if primero == ganador_moneda:
                 intro = self._elegir("intro_pri", F.INTRO_PRIMERO).format(j1=j1, j2=j2, ganador=ganador_moneda)
             else:
@@ -1347,7 +1322,7 @@ class Narrador_PTCG(Partida_PTCG):
         es_turno_decisivo = bool(acciones_decisivas)
         tuvo_ataque = any(e.tipo in ("ataque", "ataque_sin_objetivo") for e in evs)
 
-        # Elegir la apertura primero para saber si ya nombra al jugador (evita "Turno 4 (X): X ...")
+        # La apertura va antes para saber si ya nombra al jugador (y no poner "Turno 4 (X): X ...")
         if num_turno == 1:
             apertura = self._elegir("ap_t1", F.APERTURA_T1)
         elif es_turno_decisivo:
@@ -1363,7 +1338,7 @@ class Narrador_PTCG(Partida_PTCG):
         seguidas_mismo_sujeto = 0
 
         def sujeto_para(quien: str) -> str:
-            """Devuelve '' (sujeto tácito) si el autor coincide con la frase anterior; si no, su nombre."""
+            """'' (sujeto tácito) si es el mismo de la frase anterior, o su nombre si no."""
             nonlocal ultimo_sujeto, seguidas_mismo_sujeto
             if quien == ultimo_sujeto and seguidas_mismo_sujeto < 3:
                 seguidas_mismo_sujeto += 1
@@ -1564,10 +1539,10 @@ class Narrador_PTCG(Partida_PTCG):
                     pred = self._elegir("evo", F.PLANTILLAS_EVOLUCION).format(de=de, a=a, donde=donde)
                     frase = F.aplicar_sujeto(suj, pred)
                 else:
-                    partes_e = [
-                        f"{de} en {a} ({'puesto activo' if 'Active' in lug else 'banca'})"
-                        for de, a, lug in evos
-                    ]
+                    partes_e = []
+                    for de, a, lugar in evos:
+                        donde = "puesto activo" if "Active" in lugar else "banca"
+                        partes_e.append(f"{de} en {a} ({donde})")
                     frase = F.aplicar_sujeto(suj, f"encadenó varias evoluciones: {F.enumerar(partes_e)}.")
 
             elif t == "adjuntar_grupo":
@@ -1807,7 +1782,6 @@ class Narrador_PTCG(Partida_PTCG):
 
             elif t == "contadores_grupo":
                 ultimo_sujeto = None
-                # Una parte por dueño, en el orden del log
                 por_dueño: Dict[str, List[EventoNarrativo]] = {}
                 for e in d["eventos"]:
                     por_dueño.setdefault(e.jugador, []).append(e)
@@ -1817,7 +1791,10 @@ class Narrador_PTCG(Partida_PTCG):
                         e = evs_d[0]
                         trozos.append(f"el {e.datos['pokemon']} de {dueño} recibió {F.contadores_str(e.datos['n'])}")
                     else:
-                        partes = [f"{'uno' if e.datos['n'] == 1 else F.numero(e.datos['n'])} en {e.datos['pokemon']}" for e in evs_d]
+                        partes = []
+                        for e in evs_d:
+                            cuantos = "uno" if e.datos["n"] == 1 else F.numero(e.datos["n"])
+                            partes.append(f"{cuantos} en {e.datos['pokemon']}")
                         trozos.append(f"los Pokémon de {dueño} recibieron contadores de daño ({F.enumerar(partes)})")
                 frase = F.capitalizar_frase(", y ".join(trozos)) + "."
 
@@ -1913,8 +1890,6 @@ class Narrador_PTCG(Partida_PTCG):
             return f"En el turno {num_turno}, {jugador} completó una fase de transición sin cambios relevantes."
 
         cuerpo = " ".join(frases)
-        if apertura.endswith(":"):
-            return F.contraer_articulos(f"{apertura} {F.minusculizar_si_procede(cuerpo)}")
         return F.contraer_articulos(f"{apertura} {F.minusculizar_si_procede(cuerpo)}")
 
     def _redactar_checkup(self, eventos: List[EventoNarrativo]) -> str:

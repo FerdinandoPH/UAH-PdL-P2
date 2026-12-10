@@ -1,6 +1,4 @@
-"""Plantillas narrativas (estilo crónica en español, pasado y tercera persona)
-y utilidades de concordancia lingüística para el traductor de PTCG.
-"""
+"""Plantillas de frases del narrador y funciones para redactarlas."""
 from collections import Counter
 from typing import Dict, List, Tuple
 
@@ -36,13 +34,12 @@ TIPOS_ES: Dict[str, str] = {
     "Darkness": "Oscuro",
 }
 
-# Palabras españolas comunes (artículos, preposiciones, verbos) que pasan a minúscula
-# tras un conector o apertura. Los nombres propios nunca están aquí.
+# Comienzos de frase que pasan a minúscula detrás de un conector (nunca nombres propios)
 INICIOS_MINUSCULIZABLES = (
     "El ", "La ", "Los ", "Las ", "Un ", "Una ", "Su ", "Sus ", "Se ", "Con ",
     "Tras ", "Mediante ", "Gracias ", "Para ", "También ", "Sin ", "Ambos ",
     "Primer ", "Gran ", "Además ", "Como ", "En ", "Al ", "Por ",
-    # Verbos en pretérito indefinido / imperfecto usados con sujeto tácito
+    # Verbos con sujeto tácito
     "Abrió ", "Aceleró ", "Acopló ", "Activó ", "Adelantó ", "Añadió ",
     "Aprovechó ", "Arrastró ", "Asestó ", "Atacó ", "Bajó ", "Barajó ",
     "Buscó ", "Cambió ", "Cargó ", "Castigó ", "Cerró ", "Cobró ", "Colocó ",
@@ -59,11 +56,8 @@ INICIOS_MINUSCULIZABLES = (
 )
 
 
-# -------------------------------------------------------------------------
-# UTILIDADES DE CONCORDANCIA Y FORMATO
-# -------------------------------------------------------------------------
 def conjuncion_y(siguiente: str) -> str:
-    """Usa 'e' antes de sonido /i/ (Ivysaur, Iris, Hilda) y 'y' en el resto."""
+    """'e' delante de sonido /i/ (Ivysaur, Hilda) y 'y' en el resto."""
     s = siguiente.strip().lower()
     if not s:
         return "y"
@@ -75,7 +69,7 @@ def conjuncion_y(siguiente: str) -> str:
 
 
 def enumerar(items: List[str]) -> str:
-    """Formatea ['A', 'B', 'C'] -> 'A, B y C' (o 'e' cuando corresponde)."""
+    """['A', 'B', 'C'] -> 'A, B y C'"""
     if not items:
         return ""
     if len(items) == 1:
@@ -87,7 +81,7 @@ def enumerar(items: List[str]) -> str:
 
 
 def contar_y_enumerar(items: List[str]) -> str:
-    """Agrupa elementos repetidos conservando orden: ['A', 'A', 'B'] -> 'dos A y B'."""
+    """['A', 'A', 'B'] -> 'dos A y B'"""
     if not items:
         return ""
     conteo = Counter(items)
@@ -96,18 +90,17 @@ def contar_y_enumerar(items: List[str]) -> str:
         if n == 1:
             partes.append(item)
         else:
-            cant = numero(n)
-            partes.append(f"{cant} {item}")
+            partes.append(f"{numero(n)} {item}")
     return enumerar(partes)
 
 
 def contraer_articulos(texto: str) -> str:
-    """Aplica las contracciones obligatorias del español ('a el' -> 'al', 'de el' -> 'del')."""
+    """'a el' -> 'al', 'de el' -> 'del'"""
     return texto.replace(" a el ", " al ").replace(" de el ", " del ")
 
 
 def numero(n: int) -> str:
-    """Del 2 al 10 en letra ('tres'), el resto en cifra."""
+    """Del 2 al 10 en letra y el resto en cifra."""
     return NUMEROS_PALABRA.get(n, str(n))
 
 
@@ -154,22 +147,19 @@ def capitalizar_frase(texto: str) -> str:
 
 
 def minusculizar_si_procede(texto: str) -> str:
-    """Pasa a minúscula inicial únicamente palabras comunes del español."""
     if texto.startswith(INICIOS_MINUSCULIZABLES):
         return texto[0].lower() + texto[1:]
     return texto
 
 
 def aplicar_sujeto(sujeto: str, frase_sin_sujeto: str) -> str:
-    """Antepone el nombre del jugador si no es sujeto tácito, o capitaliza el verbo."""
     if sujeto:
         return f"{sujeto} {frase_sin_sujeto}"
     return capitalizar_frase(frase_sin_sujeto)
 
 
-# -------------------------------------------------------------------------
-# BANCO DE PLANTILLAS (ESTILO CRÓNICA, GÉNERO NEUTRO, SIN GERUNDIOS DE POSTERIORIDAD)
-# -------------------------------------------------------------------------
+# ---------- plantillas ----------
+
 CONECTORES: List[str] = [
     "Acto seguido,",
     "A continuación,",
@@ -254,7 +244,7 @@ TURNO_FINAL_RENDICION_RIVAL: List[str] = [
     "El turno {n} de {jugador} no llegó a disputarse, porque {perdedor} optó por la rendición.",
 ]
 
-# Acciones de desarrollo y tablero (se formatean con aplicar_sujeto(suj, ...))
+# Acciones de desarrollo y tablero, sin sujeto (lo pone aplicar_sujeto)
 PLANTILLAS_BANCA: List[str] = [
     "bajó a la banca a {lista}.",
     "desplegó en su banca a {lista}.",
@@ -446,7 +436,7 @@ PLANTILLAS_NUEVO_ACTIVO: List[str] = [
     "{pokemon} asumió el puesto activo para {jugador}.",
 ]
 
-# Verbos de ataque según tramo de daño: tuplas (verbo, preposición hacia el objetivo)
+# (verbo, preposición), según el daño del ataque
 VERBOS_ATAQUE_CERO: List[Tuple[str, str]] = [
     ("ejecutó", "sobre"),
     ("probó suerte con", "contra"),

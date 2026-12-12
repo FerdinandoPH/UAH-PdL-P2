@@ -5,12 +5,11 @@ import tkinter as tk
 from tkinter import filedialog
 
 RUTA_CARPETA = Path(__file__).resolve().parent
-sys.path.insert(0, str(RUTA_CARPETA / "antlr_output")) # Para añadir los .py generados por ANTLR
 from antlr4 import CommonTokenStream, FileStream
 from antlr4.error.ErrorListener import ErrorListener
 from arbol_antlr import arbol_antlr
-from ptcgLexer import ptcgLexer
-from ptcgParser import ptcgParser
+from antlr_output.ptcgLexer import ptcgLexer
+from antlr_output.ptcgParser import ptcgParser # Con el mismo nombre que en narrador.py, para que isinstance funcione
 
 CARPETA_SALIDA = "arboles_ptcg"
 

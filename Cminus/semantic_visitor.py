@@ -17,7 +17,6 @@ class SemanticVisitor(Cminus_extraVisitor):
         self.annotations: Dict[Any, Dict[str, Any]] = {}   # nodo -> {'symbol', 'type', 'is_array'...}
         self.current_function: Optional[Symbol] = None
         self._pending_func_params: List[Symbol] = []
-        self._local_offset_counter: int = 0
 
     def error(self, line: int, message: str) -> None:
         self.errors.append(f"Error semántico (línea {line}): {message}")
@@ -110,16 +109,11 @@ class SemanticVisitor(Cminus_extraVisitor):
             array_size=array_size
         )
 
-        if not self.symtab.is_global:
-            words = 1
-            if is_array:
-                assert array_size is not None  # un array siempre se declara con su NUM
-                words = array_size
-            self._local_offset_counter -= 4 * words
-            sym.offset = self._local_offset_counter
-
         if not self.symtab.define(sym):
-            self.error(line, f"identificador '{var_name}' ya declarado en este ámbito.")
+            if self.symtab.is_global and var_name in ("input", "output"):
+                self.error(line, f"no se puede redeclarar la función predefinida '{var_name}'.")
+            else:
+                self.error(line, f"identificador '{var_name}' ya declarado en este ámbito.")
         else:
             self.annotate(ctx, symbol=sym, type=var_type, is_array=is_array)
 
@@ -151,8 +145,7 @@ class SemanticVisitor(Cminus_extraVisitor):
                     name=p_name,
                     sym_type=p_type,
                     kind=SymKind.PARAM_ARRAY if p_is_array else SymKind.PARAM,
-                    line=p_line,
-                    offset=idx
+                    line=p_line
                 )
                 params.append(p_sym)
                 self.annotate(p_ctx, symbol=p_sym, type=p_type, is_array=p_is_array)
@@ -168,6 +161,8 @@ class SemanticVisitor(Cminus_extraVisitor):
         if not self.symtab.define(fn_sym):
             if fn_name in ("input", "output"):
                 self.error(line, f"no se puede redeclarar la función predefinida '{fn_name}'.")
+            elif self.symtab.resolve_local(fn_name).kind != SymKind.FUNC:
+                self.error(line, f"identificador '{fn_name}' ya declarado en este ámbito.")
             else:
                 self.error(line, f"la función '{fn_name}' ya está declarada.")
 
@@ -177,11 +172,8 @@ class SemanticVisitor(Cminus_extraVisitor):
         prev_func = self.current_function
         self.current_function = fn_sym
         self._pending_func_params = params
-        self._local_offset_counter = 0
 
         self.visit(ctx.compound_stmt())
-
-        self.annotate(ctx, local_bytes=abs(self._local_offset_counter))
         self.current_function = prev_func
         return fn_sym
 
@@ -468,7 +460,10 @@ class SemanticVisitor(Cminus_extraVisitor):
             t, is_arr = self.visit(ctx.factor())
             if t == SymType.ERROR:
                 return (SymType.ERROR, False)
-            if is_arr or not self._is_numeric(t):
+            if is_arr:
+                self.error(line, "el operador menos unario '-' no se puede aplicar a un array sin indexar.")
+                return (SymType.ERROR, False)
+            if not self._is_numeric(t):
                 self.error(line, f"el operador menos unario '-' requiere un operando numérico, no '{t}'.")
                 return (SymType.ERROR, False)
             self.annotate(ctx, type=SymType.INT, is_array=False)
@@ -479,7 +474,10 @@ class SemanticVisitor(Cminus_extraVisitor):
             t, is_arr = self.visit(ctx.factor())
             if t == SymType.ERROR:
                 return (SymType.ERROR, False)
-            if is_arr or not self._is_condition_valid(t):
+            if is_arr:
+                self.error(line, "el operador '!' no se puede aplicar a un array sin indexar.")
+                return (SymType.ERROR, False)
+            if not self._is_condition_valid(t):
                 self.error(line, f"el operador '!' requiere un operando escalar válido, no '{t}'.")
                 return (SymType.ERROR, False)
             self.annotate(ctx, type=SymType.BOOL, is_array=False)

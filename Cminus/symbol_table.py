@@ -31,12 +31,9 @@ class Symbol:
     sym_type: SymType      # en una función, el tipo que devuelve
     kind: SymKind
     line: int
-    size_bytes: int = 4             # 4 bytes (int) o 1 byte (char/bool)
-    lower_bound: int = 0            # Límite inferior del array (siempre 0 en C-)
     array_size: Optional[int] = None
     params: List['Symbol'] = field(default_factory=list)
     scope_level: int = 0   # 0 = global, 1 = función, >=2 = bloque anidado
-    offset: Optional[int] = None  # Desplazamiento respecto a fp/s0 para RISC-V
 
 
 class Scope:
@@ -69,7 +66,6 @@ class SymbolTable:
     def __init__(self):
         self.global_scope = Scope(level=0, name="global")
         self.current_scope: Scope = self.global_scope
-        self.all_scopes: List[Scope] = [self.global_scope]
         self._init_builtins()
 
     def _init_builtins(self):
@@ -105,7 +101,6 @@ class SymbolTable:
             parent=self.current_scope
         )
         self.current_scope = new_scope
-        self.all_scopes.append(new_scope)
         return new_scope
 
     def exit_scope(self) -> None:

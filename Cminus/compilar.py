@@ -68,7 +68,15 @@ if __name__ == "__main__":
     opciones = [a for a in sys.argv[1:] if a.startswith("--")]
     rutas = [a for a in sys.argv[1:] if not a.startswith("--")]
     if not rutas:
-        sys.exit(__doc__)
+        from tkinter import Tk, filedialog
+        raiz = Tk()
+        raiz.withdraw()
+        elegido = filedialog.askopenfilename(title="Programa C- a compilar",
+                                             filetypes=[("C-", "*.c"), ("Todos", "*.*")])
+        raiz.destroy()
+        if not elegido:
+            sys.exit(__doc__)
+        rutas = [elegido]
     c = rutas[0]
     s = rutas[1] if len(rutas) > 1 else str(Path(c).with_suffix(".s"))
     sys.exit(0 if compilar(c, s, mostrar_ir="--ir" in opciones, optimizar="--sin-opt" not in opciones) else 1)

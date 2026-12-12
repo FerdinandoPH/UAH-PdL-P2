@@ -1,0 +1,5 @@
+# Ficheros que no se incluyen al exportar con git archive
+.gitignore export-ignore
+.gitattributes export-ignore
+PL2_2026.pdf export-ignore
+Cminus/Cminus_esp.pdf export-ignore

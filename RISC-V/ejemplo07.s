@@ -1,6 +1,6 @@
 # C-: int x; void main(void) { x = 15; if (x < 10) output(1); else { if (x < 20) output(2); else output(3); } }
 .data
-x: .word 15
+x: .word 0            # int x;
 
 .text
     call main
@@ -9,7 +9,10 @@ x: .word 15
 
 main:
     la t0, x
-    lw t1, 0(t0)
+    li t1, 15
+    sw t1, 0(t0)      # x = 15
+
+    lw t1, 0(t0)      # t1 = x
     li t2, 10
     bge t1, t2, else1 # si x >= 10, salta a else1
     li a0, 1
@@ -26,5 +29,8 @@ else2:
 
 fin_if:
     li a7, 1
+    ecall
+    li a0, 10         # '\n'
+    li a7, 11
     ecall
     ret

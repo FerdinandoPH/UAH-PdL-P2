@@ -8,12 +8,15 @@ saluda:
     li a0, 999
     li a7, 1
     ecall
+    li a0, 10         # '\n'
+    li a7, 11
+    ecall
     ret
 
 main:
-    addi sp, sp, -4   # reservar espacio en pila
-    sw ra, 0(sp)      # guardar dirección de retorno de main
+    addi sp, sp, -16  # reservar 16 bytes
+    sw ra, 12(sp)     # guardar ra
     call saluda
-    lw ra, 0(sp)      # restaurar ra
-    addi sp, sp, 4    # liberar pila
+    lw ra, 12(sp)     # restaurar ra
+    addi sp, sp, 16   # liberar pila
     ret

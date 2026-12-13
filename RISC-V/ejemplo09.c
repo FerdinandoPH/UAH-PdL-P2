@@ -1,8 +1,12 @@
-int v[4]; /* inicializado a {10, 20, 30, 40} */
+int v[4];
 
 void main(void) {
     int i;
     int suma;
+    v[0] = 10;
+    v[1] = 20;
+    v[2] = 30;
+    v[3] = 40;
     i = 0;
     suma = 0;
     while (i < 4) {

@@ -11,17 +11,20 @@ suma3:
     ret
 
 main:
-    addi sp, sp, -4
-    sw ra, 0(sp)
-    
+    addi sp, sp, -16  # reservar 16 bytes
+    sw ra, 12(sp)
+
     li a0, 10
     li a1, 20
     li a2, 12
     call suma3        # devuelve 42 en a0
-    
+
     li a7, 1          # imprime 42
     ecall
-    
-    lw ra, 0(sp)
-    addi sp, sp, 4
+    li a0, 10         # '\n'
+    li a7, 11
+    ecall
+
+    lw ra, 12(sp)
+    addi sp, sp, 16
     ret

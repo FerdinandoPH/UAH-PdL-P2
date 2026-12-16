@@ -306,7 +306,7 @@ class RiscVBackend:
     def uses_input(self) -> bool:
         for func in self.program.functions:
             for q in func.quads:
-                if q.op == "call" and q.arg1.name == "input":
+                if q.op == "call" and q.arg1.name == "input":  # type: ignore
                     return True
         return False
 
